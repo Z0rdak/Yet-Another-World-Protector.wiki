@@ -4,3 +4,4 @@
 3. [Commands](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Commands)
 4. [Flags](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Flags)
 5. [Config](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config)
+5. [FAQ](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/FAQ)
