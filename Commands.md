@@ -2,6 +2,8 @@
 
 These pages show all mod commands available to manage your regions. Currently, only the Dimensional Region commands are implemented.
 
+Note: Journey Map also uses the ``/wp`` command. For this reason, YAWP offers ``/w-p`` or ``/yawp`` as alternatives.
+
 * `/wp help` - Shows mod help. Currently refers to the wiki.
 * `/wp dim ...` - Commands to manage Dimensional Regions.
 
@@ -22,6 +24,9 @@ Without a permission or being an owner, players are only allowed to use `/wp dim
 Every <player> argument works with the usual [entity target selectors](https://minecraft.fandom.com/wiki/Target_selectors) like `@s`, `@a`, etc. The <team> arguments require an already defined [vanilla minecraft team](https://minecraft.fandom.com/wiki/Commands/team).
 
 ## Interactive Dimensional Region info 
+
+You can use the interactive links (indicated by the colored text) to copy commands into your chat or run them directly with a single click.
+Just hover over the links and read the hints to know what they are doing.
 
 TBD pictures and description
 
