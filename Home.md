@@ -36,10 +36,11 @@ There are a bunch of planned features on the development roadmap. The first goal
 After that, there are many more features planned. The following list is not comprehensive. Features marked with an Asterix are already partly implemented, but not yet available in the beta:
 
 * Regions with different shapes (Cuboid, Cylinder, Sphere, Prism, 3DPolygon)*
-* Region hierarchy
+* The good old Region Marker*
+* Region hierarchy*
 * Region templates for easier managing same regions with different spatial properties
 * Different flag (Conditional, List, ...) types*
-
+* Region triggers for entering/leaving a region (for displaying messages, executing commands, etc)*
 * Define your own region affiliation for more granular management of regions*
 * More granular permission system (combined with the more granular affiliation features)
 * API to manage regions for other mods
