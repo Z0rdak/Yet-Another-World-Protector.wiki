@@ -27,7 +27,7 @@ There are more granular features planned for region affiliation in the future - 
 
 ## [Dimensional Regions](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Dimensional-Regions)
 
-
+![](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/main/web-resources/interactive-cli.png)
 
 ## Local Regions
 
