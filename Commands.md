@@ -28,5 +28,5 @@ Every <player> argument works with the usual [entity target selectors](https://m
 You can use the interactive links (indicated by the colored text) to copy commands into your chat or run them directly with a single click.
 Just hover over the links and read the hints to know what they are doing.
 
-TBD pictures and description
+![Interactive cli](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/main/web-resources/interactive-cli.png)
 
