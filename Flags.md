@@ -1,19 +1,23 @@
 # Overview
 
-Currently, there are **57 flags** available. Click below to show the complete list.
+Currently, there are **50+ flags** available. Click below to show the complete list.
 
-To add a flag use the command ```/wp flag add <region> <flag>```. To remove a flag from a region
-use ```/wp flag remove <region> <flag>. ```
+# Commands
 
-To add or remove multiple flags at once just separate them with a space between them.
+## Dimensional Regions
 
-You are also able to add or remove all flags by using the special flag 'all': ```/wp flag <add|remove> <region> all```
+For Dimensional Regions, use the following commands to manage your flags.
+
+* To add a flag, use the command ```/wp dim <dim> add flag <flag>```. 
+* To remove a flag, use ```/wp dim <dim> add remove<flag> ```.
 
 <details>
   <summary> Flag list (click me):</summary>
 
-- **break**: prevents players from breaking blocks and picking up fluids
-- **place**: prevents players from placing blocks and fluids
+- **break_blocks**: prevents players from breaking blocks and picking up fluids
+- **place_blocks**: prevents players from placing blocks and fluids
+- **scoop_fluids**: prevents players from scooping up fluids with buckets
+- **place_fluids**: prevents players from placing fluids
 - **ignite-explosives**: prevents explosives from blowing up
 - **explosions-blocks**: prevents all explosions from destroying blocks
 - **explosions-entities**: prevents all explosions from damaging entities
