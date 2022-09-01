@@ -2,7 +2,9 @@
 
 # Installation
 
-As YAWP is only a server-side mod, you will only need it there. But I suggest also putting it into your modpack for the clients because the mod-file contains the resource pack with the language files. But you can of course extract the resource pack files and provide it automatically by your server when the clients are joining.
+As YAWP is only a server-side mod, you will only need it on your server. 
+
+But I suggest also putting it into your modpack for the clients because the mod-file contains the resource pack with the language files. You can of course also extract the resource pack files and provide it automatically by your server when the clients are connecting (via the `server.properties` file).
 
 # First startup
 
