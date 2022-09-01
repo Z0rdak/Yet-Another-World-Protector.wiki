@@ -1,0 +1,17 @@
+# Getting started with YAWP
+
+# Installation
+
+As YAWP is only a server-side mod, you will only need it there. But I suggest also putting it into your modpack for the clients because the mod-file contains the resource pack with the language files. But you can of course extract the resource pack files and provide it automatically by your server when the clients are joining.
+
+# First startup
+
+When first starting your server with YAWP installed, it will create three config files in `<worldname>/serverconfig`. To have a better understanding what the config files do refer to the [config page](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config).
+
+You will want to configure the `yawp-common.toml` file to fit your needs to get started using YAWP. E.g. Configuring who is able to use the YAWP commands by setting up the OP level or adding players with their UUID.
+
+Note that the `default_flags` set in the `yawp-region-defaults.toml` config file will be automatically applied to the dimensions when you start up your server the next time.
+
+# Recurring server start
+
+For now, there is nothing to be considered after the first startup. 
