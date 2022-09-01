@@ -15,3 +15,7 @@ Note that the `default_flags` set in the `yawp-region-defaults.toml` config file
 # Recurring server start
 
 For now, there is nothing to be considered after the first startup. 
+
+# Managing dimensional regions
+
+You'll need to have the permission set in the config to manage the dimensional regions, or you have to be the owner of a region. Note that even with the config permission, you'll not be able to bypass the regions flags. This is only possible as a member or owner of a region.
