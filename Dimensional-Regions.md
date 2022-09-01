@@ -14,5 +14,7 @@ The following Dimensional Regions are created whenever a player travels to a new
 
 Dimensional Regions can be managed only by their owners, or by players which have the required OP level or have an entry in the configuration.
 
+Members will only bypass flags, like owners do. Note that even with the permission from the config, you won't be able to bypass flags when you are not a member or an owner of a region.
+
 To manage Dimensional Regions, just use the `/wp dim <dim>` command. Where `<dim>` relates to the registry name of the dimension. E.g. for the overworld this would be `minecraft:overworld`, for the nether `minecraft:the_nether` and `minecraft:the_end` for the end dimension.
 But any other dimension either added by a mod or a data pack should work the same way.
