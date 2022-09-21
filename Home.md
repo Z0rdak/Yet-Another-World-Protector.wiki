@@ -29,9 +29,11 @@ There are more granular features planned for region affiliation in the future - 
 
 ![](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/main/web-resources/interactive-cli.png)
 
-## Local Regions
+## [Local Regions](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Local-Regions)
 
-- Not yet implemented, sorry. Stay tuned for updates!
+Local regions are for now in a preview state. Beta release 0.0.1.0-beta2 introduces local regions like the one you know from WorldProtector, with all their properties. 
+**BUT**: The checks for the region flags are not yet in place. You can still define flags, members, owner, area, etc. to a region, but the flags will not prevent players from doing 'bad' things. 
+Because the flag checks now involve also the dimensional regions and will be even more complicated in the future, this implementation is coming in the next update.
 
 ## Planned features
 
