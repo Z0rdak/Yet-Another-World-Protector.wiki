@@ -1,11 +1,8 @@
 # Overview
 
-These pages show all mod commands available to manage your regions. Currently, only the Dimensional Region commands are implemented.
+These pages show all mod commands available to manage your regions.
 
 Note: Journey Map also uses the ``/wp`` command. For this reason, YAWP offers ``/w-p`` or ``/yawp`` as alternatives.
-
-* `/wp help` - Shows mod help. Currently refers to the wiki.
-* `/wp dim ...` - Commands to manage Dimensional Regions.
 
 # Dimensional Regions
 
