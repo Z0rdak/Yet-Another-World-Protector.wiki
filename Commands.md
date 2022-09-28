@@ -56,7 +56,7 @@ The position arguments are vanilla X,Y,Z coordinates, which can be filled with T
 
 ## Creating a Local Region
 
-Due to implementation details, creating a regions is done via the `/wp dim <dim> create region <regionname> ...` command. 
+Due to implementation details, creating a regions is done via the `/wp dim <dim> create region <regionname> ...` [command](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Commands#dimensional-regions). 
 
 # Interactive Dimensional Region info 
 
