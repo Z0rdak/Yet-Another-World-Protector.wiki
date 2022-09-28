@@ -22,6 +22,9 @@ Without permission or being an owner, players are only allowed to use `/wp dim <
 * `/wp dim <dim> enable <true|false>` - Enables/disables the Dimensional Region
 * `/wp dim <dim> create region <regionname> <areaType> <pos1> <pos2> [<owner>]` - Creates a new Local Region in dimension with specified area type and selected area with an optional owner.
 
+![yawp-create-region](https://user-images.githubusercontent.com/18328939/192873138-5f4c1623-31e1-4bc0-b973-028612b45397.gif)
+
+
 Every <player> argument works with the usual [entity target selectors](https://minecraft.fandom.com/wiki/Target_selectors) like `@s`, `@a`, etc. The <team> arguments require an already defined [vanilla minecraft team](https://minecraft.fandom.com/wiki/Commands/team).
 
 # Local Regions
@@ -64,4 +67,8 @@ You can use the interactive links (indicated by the colored text) to copy comman
 Just hover over the links and read the hints to know what they are doing.
 
 ![Interactive cli](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/main/web-resources/interactive-cli.png)
+
+## Dimensional Region CLI
+
+![region-interactive-cli](https://user-images.githubusercontent.com/18328939/192873223-97342d27-8ad8-4731-bee6-075ede8e2f3f.gif "Creating a region")
 
