@@ -28,7 +28,7 @@ Every <player> argument works with the usual [entity target selectors](https://m
 
 The commands to manage the Local Regions can be used either by players which have the required OP level or have an entry in the [configuration](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config#common-config) or by their owners. Adding a player or a team as the Local Region owner allows full control over managing the region.
 
-Without permission or being an owner, players are only allowed to use `/wp region <dim> <region> info|list` commands to show information about the Local Region.
+Without permission or being an owner, players are only allowed to use `/wp region <dim> <region> info|list|state|spatial` commands to show information about the Local Region.
 
 * `/wp region <dim> <region>` - Displays the interactive info ofthe Local Region <region> in dimension <dim>.
 * `/wp region <dim> <region> info` - Same as the `/wp region <dim> <region>` command.
