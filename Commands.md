@@ -41,7 +41,7 @@ Without permission or being an owner, players are only allowed to use `/wp regio
 * `/wp region <dim> <region> state priority <priority>` - Sets the absolute priority for the Local Region to the specified amount. `<priority>` is an integer.
 * `/wp region <dim> <region> state priority +|- <priority>` - Increments/decrements the priority for the Local Region by the specified amount. `<priority>` is an integer.
 * `/wp region <dim> <region> spatial` - Shows the Local Regions spatial properties like area, teleport position and marked blocks.
-* `/wp region <dim> <region> list flag|owner|member/children` - List the Local Regions flags, owners, members or children defined in the region. When listing owners or members the teams and players can be furhter listed. 
+* `/wp region <dim> <region> list flag|owner|member/children` - List the Local Regions flags, owners, members or children defined in the region. When listing owners or members the teams and players can be further listed. 
 * `/wp region <dim> <region> area Cuboid <pos1> <pos2>` - Redefines the area of the Local Region as a Cuboid with the specified positions.
 * `/wp region <dim> <region> area Sphere <center-pos> <radius-pos>` - Redefines the area of the Local Region as a Sphere with the specified positions. 
 * `/wp region <dim> <region> add|remove flag <flag>` - Add/Remove flags (with default values) of the Local Region.
@@ -50,7 +50,7 @@ Without permission or being an owner, players are only allowed to use `/wp regio
 * `/wp region <dim> <region> add|remove child <child-region>` - Add/Remove child regions of the Local Region.
 * `/wp region <dim> <region> parent set <parent-region>` - Set the parent region of the Local Region.
 * `/wp region <dim> <region> parent clear` - Clears the parent region of the Local Region.
-* `/wp region <dim> <region> teleport <player>` - Teleport the selected player to the previous set position of the Local Region. Leaving player empty will teleport the executing player.
+* `/wp region <dim> <region> teleport <player>` - Teleport the selected player to the previous set position of the Local Region. Leaving the player argument empty will teleport the executing player.
 * `/wp region <dim> <region> teleport set <BlockPos>` - Set the teleport position of the Local Region.
 
 Every <player> argument works with the usual [entity target selectors](https://minecraft.fandom.com/wiki/Target_selectors) like `@s`, `@a`, etc. The <team> arguments require an already defined [vanilla minecraft team](https://minecraft.fandom.com/wiki/Commands/team).
