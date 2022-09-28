@@ -27,14 +27,23 @@ There are more granular features planned for region affiliation in the future - 
 
 ## [Dimensional Regions](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Dimensional-Regions)
 
-![](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/main/web-resources/interactive-cli.png)
+Dimensional Regions are a special kind of regions because they have no spatial restrictions. Dimensional Regions work like normal regions, but are tied to a dimension. They can have owners, members, flags and can be activated and deactivated.
+
+Dimensional Regions can not be created manually. They are in fact automatically generated with each new dimension. The first Dimensional Region for the overworld is created when the server is created. The following Dimensional Regions are created whenever a player travels to a new dimension, thus creating the new dimension with their respective Dimensional Region.
+
+![](https://cdn.modrinth.com/data/py6EMmAJ/images/9f9dd2c8c5d2f82ded6fca9f73ef0dd161dc35d1.png)
 
 ## [Local Regions](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Local-Regions)
+
+With Local Regions you are able to define areas in your world, which you want to protect from certain actions/events which are caused by players, other entities or the environment. You are able to define separate owners and members for owners by assigning vanilla teams and specific players to the region. The area can be defined (and changed) in different geometric shapes. E.g. Cuboid, Sphere and more to come.
+Furthermore, a region can have child regions and a parent region, which are considered with their corresponding flags. They also have a priority to manage overlapping regions. 
 
 Local regions are for now in a preview state. Beta release 0.0.1.0-beta2 introduces local regions like the one you know from WorldProtector, with all their properties. 
 
 **BUT**: The checks for the region flags are not yet in place. You can still define flags, members, owner, area, etc. to a region, but the flags will not prevent players from doing 'bad' things. 
 Because the flag checks now involve also the dimensional regions and will be even more complicated in the future, this implementation is coming in the next update.
+
+![](https://cdn.modrinth.com/data/py6EMmAJ/images/12e4cd2e56a77247e2e7b8d6212c84ab6b29276b.png)
 
 ## Planned features
 
@@ -42,9 +51,8 @@ There are a bunch of planned features on the development roadmap. The first goal
 
 After that, there are many more features planned. The following list is not comprehensive. Features marked with an Asterix are already partly implemented, but not yet available in the beta:
 
-* Regions with different shapes (Cuboid, Cylinder, Sphere, Prism, 3DPolygon)*
+* Regions with different shapes (Cylinder, Prism, 3DPolygon)*
 * The good old Region Marker*
-* Region hierarchy*
 * Region templates for easier managing same regions with different spatial properties
 * Different flag (Conditional, List, ...) types*
 * Region triggers for entering/leaving a region (for displaying messages, executing commands, etc)*
