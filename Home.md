@@ -49,7 +49,9 @@ Because the flag checks now involve also the dimensional regions and will be eve
 
 ![](https://cdn.modrinth.com/data/py6EMmAJ/images/12e4cd2e56a77247e2e7b8d6212c84ab6b29276b.png)
 
-## Planned features
+## Development Roadmap
+
+### Planned features
 
 There are a bunch of planned features on the development roadmap. The first goal for the official version 1.0 release is to cover all features from the [WorldProtector 1.16.5 port](https://github.com/Z0rdak/WorldProtector). 
 
@@ -64,3 +66,7 @@ After that, there are many more features planned. The following list is not comp
 * API to manage regions for other mods
 * Events for common regions actions (e.g. creating, deleting regions, adding owners, etc)
 * ...
+
+### Ports
+
+I am planning to port this mod to Fabric after I am done with the bulk of planned features. Due to my limited spare time, I cannot estimate a date for the Fabric-Port.
