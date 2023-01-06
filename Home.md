@@ -8,14 +8,18 @@ This mod will be released for Minecraft versions 1.16.5+. If you are living in t
 
 # Regions
 
-In YAWP there are different kinds of regions to protect your server: Dimensional Regions and normal, local Regions. Dimensional Regions are special regions which are tied to one dimension - like gamerule-flags for different dimensions - and normal, local Regions do have a spatial property which they are limited to.
+In YAWP there are different kinds of regions to protect your server: 
+* [Dimensional Regions](Dimensional-Regions), which cover a whole minecraft dimension   and
+* [Local Regions](Local-Regions), which are defined by marking an area. 
 
-## Flags
+These regions can be provided with [Flags](Flags) to prevent various actions and events.
 
-You can add rules to Dimensional or normal Regions with flags. If the flag is defined, it prevents the defined action associated with the flag. 
-See the [Flags](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Flags) page for more details about the different flags. 
+## [Flags](Flags)
 
-There will be more complex flags in the future, like conditional flags, flags to define a list of allowed blocks/entities/items/... and much more.
+Flags are basically rules you can add to Dimensional or Local Regions. If the flag is defined, it prevents the defined action associated with the flag. 
+See the [Flags](Flags) page for more details about the different flags. 
+
+There will be more complex flags in the future, like conditional flags, flags to define a list of allowed blocks/entities/items/... and much more. 
 
 ## Affiliation
 
