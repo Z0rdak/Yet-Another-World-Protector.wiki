@@ -53,10 +53,9 @@ Because the flag checks now involve also the dimensional regions and will be eve
 
 There are a bunch of planned features on the development roadmap. The first goal for the official version 1.0 release is to cover all features from the [WorldProtector 1.16.5 port](https://github.com/Z0rdak/WorldProtector). 
 
-After that, there are many more features planned. The following list is not comprehensive. Features marked with an Asterix are already partly implemented, but not yet available in the beta:
+After that, there are many more features planned. The following list is not comprehensive. Visit the project website on [Github](https://github.com/users/Z0rdak/projects/1) to get an up-to-date overview of planned features. Features marked with an Asterix are already partly implemented, but not yet available in the beta:
 
 * Regions with different shapes (Cylinder, Prism, 3DPolygon)*
-* The good old Region Marker*
 * Region templates for easier managing same regions with different spatial properties
 * Different flag (Conditional, List, ...) types*
 * Region triggers for entering/leaving a region (for displaying messages, executing commands, etc)*
