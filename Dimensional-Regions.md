@@ -1,6 +1,6 @@
 # Overview
 
-Dimensional Regions are a special kind of regions because they have no spatial restrictions. Dimensional Regions work like normal regions but are tied to a dimension.
+Dimensional Regions are a special kind of regions because they have no spatial restrictions. Dimensional Regions work like normal regions, but are tied to a dimension.
 
 They can have owners, members, flags and can be activated and deactivated. 
 
