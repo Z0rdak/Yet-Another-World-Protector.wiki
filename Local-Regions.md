@@ -1,11 +1,27 @@
 # Overview
 
-# Properties
+Local Regions a restricted to a defined area. The flags defined in the region only work in this confined area. The various properties of Local Regions are described below.
 
-## Spatial Properties
+# Flags
 
-## Hierarchy
+# Spatial Properties
 
-## State
+The Spacial Properties of a region describe the area the region is restricted to, the teleport position, the marked blocks to define the region area and lastly the type of the area.
 
-# Commands
+The AreaType defines the shape of the region. For now, the available AreaType is restricted to Cuboids. Future updates will bring more AreaTypes like Sphere, Cylinder, Prism and Polygon shapes. 
+
+Cuboid regions are defined by marking/supplying the diagonal opposite corner blocks.
+
+The teleport position is automatically set when defining a region. This is a default value, which is the center of the area. It can be overwritten with the command `/wp region <dim> <region> tp set <Block>` and teleport to by using `/wp region <dim> <region> tp set <Player>`.
+
+# Hierarchy
+
+Local Regions can have parents. Whenever a new Local Region is created without supplying a parent region, the parent is set to the Dimensional Region which the new Local Region is created in. 
+
+Local Regions can also have child regions. The children of a Local Regions need to be contained in the area of the parent region. The region hierarchy also defines the region priorities. Child regions always must have a higher priority than their parent. 
+
+## Overlapping regions
+
+# State
+
+The state of a Local Region includes the priority, the enabled state and the alert state.
