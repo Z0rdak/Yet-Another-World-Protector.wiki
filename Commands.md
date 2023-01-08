@@ -99,8 +99,9 @@ The command `/wp marker create <regionname> <parent>` can be used to create a ne
 You can use the interactive links (indicated by the colored text) to get command suggestions, which are copied automatically in your chat or to run them directly with a single click.
 Just hover over the links and read the hints to know what they are doing.
 
+## Local Region CLI
 
-![Interactive cli](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/main/web-resources/interactive-cli.png)
+![Interactive-cli](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/main/web-resources/interactive-cli.png)
 
 ## Dimensional Region CLI
 
