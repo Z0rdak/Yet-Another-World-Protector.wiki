@@ -102,9 +102,9 @@ Just hover over the links and read the hints to know what they are doing.
 ## Local Region CLI
 
 
-![Interactive-cli](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/interactive-cli.png?raw=true)
+![local-interactive-cli](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/region-interactive-cli.gif?raw=true)
 
 ## Dimensional Region CLI
 
-![region-interactive-cli](https://user-images.githubusercontent.com/18328939/192873223-97342d27-8ad8-4731-bee6-075ede8e2f3f.gif "Creating a region")
+![dim-interactive-cli](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/interactive-cli.png?raw=true)
 
