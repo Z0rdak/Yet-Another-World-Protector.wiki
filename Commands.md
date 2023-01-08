@@ -77,7 +77,7 @@ The arguments are explained as follows:
 2. Use the command `/wp marker create <regionname> [<parent>]` to create a new region.
 
 The arguments are explained as follows:
-* `<regionname>`: is the same as before
+* `<regionname>`: the name of the region you want to create. Duplicate region names in the same dimensions are not allowed.
 * `[<parent>]`: is an optional parent region for the new region. 
 
 The CLI only lists Local Regions as potential parents which you own yourself. A new region without a parent argument will be created as a child region of the Dimensional Region you are currently in. This requires the appropriate permission to do so. You either need to be an owner of the Dimensional Region OR you need permissions from the configuration.
