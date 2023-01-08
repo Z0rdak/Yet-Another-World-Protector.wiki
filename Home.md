@@ -43,8 +43,11 @@ Dimensional Regions can not be created manually. They are in fact automatically 
 
 ## [Local Regions](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Local-Regions)
 
-With Local Regions you are able to define areas in your world, which you want to protect from certain actions/events which are caused by players, other entities or the environment. You are able to define separate owners and members for owners by assigning vanilla teams and specific players to the region. The area can be defined (and changed) in different geometric shapes. ~E.g. Cuboid, Sphere and more to come.~ For now limited to Cuboid shape.
-Furthermore, a region can have child regions and a parent region, which are considered with their corresponding flags. They also have a priority to manage overlapping regions. 
+With Local Regions you are able to define areas in your world, which you want to protect from certain actions/events which are caused by players, other entities or the environment. You are able to define separate owners and members for owners by assigning vanilla teams and specific players to the region. 
+
+The area can be defined (and changed) in different geometric shapes. ~E.g. Cuboid, Sphere and more to come.~ For now limited to Cuboid shape.
+Furthermore, a region can have child regions and a parent region, which are considered with their corresponding flags. 
+They also have a priority to manage overlapping regions. 
 
 ![](https://cdn.modrinth.com/data/py6EMmAJ/images/12e4cd2e56a77247e2e7b8d6212c84ab6b29276b.png)
 
