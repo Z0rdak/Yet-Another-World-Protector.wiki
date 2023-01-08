@@ -40,15 +40,14 @@ Without permission or being an owner, players are only allowed to use `/wp regio
 * `/wp region <dim> <region> spatial` - Shows the Local Regions spatial properties like area, teleport position and marked blocks.
 * `/wp region <dim> <region> list flag|owner|member/children` - List the Local Regions flags, owners, members or children defined in the region. When listing owners or members the teams and players can be further listed. 
 * `/wp region <dim> <region> area Cuboid <pos1> <pos2>` - Redefines the area of the Local Region as a Cuboid with the specified positions.
-* `/wp region <dim> <region> area Sphere <center-pos> <radius-pos>` - Redefines the area of the Local Region as a Sphere with the specified positions. 
 * `/wp region <dim> <region> add|remove flag <flag>` - Add/Remove flags (with default values) of the Local Region.
 * `/wp region <dim> <region> add|remove player <affiliation> <player>` - Add/Remove players of the Local Region with the specified affiliation.
 * `/wp region <dim> <region> add|remove team <affiliation> <team>` - Add/Remove teams of the Local Region with the specified affiliation.
 * `/wp region <dim> <region> add|remove child <child-region>` - Add/Remove child regions of the Local Region.
 * `/wp region <dim> <region> parent set <parent-region>` - Set the parent region of the Local Region.
 * `/wp region <dim> <region> parent clear` - Clears the parent region of the Local Region.
-* `/wp region <dim> <region> teleport <player>` - Teleport the selected player to the previous set position of the Local Region. Leaving the player argument empty will teleport the executing player.
-* `/wp region <dim> <region> teleport set <BlockPos>` - Set the teleport position of the Local Region.
+* `/wp region <dim> <region> tp <player>` - Teleport the selected player to the previous set position of the Local Region. Leaving the player argument empty will teleport the executing player.
+* `/wp region <dim> <region> tp set <BlockPos>` - Set the teleport position of the Local Region.
 
 Every <player> argument works with the usual [entity target selectors](https://minecraft.fandom.com/wiki/Target_selectors) like `@s`, `@a`, etc. The <team> arguments require an already defined [vanilla minecraft team](https://minecraft.fandom.com/wiki/Commands/team).
 
@@ -56,7 +55,37 @@ The position arguments are vanilla X,Y,Z coordinates, which can be filled with T
 
 ## Creating a Local Region
 
-Due to implementation details, creating a regions is done via the `/wp dim <dim> create region <regionname> ...` [command](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Commands#dimensional-regions). 
+There are two ways of creating a region:
+
+1. Using the CLI
+2. Using the RegionMarker in combination with the CLI
+
+In order to create a region, you will need the appropriate permissions. You must either be an owner of the Dimensional Region you are currently in, or the owner of a Local Region where you would want to add a child region.
+
+### Creating a region with the CLI
+
+The command `/wp dim <dim> create region <regionname> Cuboid <Pos1> <Pos2> [<owner>]` allows you to create a region using purely the command line. This command can be executed by either a player in game or from the server console.
+
+The arguments are explained as follows: 
+* <dim>: is the dimension in which you want to create a new region (e.g. 'minecraft:overworld')
+* <regionname>: the name of the region you want to create. Duplicate region names in the same dimensions are not allowed.
+* <Pos1> and <Pos2>: are BlockPositions (X,Y,Z). They can be autofilled with tab when you are looking at a block in game.
+* [<owner>]: the owner argument is optional. It can be used to define an owner of the region.
+
+### Creating a region with the RegionMarker
+
+1. Use the RegionMarker to mark two Blocks, defining the area of the Region. 
+2. Use the command `/wp marker create <regionname> [<parent>]` to create a new region.
+
+The arguments are explained as follows:
+* <regionname>: is the same as before
+* [<parent>]: is an optional parent region for the new region. 
+
+The CLI only lists Local Regions as parents which you are yourself owner of. A new region without a parent argument will be created as a child region of the Dimensional Region you are currently in. This requires the appropriate permission to do so. You either need to be an owner of the Dimensional Region OR you need permissions from the configuration.
+
+# RegionMarker commands
+
+* TBD 
 
 # Interactive Dimensional Region info 
 
