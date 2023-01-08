@@ -96,8 +96,9 @@ The command `/wp marker create <regionname> <parent>` can be used to create a ne
 
 # Interactive Dimensional Region info 
 
-You can use the interactive links (indicated by the colored text) to get command suggestions, which are copied automatically in your chat, or to run them directly with a single click.
+You can use the interactive links (indicated by the colored text) to get command suggestions, which are copied automatically in your chat or to run them directly with a single click.
 Just hover over the links and read the hints to know what they are doing.
+
 
 ![Interactive cli](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/main/web-resources/interactive-cli.png)
 
