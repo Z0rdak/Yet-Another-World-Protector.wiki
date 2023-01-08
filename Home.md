@@ -27,6 +27,8 @@ Regions can have owners and normal members. Owners are allowed to manage the reg
 
 Owners/Members can be individual players or a [team](https://minecraft.fandom.com/wiki/Commands/team).
 
+This allows you to create regions and assign players as their owners. They can then manage their regions themselves and add other players to them, as well as create their own sub-regions within their regions.
+
 There are more granular features planned for region affiliation in the future - each affiliation with different permissions.
 
 ## [Dimensional Regions](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Dimensional-Regions)
