@@ -17,4 +17,4 @@
 
 # Region related questions
 
-* Q1: [Who do I create a region?](Commands##Creating-a-Local-Region)
+* Q1: [Who do I create a region?](Commands#creating-a-local-region)
