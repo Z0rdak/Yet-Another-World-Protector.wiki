@@ -8,7 +8,7 @@ See command [reference](Commands) for how to manage flags for Dimensional and Lo
   <summary> Flag list (click me):</summary>
 
 - **break_blocks**: prevents players from breaking blocks
-- **break_entities**: prevents players from breaking title entity blocks*
+- **break_entities**: prevents players from breaking title entity blocks¹
 - **place_blocks**: prevents players from placing blocks
 - **scoop_fluids**: prevents players from scooping up fluids with buckets
 - **place_fluids**: prevents players from placing fluids
@@ -76,14 +76,15 @@ See command [reference](Commands) for how to manage flags for Dimensional and Lo
 - **use-portal-monsters**: prevents monster entities from using portals
 - **use-portal-minecarts**: prevents minecart entities from using portals
 - **use-portal-items**: prevents item entities from using portals
-- **explosions-blocks**: prevents all explosions from destroying blocks* 
-- **explosions-entities**: prevents all explosions from damaging entities*
-- **creeper-explosions-blocks**: prevents explosions caused by Creepers to destroy blocks*
-- **creeper-explosions-entities**: prevents explosions caused by Creepers to damage entities*
-- **other-explosions-blocks**: prevents all other explosions from destroying blocks*
-- **other-explosions-entities**: prevents all other explosions from damaging entities*
+- **explosions-blocks**: prevents all explosions from destroying blocks²
+- **explosions-entities**: prevents all explosions from damaging entities²
+- **creeper-explosions-blocks**: prevents explosions caused by Creepers to destroy blocks²
+- **creeper-explosions-entities**: prevents explosions caused by Creepers to damage entities²
+- **other-explosions-blocks**: prevents all other explosions from destroying blocks²
+- **other-explosions-entities**: prevents all other explosions from damaging entities²
 
 </details>
 
-* Flag currently only working in Dimensional Regions
-** Item Frames, Paintings and Armor Stands are included per default, other Tile Entities need to be added to the config
+
+¹ Item Frames, Paintings and Armor Stands are included per default, other Tile Entities need to be added to the config
+² Flag currently only working in Dimensional Regions
