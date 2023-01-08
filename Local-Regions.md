@@ -30,10 +30,15 @@ Local Regions can have parents. Whenever a new Local Region is created without s
 
 Local Regions can also have child regions. The children of a Local Regions need to be contained in the area of the parent region. The region hierarchy also defines the region priorities. Child regions always must have a higher priority than their parent. 
 
-## Overlapping regions
-
 # State
 
 ![local-region-state](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/local-state.png?raw=true)
 
-The state of a Local Region includes the priority, the enabled state and the alert state.
+The state of a Local Region includes the priority, the enabled state and the alert state. If the enabled state is off, the flags are all deactivated. The alert state enables and disables messages sent to the player to inform them that a specific action is denied by a flag in this region.
+
+## Overlapping regions
+
+Beside having child regions, you will sometimes have overlapping regions which are not directly related as parent or child. These overlapping regions do need to have different priorities to work properly. 
+
+If a region is overlapping with another region, you'll need to adjust the priority for them to make the flags work properly. The higher the
+number, the higher the regions' priority.
