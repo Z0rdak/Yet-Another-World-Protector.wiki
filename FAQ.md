@@ -18,4 +18,4 @@
 # Region related questions
 
 * [How do I create a region?](Commands#creating-a-local-region)
-* [Can I 'give' a player a region for themselves to manage?](wiki#affiliation)
+* [Can I 'give' a player a region for themselves to manage?](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki#affiliation)
