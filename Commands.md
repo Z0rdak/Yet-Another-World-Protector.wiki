@@ -18,11 +18,12 @@ Without permission or being an owner, players are only allowed to use `/wp dim <
 * `/wp dim <dim> add|remove team <affiliation> <team>` - Manage teams of the Dimensional Region
 * `/wp dim <dim> enable <true|false>` - Enables/disables the Dimensional Region
 * `/wp dim <dim> create region <regionname> <areaType> <pos1> <pos2> [<owner>]` - Creates a new Local Region in dimension with specified area type and selected area with an optional owner.
+* `/wp dim <dim> delete <regionname> [-y]` will attempt to delete a region. Use -y to confirm the deletion of a region. Regions with children cannot be deleted at this point.
 
 ![yawp-create-region](https://user-images.githubusercontent.com/18328939/192873138-5f4c1623-31e1-4bc0-b973-028612b45397.gif)
 
 
-Every <player> argument works with the usual [entity target selectors](https://minecraft.fandom.com/wiki/Target_selectors) like `@s`, `@a`, etc. The <team> arguments require an already defined [vanilla minecraft team](https://minecraft.fandom.com/wiki/Commands/team).
+Every `<player>` argument works with the usual [entity target selectors](https://minecraft.fandom.com/wiki/Target_selectors) like `@s`, `@a`, etc. The <team> arguments require an already defined [vanilla minecraft team](https://minecraft.fandom.com/wiki/Commands/team).
 
 # Local Regions
 
@@ -44,12 +45,10 @@ Without permission or being an owner, players are only allowed to use `/wp regio
 * `/wp region <dim> <region> add|remove player <affiliation> <player>` - Add/Remove players of the Local Region with the specified affiliation.
 * `/wp region <dim> <region> add|remove team <affiliation> <team>` - Add/Remove teams of the Local Region with the specified affiliation.
 * `/wp region <dim> <region> add|remove child <child-region>` - Add/Remove child regions of the Local Region.
-* `/wp region <dim> <region> parent set <parent-region>` - Set the parent region of the Local Region.
-* `/wp region <dim> <region> parent clear` - Clears the parent region of the Local Region.
 * `/wp region <dim> <region> tp <player>` - Teleport the selected player to the previous set position of the Local Region. Leaving the player argument empty will teleport the executing player.
 * `/wp region <dim> <region> tp set <BlockPos>` - Set the teleport position of the Local Region.
 
-Every <player> argument works with the usual [entity target selectors](https://minecraft.fandom.com/wiki/Target_selectors) like `@s`, `@a`, etc. The <team> arguments require an already defined [vanilla minecraft team](https://minecraft.fandom.com/wiki/Commands/team).
+Every `<player>` argument works with the usual [entity target selectors](https://minecraft.fandom.com/wiki/Target_selectors) like `@s`, `@a`, etc. The <team> arguments require an already defined [vanilla minecraft team](https://minecraft.fandom.com/wiki/Commands/team).
 
 The position arguments are vanilla X,Y,Z coordinates, which can be filled with TAB by looking at a block.
 
@@ -85,11 +84,19 @@ The CLI only lists Local Regions as potential parents which you own yourself. A 
 
 # RegionMarker commands
 
-* TBD 
+The RegionMarker are used to mark areas for easy region creation. Right-click two blocks to mark a Cuboid area to create a new region. After you have selected two blocks, the RegionMarker name will have a green start (*) in its item name to indicate that you have marked enough blocks to create a new region. 
+
+Right-clicking more than two times will again mark the first position, clicking again marks the second, the first, and so on...
+
+You can obtain the RegionMarker by using the command `/wp marker give [<player>]` or by renaming a vanilla Stick item in an anvil to 'RegionMarker'.
+
+The command `/wp marker reset` resets the data of the RegionMarker (e.g. marked blocks) if necessary. 
+
+The command `/wp marker create <regionname> <parent>` can be used to create a new region, if the marked area is valid. See above: [Creating a region with the RegionMarker](Commands#creating-a-region-with-the-regionmarker).
 
 # Interactive Dimensional Region info 
 
-You can use the interactive links (indicated by the colored text) to copy commands into your chat or run them directly with a single click.
+You can use the interactive links (indicated by the colored text) to get command suggestions, which are copied automatically in your chat, or to run them directly with a single click.
 Just hover over the links and read the hints to know what they are doing.
 
 ![Interactive cli](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/main/web-resources/interactive-cli.png)
