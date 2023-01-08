@@ -29,6 +29,8 @@ Owners/Members can be individual players or a [team](https://minecraft.fandom.co
 
 This allows you to create regions and assign players as their owners. They can then manage their regions themselves and add other players to them, as well as create their own sub-regions within their regions.
 
+If you have trouble with setting up regions, visit the discord for help.
+
 There are more granular features planned for region affiliation in the future - each affiliation with different permissions.
 
 ## [Dimensional Regions](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Dimensional-Regions)
