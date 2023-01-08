@@ -6,6 +6,10 @@ Local Regions a restricted to a defined area. The flags defined in the region on
 
 # Flags
 
+Flags can be added and remove like for the Dimensional Regions. The CLI allows easy removal and adding via interactive links.
+
+![local-flags](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/local-flags.png?raw=true)
+
 # Spatial Properties
 
 ![local-region-spatial](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/local-spatial.png?raw=true)
