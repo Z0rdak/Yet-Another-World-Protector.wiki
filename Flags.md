@@ -87,4 +87,5 @@ See command [reference](Commands) for how to manage flags for Dimensional and Lo
 
 
 ¹ Item Frames, Paintings and Armor Stands are included per default, other Tile Entities need to be added to the config
+
 ² Flag currently only working in Dimensional Regions
