@@ -1,4 +1,4 @@
-# Frequently Asked Questions
+# Common Questions
 
 - **Q**: Is YAWP available for the Fabric Modloader?
 - **A**: No. At this time YAWP has no Fabric port, but if the demand is big enough after the first full release, I will consider it.
@@ -14,3 +14,7 @@
 
 - **Q**: Why are not all commands with ``/wp <command>`` working and prompting errors?
 - **A**: JourneyMap also uses the ``/wp`` command. Try using ``/w-p`` or ``/yawp`` instead.
+
+# Region related questions
+
+* Q1: [Who do I create a region?](Commands##Creating-a-Local-Region)
