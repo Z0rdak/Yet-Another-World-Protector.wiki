@@ -2,9 +2,13 @@
 
 Local Regions a restricted to a defined area. The flags defined in the region only work in this confined area. The various properties of Local Regions are described below.
 
+![local-interactive-cli-info](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/local-interactive-cli-info.png?raw=true)
+
 # Flags
 
 # Spatial Properties
+
+![local-region-spatial](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/local-spatial.png?raw=true)
 
 The Spacial Properties of a region describe the area the region is restricted to, the teleport position, the marked blocks to define the region area and lastly the type of the area.
 
@@ -16,6 +20,8 @@ The teleport position is automatically set when defining a region. This is a def
 
 # Hierarchy
 
+![local-info](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/local-info.png?raw=true)
+
 Local Regions can have parents. Whenever a new Local Region is created without supplying a parent region, the parent is set to the Dimensional Region which the new Local Region is created in. 
 
 Local Regions can also have child regions. The children of a Local Regions need to be contained in the area of the parent region. The region hierarchy also defines the region priorities. Child regions always must have a higher priority than their parent. 
@@ -23,5 +29,7 @@ Local Regions can also have child regions. The children of a Local Regions need 
 ## Overlapping regions
 
 # State
+
+![local-region-state](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/local-state.png?raw=true)
 
 The state of a Local Region includes the priority, the enabled state and the alert state.
