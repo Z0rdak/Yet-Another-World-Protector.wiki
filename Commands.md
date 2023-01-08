@@ -101,7 +101,8 @@ Just hover over the links and read the hints to know what they are doing.
 
 ## Local Region CLI
 
-![Interactive-cli](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/main/web-resources/interactive-cli.png)
+
+![Interactive-cli](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/interactive-cli.png?raw=true)
 
 ## Dimensional Region CLI
 
