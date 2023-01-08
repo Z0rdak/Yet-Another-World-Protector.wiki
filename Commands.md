@@ -76,6 +76,8 @@ The arguments are explained as follows:
 1. Use the RegionMarker to mark two Blocks, defining the area of the Region. 
 2. Use the command `/wp marker create <regionname> [<parent>]` to create a new region.
 
+![](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/regionmarker.png?raw=true)
+
 The arguments are explained as follows:
 * `<regionname>`: the name of the region you want to create. Duplicate region names in the same dimensions are not allowed.
 * `[<parent>]`: is an optional parent region for the new region. 
