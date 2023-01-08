@@ -18,4 +18,4 @@
 # Region related questions
 
 * [How do I create a region?](Commands#creating-a-local-region)
-* [Can I 'give' a player a region for themselves to manage?](Home#affiliation)
+* [Can I 'give' a player a region for themselves to manage?](affiliation)
