@@ -1,6 +1,6 @@
 # Overview
 
-Currently, there are **50+ flags** available. Click below to show the complete list.
+Currently, there are **70+ flags** available. Click below to show the complete list.
 
 See command [reference](Commands) for how to manage flags for Dimensional and Local Regions.
 
