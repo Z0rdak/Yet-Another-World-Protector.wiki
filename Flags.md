@@ -5,7 +5,7 @@ Currently, there are **50+ flags** available. Click below to show the complete l
 See command [reference](Commands) for how to manage flags for Dimensional and Local Regions.
 
 <details>
-  <summary> Flag list (`>click me<`):</summary>
+  <summary> Flag list (>click me<):</summary>
 
 - **break_blocks**: prevents players from breaking blocks
 - **break_entities**: prevents players from breaking title entity blocks¹
