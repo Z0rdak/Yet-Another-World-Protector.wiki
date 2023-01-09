@@ -25,6 +25,7 @@ See command [reference](Commands) for how to manage flags for Dimensional and Lo
 - **animal-taming**: prevents players from taming animals
 - **animal-breeding**: prevents players from breeding animals
 - **animal-mounting**: prevents players from mounting animals
+- **animal-unmounting**: prevents players from mounting animals³
 - **spawning-all**: prevents spawning of all entities
 - **spawning-monster**: prevents spawning of monsters
 - **spawning-animal**: prevents spawning of animals
@@ -89,3 +90,5 @@ See command [reference](Commands) for how to manage flags for Dimensional and Lo
 ¹ Item Frames, Paintings and Armor Stands are included per default, other Tile Entities need to be added to the config
 
 ² Flag currently only working in Dimensional Regions
+
+³ Flag only supported for version 1.18+
