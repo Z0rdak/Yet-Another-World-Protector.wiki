@@ -25,7 +25,7 @@ See command [reference](Commands) for how to manage flags for Dimensional and Lo
 | animal-taming               | prevents players from taming animals                                                     | yes      | yes          | yes | Local And Dimension |
 | animal-breeding             | prevents players from breeding animals                                                   | yes      | yes          | yes | Local And Dimension |
 | animal-mounting             | prevents players from mounting animals                                                   | yes      | yes          | yes | Local And Dimension |
-| animal-unmounting           | prevents players from mounting animals                                                   | no       | yes          | yes | Local And Dimension |
+| animal-unmounting           | prevents players from unmounting animals                                                   | no       | yes          | yes | Local And Dimension |
 | spawning-all                | prevents spawning of all entities                                                        | yes      | yes          | yes | Local And Dimension |
 | spawning-monster            | prevents spawning of monsters                                                            | yes      | yes          | yes | Local And Dimension |
 | spawning-animal             | prevents spawning of animals                                                             | yes      | yes          | yes | Local And Dimension |
