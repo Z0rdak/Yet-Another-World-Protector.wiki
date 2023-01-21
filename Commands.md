@@ -2,8 +2,6 @@
 
 These pages show all mod commands available to manage your regions.
 
-Note: Journey Map also uses the ``/wp`` command. For this reason, YAWP offers ``/w-p`` or ``/yawp`` as alternatives.
-
 # Dimensional Regions
 
 The commands to manage the dimensional regions can be used either by players which have the required OP level or have an entry in the [configuration](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config#common-config) or by their owners. Adding a player or a team as the Dimensional Region owner allows full control over managing the region.
