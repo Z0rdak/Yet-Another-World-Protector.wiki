@@ -52,6 +52,7 @@ Currently, there are **70+ flags** available. See command [reference](Commands) 
 | level-freeze                | prevents the player levels from increasing/decreasing (xp orbs will still be picked up)  | yes      | yes          | yes | Local And Dimension |
 | xp-freeze                   | prevents the player from gaining xp from xp orbs                                         | yes      | yes          | yes | Local And Dimension |
 | knockback-players           | prevents players from knocking back other players                                        | yes      | yes          | yes | Local And Dimension |
+| no-pvp                      | prevents players from damaging other players (PvP)                                       | yes      | yes          | yes | Local And Dimension |
 | melee-players               | prevents players from damaging other players with melee attacks (PvP)                    | yes      | yes          | yes | Local And Dimension |
 | melee-animals               | prevents players from damaging animals with melee attacks                                | yes      | yes          | yes | Local And Dimension |
 | melee-villagers             | prevents players from damaging villagers with melee attacks                              | yes      | yes          | yes | Local And Dimension |
@@ -75,12 +76,12 @@ Currently, there are **70+ flags** available. See command [reference](Commands) 
 | use-portal-monsters         | prevents monster entities from using portals                                             | yes      | yes          | yes | Local And Dimension |
 | use-portal-minecarts        | prevents minecart entities from using portals                                            | yes      | yes          | yes | Local And Dimension |
 | use-portal-items            | prevents item entities from using portals                                                | yes      | yes          | yes | Local And Dimension |
-| explosions-blocks           | prevents all explosions from destroying blocks                                           | yes      | yes          | yes | Only Dimension |
-| explosions-entities         | prevents all explosions from damaging entities                                           | yes      | yes          | yes | Only Dimension |
-| creeper-explosions-blocks   | prevents explosions caused by Creepers to destroy blocks                                 | yes      | yes          | yes | Only Dimension |
-| creeper-explosions-entities | prevents explosions caused by Creepers to damage entities                                | yes      | yes          | yes | Only Dimension |
-| other-explosions-blocks     | prevents all other explosions from destroying blocks                                     | yes      | yes          | yes | Only Dimension |
-| other-explosions-entities   | prevents all other explosions from damaging entities                                     | yes      | yes          | yes | Only Dimension |
+| explosions-blocks           | prevents all explosions from destroying blocks                                           | yes      | yes          | yes | Local And Dimension |
+| explosions-entities         | prevents all explosions from damaging entities                                           | yes      | yes          | yes | Local And Dimension |
+| creeper-explosions-blocks   | prevents explosions caused by Creepers to destroy blocks                                 | yes      | yes          | yes | Local And Dimension |
+| creeper-explosions-entities | prevents explosions caused by Creepers to damage entities                                | yes      | yes          | yes | Local And Dimension |
+| other-explosions-blocks     | prevents all other explosions from destroying blocks                                     | yes      | yes          | yes | Local And Dimension |
+| other-explosions-entities   | prevents all other explosions from damaging entities                                     | yes      | yes          | yes | Local And Dimension |
 
 
 ¹ Item Frames, Paintings and Armor Stands are included per default, other Tile Entities need to be added to the config
