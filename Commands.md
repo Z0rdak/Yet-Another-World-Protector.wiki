@@ -88,7 +88,7 @@ The RegionMarker are used to mark areas for easy region creation. Right-click tw
 
 Right-clicking more than two times will again mark the first position, clicking again marks the second, the first, and so on...
 
-You can obtain the RegionMarker by using the command `/wp marker give [<player>]` or by renaming a vanilla Stick item in an anvil to 'RegionMarker'.
+You can obtain the RegionMarker by using the command `/wp marker give` or by renaming a vanilla Stick item in an anvil to 'RegionMarker'.
 
 The command `/wp marker reset` resets the data of the RegionMarker (e.g. marked blocks) if necessary. 
 
