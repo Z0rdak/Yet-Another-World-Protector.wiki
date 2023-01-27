@@ -1,6 +1,6 @@
 # Overview
 
-These pages show all mod commands available to manage your regions.
+These pages show all mod commands available to manage your regions. The base command for YAWP is `/wp` with `/yawp` as an alternative.
 
 # Dimensional Regions
 
