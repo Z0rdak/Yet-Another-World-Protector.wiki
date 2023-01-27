@@ -14,8 +14,6 @@ The configuration is split in different files, covering different topics.
 
 * `command_op_level` - This controls the OP level which is required to execute the mods commands.
 
-* `w_command_alt` - This sets the default base command for the mod. By default, this is `/wp`. But some mods are known (e.g. Journey Map) to interfere with this setting.
-
 * `players_with_permission` - This is a list of player UUIDs for players which have the permission to use the mods commands regardless of their OP level. You need to provide the full UUID, not the trimmed version. See: [How to get your UUID](https://mcuuid.net/).
 
 ## Flag config
