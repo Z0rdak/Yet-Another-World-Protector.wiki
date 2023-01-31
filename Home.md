@@ -4,6 +4,8 @@ Yet Another World Protector, or YAWP for short, is a server-side mod which allow
 
 ***The mod is currently in its beta state, with many features not yet implemented but to come. These features will include most of the things you know from WorldProtector and WorldGuard.***
 
+***The port for Fabric 1.18.2 and 1.19.2 is currently in development!***
+
 This mod will be released for Minecraft versions 1.16.5+. If you are living in the past and are looking for a version for Minecraft 1.12.2, I suggest looking into using [WorldDefender](https://www.curseforge.com/minecraft/mc-mods/world-defender).
 
 # Regions
@@ -60,7 +62,8 @@ There are a bunch of planned features on the development roadmap. The first goal
 After that, there are many more features planned. The following list is not comprehensive. Visit the project website on [Github](https://github.com/users/Z0rdak/projects/1) to get an up-to-date overview of planned features. Features marked with an Asterix are already partly implemented, but not yet available in the beta:
 
 * Regions with different shapes (Cylinder, Prism, 3DPolygon)*
-* Region templates for easier managing same regions with different spatial properties
+* Region templates for easier managing similar regions with different spatial properties
+* More flags
 * Different flag (Conditional, List, ...) types*
 * Region triggers for entering/leaving a region (for displaying messages, executing commands, etc)*
 * Define your own region affiliation for more granular management of regions*
@@ -68,7 +71,3 @@ After that, there are many more features planned. The following list is not comp
 * API to manage regions for other mods
 * Events for common regions actions (e.g. creating, deleting regions, adding owners, etc)
 * ...
-
-### Ports
-
-I am planning to port this mod to Fabric after I am done with the bulk of planned features. Due to my limited spare time, I cannot estimate a date for the Fabric-Port.
