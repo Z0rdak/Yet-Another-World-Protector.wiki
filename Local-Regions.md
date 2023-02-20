@@ -30,6 +30,15 @@ Local Regions can have parents. Whenever a new Local Region is created without s
 
 Local Regions can also have child regions. The children of a Local Regions need to be contained in the area of the parent region. The region hierarchy also defines the region priorities. Child regions always must have a higher priority than their parent. 
 
+The following table show how flags are handled for region hierarchies:
+
+|Parent       | Child           | Result |
+|-------------|-----------------|--------| 
+|flag set     | flag set        | deny   |
+|flag not set | flag set        | deny   |
+|flag set     | flag not set    | allow  |
+|flag set     | no child region | allow  |
+
 # State
 
 ![local-region-state](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/local-state.png?raw=true)
