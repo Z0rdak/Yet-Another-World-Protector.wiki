@@ -33,11 +33,11 @@ Local Regions can also have child regions. The children of a Local Regions need 
 The following table show how flags are handled for region hierarchies:
 
 |Parent       | Child           | Result |
-|-------------|-----------------|--------| 
+|-------------|-----------------|--------|
 |flag set     | flag set        | deny   |
 |flag not set | flag set        | deny   |
 |flag set     | flag not set    | allow  |
-|flag set     | no child region | allow  |
+|flag set     | no child region | deny   |
 
 # State
 
