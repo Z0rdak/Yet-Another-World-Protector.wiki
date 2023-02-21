@@ -1,6 +1,6 @@
 # Overview
 
-These pages show all mod commands available to manage your regions. The base command for YAWP is `/wp` with `/yawp` as an alternative.
+These pages show all mod commands available to manage your regions. The base command for YAWP is `/wp` or `/yawp`. This is configurable. See [Config](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config#common-config).
 
 # Dimensional Regions
 
