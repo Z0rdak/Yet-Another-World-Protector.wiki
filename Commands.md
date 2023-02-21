@@ -12,7 +12,8 @@ Without permission or being an owner, players are only allowed to use `/wp dim <
 
 * `/wp dim <dim>` - Shows the interactive info about the Dimensional Region for dimension <dim>.
 * `/wp dim <dim> info` - Same as the `/wp dim <dim>` command.
-* `/wp dim <dim> list region|flag|owner|player` - List regions, flags, owners and members defined in the region.
+* `/wp dim <dim> list region|flag|owner|player [<page>]` - List regions, flags, owners and members defined in the region.
+`page` indicates the page for the pagination, this is optional and will default to 0 for the first page. Note that pagination is not displayed, if only one page exists.
 * `/wp dim <dim> add|remove flag <flag>` - Manage flags of the Dimensional Region
 * `/wp dim <dim> add|remove player <affiliation> <player>` - Manage Players of the Dimensional Region
 * `/wp dim <dim> add|remove team <affiliation> <team>` - Manage teams of the Dimensional Region
@@ -39,7 +40,8 @@ Without permission or being an owner, players are only allowed to use `/wp regio
 * `/wp region <dim> <region> state priority <priority>` - Sets the absolute priority for the Local Region to the specified amount. `<priority>` is an integer.
 * `/wp region <dim> <region> state priority +|- <priority>` - Increments/decrements the priority for the Local Region by the specified amount. `<priority>` is an integer.
 * `/wp region <dim> <region> spatial` - Shows the Local Regions spatial properties like area, teleport position and marked blocks.
-* `/wp region <dim> <region> list flag|owner|member/children` - List the Local Regions flags, owners, members or children defined in the region. When listing owners or members the teams and players can be further listed. 
+* `/wp region <dim> <region> list flag|owner|member/children [<page>]` - List the Local Regions flags, owners, members or children defined in the region. When listing owners or members, the teams and players can be further listed.  
+`page` indicates the page for the pagination, this is optional and will default to 0 for the first page. Note that pagination is not displayed, if only one page exists.
 * `/wp region <dim> <region> area Cuboid <pos1> <pos2>` - Redefines the area of the Local Region as a Cuboid with the specified positions.
 * `/wp region <dim> <region> add|remove flag <flag>` - Add/Remove flags (with default values) of the Local Region.
 * `/wp region <dim> <region> add|remove player <affiliation> <player>` - Add/Remove players of the Local Region with the specified affiliation.
