@@ -2,6 +2,8 @@
 
 These pages show all mod commands available to manage your regions. The base command for YAWP is `/wp` or `/yawp`. This is configurable. See [Config](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config#common-config).
 
+Usually you would start by display information about the dimension you are standing in (by using `/wp dim <dim> info`) and go from there with the help of the interactive CLI. This way you can mostly avoid using commands manually.
+
 # Dimensional Regions
 
 The commands to manage the dimensional regions can be used either by players which have the required OP level or have an entry in the [configuration](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config#common-config) or by their owners. Adding a player or a team as the Dimensional Region owner allows full control over managing the region.
