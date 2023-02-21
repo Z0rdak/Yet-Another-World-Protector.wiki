@@ -12,9 +12,13 @@ The configuration is split in different files, covering different topics.
 
 * `command_block_execution` - This toggles whether command blocks are allowed to execute the mods commands. Note for this to work the `command_op_level` additionally needs to be 2 or higher and command blocks needs to be enabled in the server.properties file.
 
-* `command_op_level` - This controls the OP level which is required to execute the mods commands.
+* `command_op_level` - This controls the OP level which is required to execute the mods commands. Range 0-4, defaults to 4.
+
+* `allow_info_cmds`- This decides whether all players are allowed to use commands to display information about regions. This includes listing players, flags, state, etc.
 
 * `players_with_permission` - This is a list of player UUIDs for players which have the permission to use the mods commands regardless of their OP level. You need to provide the full UUID, not the trimmed version. See: [How to get your UUID](https://mcuuid.net/).
+
+* `wp_root_command` - This controls the default root-command for YAWP. Options are 0 for `/wp` or 1 for `/yawp`. Defaults to 0.
 
 ## Flag config
 
@@ -24,8 +28,14 @@ The configuration is split in different files, covering different topics.
 
 ## Region default config
 
-* `default_flags` - these are the default region flags a newly created dimension will automatically have. This is true for Dimensional Regions, but will also be true for local, normal regions as soon as they are implemented.
+* `default_flags` - these are the default region flags for newly created Local Regions. Default is empty.
 
-* `default_region_priority` - this is the default region priority for newly created regions. This is only important for local, normal regions. Dimensional Regions do not have an explicit priority.
+* `dim_default_flags` - the same as `default_flags` just only for Dimensional Regions. Default is empty.
 
-* `default_region_priority_inc` - this is used for the interactive command line interface to manage local regions. It sets the step value for the QoL links for changing a region's priority.
+* `default_region_priority` - this is the default region priority for newly created regions. This is only important for local, normal regions. Dimensional Regions do not have an explicit priority. Defaults to 10.
+
+* `default_region_priority_inc` - this is used for the interactive command line interface to manage local regions. It sets the step value for the QoL links for changing a region's priority. Range 1-1000, defaults to 5.
+
+* `cli_entries_per_page` - Amount of pagination entries for CLI output of flags, region, children region, players, teams, etc. Range 5-15, defaults to 5. 
+
+* `dim_enable_new` - Decides whether newly created Dimensional Regions are enabled or disabled by default. 
