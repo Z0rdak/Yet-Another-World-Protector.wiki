@@ -12,7 +12,7 @@ The configuration is split in different files, covering different topics.
 
 * `command_block_execution` - This toggles whether command blocks are allowed to execute the mods commands. Note for this to work the `command_op_level` additionally needs to be 2 or higher and command blocks needs to be enabled in the server.properties file.
 
-* `command_op_level` - This controls the OP level which is required to execute the mods commands. Range 0-4, defaults to 4.
+* `command_op_level` - This controls the OP level which is required to execute the mods commands. Range 0-5, defaults to 5. `0` allows for all players to use the commands, `1-4` needs the corresponding OP level and `5` prevents all operators from using the commands (so only players from the list `players_with_permission` can use commands for every region).
 
 * `allow_info_cmds`- This decides whether all players are allowed to use commands to display information about regions. This includes listing players, flags, state, etc.
 
@@ -22,9 +22,9 @@ The configuration is split in different files, covering different topics.
 
 ## Flag config
 
-* `break_flag_entities` - This is a list of entities (tile-entities to be specific), which can be placed and destroyed like a block, but are not automatically covered by the `break_blocks` flag. These list includes tile-entities like armor stands, paintings and item frames by default.
+* `break_flag_entities` - This is a list of entities (tile-entities to be specific), which can be placed and destroyed like a block, but are not automatically covered by the `break_blocks` flag. These list includes tile-entities like armor stands, paintings, leash knots and item frames by default.
 
-* `break_flag_entity_tags` - This is used like the `break_flag_entities` config, but can be provided with tile-entity tags.
+* `break_flag_entity_tags` - This is used like the `break_flag_entities` config, but can be provided with tags.
 
 ## Region default config
 
