@@ -7,6 +7,6 @@ Due to implementation details, the available flags differ slightly between versi
 
 Note that not all flags are implemented for both Forge and Fabric. Please refer to the platform specific flag table.
 
-## [Forge Flags](Flags/Forge)
+## [Forge Flags](Flags-Forge)
 
-## [Fabric Flags](Flags/Fabric)
+## [Fabric Flags](Flags-Fabric)
