@@ -12,6 +12,8 @@ When first starting your server with YAWP installed, it will create three config
 
 You will want to configure the `yawp-common.toml` file to fit your needs to get started using YAWP. E.g. Configuring who is able to use the YAWP commands by setting up the OP level or adding players with their UUID.
 
+Specifically: Give yourself OP and adjust the `command_op_level` accordingly (your OP level > `command_op_level`) OR add your UUID to `players_with_permission` config list. This will allow you to manage ANY region.
+
 Note that the `default_flags` set in the `yawp-region-defaults.toml` config file will be automatically applied to the dimensions when you start up your server the next time.
 
 # Recurring server start
