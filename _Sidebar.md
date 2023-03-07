@@ -5,5 +5,7 @@
 4. [Local Regions](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Local-Regions)
 5. [Commands](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Commands)
 6. [Flags](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Flags)
+    * [Forge Flags](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Flags-Forge)
+    * [Fabric Flags](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Flags-Fabric)
 7. [Config](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config)
 8. [FAQ](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/FAQ)
