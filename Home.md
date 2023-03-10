@@ -4,8 +4,6 @@ Yet Another World Protector, or YAWP for short, is a server-side mod which allow
 
 ***The mod is currently in its beta state, with many features not yet implemented but to come. These features will include most of the things you know from WorldProtector and WorldGuard.***
 
-***The port for Fabric 1.18.2 and 1.19.2 is currently in development!***
-
 This mod will be released for Minecraft versions 1.16.5+. If you are living in the past and are looking for a version for Minecraft 1.12.2, I suggest looking into using [WorldDefender](https://www.curseforge.com/minecraft/mc-mods/world-defender).
 
 # Regions
