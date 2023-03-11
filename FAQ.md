@@ -1,7 +1,7 @@
 # Common Questions
 
 - **Q**: Will there be a back-port of YAWP for Fabric 1.16.5?
-- **A**: No, sorry. I you want to contribute by port the mod back to 1.16.5, you have my full support to do so.
+- **A**: No, sorry. But If you want to contribute by porting the mod back to 1.16.5, you have my full support to do so.
 
 ***
 
