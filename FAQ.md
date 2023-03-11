@@ -1,7 +1,15 @@
 # Common Questions
 
-- **Q**: Is YAWP available for the Fabric Modloader?
-- **A**: Not yet. I am currently working on a port for 1.18.2 and 1.19.2.
+- **Q**: Will there be a back-port of YAWP for Fabric 1.16.5?
+- **A**: No, sorry. I you want to contribute by port the mod back to 1.16.5, you have my full support to do so.
+
+***
+
+- **Q**: Why is my YAWP CLI looking like this?
+
+![yawp-faq-missing-lang-keys](https://user-images.githubusercontent.com/18328939/224491957-b8f35c15-45c7-4013-9b4c-975220cec429.png)
+
+- **A**: You are missing the language keys. Installing the mod on the client side is like using a resource pack. It only provides the language keys like a resource pack. Alternatively visit our discord server where you can find up to data resource packs for vanilla clients.
 
 ***
 
