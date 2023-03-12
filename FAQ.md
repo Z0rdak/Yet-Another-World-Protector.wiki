@@ -14,8 +14,7 @@
 ***
 
 - **Q**: Can you implement a flag for \<your feature here\>?
-- **A**: Maybe. Consider creating an issue on
-  the [YAWG Github](https://github.com/Z0rdak/Yet-Another-World-Protector/issues) page or join our discord and propose a suggestion.
+- **A**: Maybe. Take a look at the already listed [Flag Suggestions](https://github.com/Z0rdak/Yet-Another-World-Protector/issues/66) at the Issue-Tracker. If you don't find your flag there, consider adding it or visit our discord and propose a suggestion.
 
 ***
 
