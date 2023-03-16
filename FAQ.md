@@ -1,7 +1,14 @@
 # Common Questions
 
-- **Q**: Will there be a back-port of YAWP for Fabric 1.16.5?
-- **A**: No, sorry. But If you want to contribute by porting the mod back to 1.16.5, you have my full support to do so.
+- **Q**: How do I use this mod? Where do I start?
+- **A**: Take a look at the [Getting Started](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Getting-started)-Section. 
+
+If you still have questions or problems the wiki can't answer (please try first - I've created it for a reason), don't hesitate to visit our discord server to ask for help.
+
+***
+
+- **Q**: How do I create a Local Region?
+- **A**: [Take a look](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/FAQ#region-related-questions)
 
 ***
 
@@ -13,13 +20,21 @@
 
 ***
 
+- **Q**: The config is not created/Where can I find the config?
+- **A**: It is a server-side config. Take a look in your `<world>/serverconfig/` directory.
+
+***
+
 - **Q**: Can you implement a flag for \<your feature here\>?
 - **A**: Maybe. Take a look at the already listed [Flag Suggestions](https://github.com/Z0rdak/Yet-Another-World-Protector/issues/66) at the Issue-Tracker. If you don't find your flag there, consider adding it or visit our discord and propose a suggestion.
 
 ***
 
 - **Q**: Why can't I use the commands provided by YAWP?
-- **A**: Make sure you have the required OP level or your UUID set in the configuration.
+- **A**: Make sure you:
+    * have the required OP level or your UUID set in the configuration.
+    * running the mod on a dedicated server (single player world will not work)
+    * you are adjusting your config if you are using Journey Map (see below)
 
 
 ***
@@ -29,6 +44,11 @@
 ***
 - **Q**: Can I use YAWP in my singleplayer World?
 - **A**: No, YAWP is designed to be used on dedicated servers, sorry. 
+
+***
+
+- **Q**: Will there be a back-port of YAWP for Fabric 1.16.5?
+- **A**: No, sorry. But If you want to contribute by porting the mod back to 1.16.5, you have my full support to do so.
 
 # Region related questions
 
