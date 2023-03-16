@@ -38,7 +38,7 @@ If you still have questions or problems the wiki can't answer (please try first 
 
 
 ***
-- **Q**: Why aren't all commands with ``/wp <command>`` working and prompting errors?
+- **Q**: Why aren't all commands with ``/wp <command>`` working and/or prompting errors?
 - **A**: JourneyMap also uses the ``/wp`` command. If you have only `/wp create|delete` for selection, try adjusting the config to use `/yawp` as an alternative. 
 
 ***
