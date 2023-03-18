@@ -55,7 +55,9 @@ They also have a priority to manage overlapping regions.
 
 There are many more features to come. The mod is in active development. Checkout the roadmap!
 
-After that, there are many more features planned. The following list is not comprehensive. Visit the project website on [Github](https://github.com/users/Z0rdak/projects/1) to get an up-to-date overview of planned features. Features marked with an Asterix are already partly implemented, but not yet available in the beta:
+The following list is not comprehensive. Visit the project website on [Github](https://github.com/users/Z0rdak/projects/1) to get an up-to-date overview of planned features. It'll try to keep it up to date with my work. 
+
+Features marked with an Asterix are already partly implemented, but not yet available in the beta:
 
 * Regions with different shapes (Cylinder, Prism, 3DPolygon)*
 * Region templates for easier managing similar regions with different spatial properties
