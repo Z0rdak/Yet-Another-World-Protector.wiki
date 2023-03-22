@@ -18,7 +18,7 @@ The configuration is split in different files, covering different topics.
 
 * `players_with_permission` - This is a list of player UUIDs for players which have the permission to use the mods commands regardless of their OP level. You need to provide the full UUID, not the trimmed version. See: [How to get your UUID](https://mcuuid.net/).
 
-* `wp_root_command` - This controls the default root-command for YAWP. Options are 0 for `/wp` or 1 for `/yawp`. Defaults to 0.
+* `wp_root_command` - This controls the default root-command for YAWP. Options are 0 for `/wp` or 1 for `/yawp`. Defaults to 0. You need to restart the server for this configuration to take effect!
 
 ## Flag config
 
