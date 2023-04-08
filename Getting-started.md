@@ -18,6 +18,13 @@ Alternatively, you can just use the server console to set-up your regions. With 
 
 Note that the `default_flags` set in the `yawp-region-defaults.toml` config file will be automatically applied to the dimensions when you start up your server the next time.
 
+## Dependencies
+
+If you are running the Fabric version of YAWP you will need additional dependencies:
+
+* https://www.curseforge.com/minecraft/mc-mods/forge-config-api-port-fabric
+* https://www.curseforge.com/minecraft/mc-mods/fabric-api
+
 # Recurring server start
 
 For now, there is nothing to be considered after the first startup. 
