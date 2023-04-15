@@ -34,13 +34,16 @@ If you still have questions or problems the wiki can't answer (please try first 
 - **A**: Make sure you:
     * have the required OP level or your UUID set in the configuration.
     * running the mod on a dedicated server (single player world will not work)
-    * you are adjusting your config if you are using Journey Map (see below)
+    * ~~you are adjusting your config if you are using Journey Map (see below)~~ Since 0.0.2.8-beta1, YAWP detects whether Journey Map is loaded alongside it and sets the base command to `/yawp`.
 
 
 ***
+**Note**: Since 0.0.2.8-beta1, YAWP detects whether Journey Map is loaded alongside it and sets the base command to `/yawp`. So this should no longer be the case.
+
 - **Q**: Why aren't all commands with ``/wp <command>`` working and/or prompting errors?
 - **A**: JourneyMap also uses the ``/wp`` command. If you have only `/wp create|delete` (or similar commands) for selection, try adjusting the [config](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config#common-config) to use `/yawp` as an alternative. 
 **Note**: You need to restart the server for this configuration to take effect!
+
 
 ***
 - **Q**: Can I use YAWP in my singleplayer World?
