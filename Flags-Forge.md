@@ -17,6 +17,9 @@
 | trample-farmland-player     | prevents players from trampling farmland                                                                                                                                             | yes      | yes    | yes    | Local And Dimension |
 | trample-farmland-other      | prevents non-player entities from trampling farmland                                                                                                                                 | yes      | yes    | yes    | Local And Dimension |
 | lightning                   | prevents entities from being hit by lightning                                                                                                                                        | yes      | yes    | yes    | Local And Dimension |
+| leaf-decay                  | prevents leaf blocks from decaying                                                                                                                                                   | yes      | yes    | yes    | Local And Dimension |
+| fire-tick                   | prevents fire from spreading and destroying blocks                                                                                                                                   | yes      | yes    | yes    | Local And Dimension |
+| walker-freeze               | prevents frost walker enchanted boots from freezing water                                                                                                                            | yes      | yes    | yes    | Local And Dimension |
 | animal-taming               | prevents players from taming animals                                                                                                                                                 | yes      | yes    | yes    | Local And Dimension |
 | animal-breeding             | prevents players from breeding animals                                                                                                                                               | yes      | yes    | yes    | Local And Dimension |
 | animal-mounting             | prevents players from mounting animals                                                                                                                                               | yes      | yes    | yes    | Local And Dimension |
@@ -27,7 +30,7 @@
 | spawning-villager           | prevents spawning of villagers                                                                                                                                                       | yes      | yes    | yes    | Local And Dimension |
 | spawning-trader             | prevents spawning of wandering traders                                                                                                                                               | yes      | yes    | yes    | Local And Dimension |
 | spawning-slime              | prevents spawning of slimes                                                                                                                                                          | yes      | yes    | yes    | Local And Dimension |
-| spawning-golem              | prevents spawning of iron golems and snom golems                                                                                                                                     | yes      | yes    | yes    | Local And Dimension |
+| spawning-golem              | prevents spawning of iron golems and snow golems                                                                                                                                     | yes      | yes    | yes    | Local And Dimension |
 | spawning-xp                 | prevents spawning of xp orbs completely                                                                                                                                              | yes      | yes    | yes    | Local And Dimension |
 | no-flight                   | prevents players from flying in a region. It also forces players to fall.                                                                                                            | yes      | yes    | yes    | Local And Dimension |
 | use-elytra                  | prevents players from using the elytra for flying. Specifically, it prevents players from starting. It does not force players to land when they are flying in a zone with this flag. | yes      | yes    | yes    | Local And Dimension |
@@ -89,6 +92,6 @@
 | wither-destruction          | prevents block destruction by the wither                                                                                                                                             | yes      | yes    | yes    | Local And Dimension |
 | dragon-destruction          | prevents block destruction by the ender dragon                                                                                                                                       | yes      | yes    | yes    | Local And Dimension |
 
-
-- ¹ Item Frames, Paintings, Leash Knots and Armor Stands are included per default, other Tile Entities need to be added to the
-config [`yawp-flags.toml`](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config#flag-config).
+- ¹ Item Frames, Paintings, Leash Knots and Armor Stands are included per default, other Tile Entities need to be added
+  to the
+  config [`yawp-flags.toml`](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config#flag-config).
