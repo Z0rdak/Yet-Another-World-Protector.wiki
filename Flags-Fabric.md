@@ -14,6 +14,9 @@
 | trample-farmland-player     | prevents players from trampling farmland                                                                                                                                             | yes      | yes    | Local And Dimension |
 | trample-farmland-other      | prevents non-player entities from trampling farmland                                                                                                                                 | yes      | yes    | Local And Dimension |
 | lightning                   | prevents entities from being hit by lightning                                                                                                                                        | yes      | yes    | Local And Dimension |
+| leaf-decay                  | prevents leaf blocks from decaying                                                                                                                                                   | yes      | yes    | Local And Dimension |
+| fire-tick                   | prevents fire from spreading and destroying blocks                                                                                                                                   | yes      | yes    | Local And Dimension |
+| walker-freeze               | prevents frost walker enchanted boots from freezing water                                                                                                                            | yes      | yes    | Local And Dimension |
 | animal-taming               | prevents players from taming animals                                                                                                                                                 | yes      | yes    | Local And Dimension |
 | animal-breeding²            | prevents players from breeding animals                                                                                                                                               | yes      | yes    | Local And Dimension |
 | animal-mounting             | prevents players from mounting animals                                                                                                                                               | yes      | yes    | Local And Dimension |
@@ -81,7 +84,7 @@
 | other-explosions-blocks     | prevents all other explosions from destroying blocks                                                                                                                                 | yes      | yes    | Local And Dimension |
 | other-explosions-entities   | prevents all other explosions from damaging entities                                                                                                                                 | yes      | yes    | Local And Dimension |
 | wither-destruction          | prevents block destruction by the wither                                                                                                                                             | yes      | yes    | Local And Dimension |
-| dragon-destruction          | prevents block destruction by the enderdragon                                                                                                                                       | yes      | yes    | Local And Dimension |
+| dragon-destruction          | prevents block destruction by the ender dragon                                                                                                                                       | yes      | yes    | Local And Dimension |
 
 - ¹ Item Frames, Paintings, Leash Knots and Armor Stands are included per default, other Tile Entities need to be added
   to the
