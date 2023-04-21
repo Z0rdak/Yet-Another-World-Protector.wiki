@@ -1,7 +1,7 @@
 # Common Questions
 
 - **Q**: Do I need to install this mod on my client as well?
-- **A**: No. YAWP only needs to be added to your server! A client side installation does provide a resource pack with language keys and maybe more later down the road..
+- **A**: No. YAWP only needs to be added to your server! A client side installation does provide a Resource Pack with language keys and maybe more later down the road..
 
 
 ***
@@ -23,7 +23,7 @@ If you still have questions or problems the wiki can't answer (please try first 
 
 ![yawp-faq-missing-lang-keys](https://user-images.githubusercontent.com/18328939/224491957-b8f35c15-45c7-4013-9b4c-975220cec429.png)
 
-- **A**: You are missing the language keys. Installing the mod on the client side is like using a resource pack. It only provides the language keys like a resource pack. Alternatively visit our discord server where you can find up to data resource packs for vanilla clients.
+- **A**: You are missing the language keys. Installing the mod on the client side is like using a resource pack. It only provides the language keys like a resource pack. Alternatively visit our discord server where you can find up to date Resource Packs for vanilla clients.
 
 ***
 
