@@ -1,5 +1,12 @@
 # Common Questions
 
+- **Q**: Do I need to install this mod on my client as well?
+- **A**: No. YAWP only needs to be added to your server! A client side installation does provide a resource pack with language keys and maybe more later down the road..
+
+
+***
+
+
 - **Q**: How do I use this mod? Where do I start?
 - **A**: Take a look at the [Getting Started](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Getting-started)-Section. 
 
