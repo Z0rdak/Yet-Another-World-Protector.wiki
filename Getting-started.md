@@ -4,7 +4,9 @@
 
 As YAWP is only a server-side mod, you will only need it on your server. 
 
-But I suggest also putting it into your modpack for the clients because the mod-file contains the resource pack with the language files. You can of course also extract the resource pack files and provide it automatically by your server when the clients are connecting (via the `server.properties` file).
+But I suggest also putting it into your modpack for the clients because the mod-file contains the resource pack with the language files. You can of course also extract the resource pack files (or use the resource packs provided on the discord)  and provide it automatically by your server when the clients are connecting (via the `server.properties` file).
+
+Note: Starting with 0.0.2.9-beta2, YAWP provides a default english translation for 1.19.4 and above. 
 
 # First startup
 
