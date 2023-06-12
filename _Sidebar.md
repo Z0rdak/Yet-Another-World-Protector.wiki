@@ -11,4 +11,5 @@
    * [Forge Flags](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Flags-Forge)
    * [Fabric Flags](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Flags-Fabric)
 7. [Config](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config)
+   * [Permissions](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config#common-config)
 8. [FAQ](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/FAQ)
