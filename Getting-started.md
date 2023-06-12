@@ -8,7 +8,7 @@ But I suggest also putting it into your modpack for the clients because the mod-
 
 Note: Starting with 0.0.2.9-beta2, YAWP provides a default english translation for 1.19.4 and above. 
 
-# First startup
+# First startup/Permissions
 
 When first starting your server with YAWP installed, it will create three config files in `<worldname>/serverconfig`. To have a better understanding what the config files do refer to the [config page](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config).
 
