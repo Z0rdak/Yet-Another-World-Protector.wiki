@@ -6,11 +6,11 @@ Yet Another World Protector, or YAWP for short, is a server-side mod, for Fabric
 
 This mod will be released for Minecraft versions 1.16.5+. If you are living in the past and are looking for a version for Minecraft 1.12.2, I suggest looking into using [WorldDefender](https://www.curseforge.com/minecraft/mc-mods/world-defender).
 
-## Supported Version
+## Supported Minecraft/Modloader versions
 
 * Forge: 1.16.5, 1.18.2, 1.19.2, 1.19.4, 1.20.x
 * Fabric: 1.19.2, 1.19.4, 1.20.x
-* Mohist: Don't ask for it. Thanks
+* Mohist (or other hybrid): Don't ask for it, please - Thanks!
 
 # Regions
 
