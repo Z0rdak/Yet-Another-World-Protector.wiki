@@ -8,19 +8,19 @@ This mod will be released for Minecraft versions 1.16.5+. If you are living in t
 
 ## Supported Minecraft/Modloader versions
 
-|        |       Forge        |       Fabric       | NeoForge | Hybrid (Magma/Mohist/etc.) |
-|--------|:------------------:|:------------------:|:--------:|:--------------------------:| 
-| 1.16.5 | :heavy_check_mark: |        :x:         |  :soon:  |          No. :x:           |
-| 1.18.2 | :heavy_check_mark: |      :wrench:      |  :soon:  |        Please, :x:         |
-| 1.19.2 | :heavy_check_mark: | :heavy_check_mark: |  :soon:  |         don't :x:          |
-| 1.19.3 |      :wrench:      |      :wrench:      |  :soon:  |          ask :x:           |
-| 1.19.4 | :heavy_check_mark: | :heavy_check_mark: |  :soon:  |          for :x:           |
-| 1.20.x | :heavy_check_mark: | :heavy_check_mark: |  :soon:  |           it :x:           |
+|        |          Forge          |         Fabric          | NeoForge | Hybrid (Magma/Mohist/etc.) |
+|--------|:-----------------------:|:-----------------------:|:--------:|:--------------------------:| 
+| 1.16.5 |   :heavy_check_mark:    |           :x:           |  :soon:  |          No. :x:           |
+| 1.18.2 |   :heavy_check_mark:    | :ballot_box_with_check: |  :soon:  |        Please, :x:         |
+| 1.19.2 |   :heavy_check_mark:    |   :heavy_check_mark:    |  :soon:  |         don't :x:          |
+| 1.19.3 | :ballot_box_with_check: | :ballot_box_with_check: |  :soon:  |          ask :x:           |
+| 1.19.4 |   :heavy_check_mark:    |   :heavy_check_mark:    |  :soon:  |          for :x:           |
+| 1.20.x |   :heavy_check_mark:    |   :heavy_check_mark:    |  :soon:  |           it :x:           |
 
 ### Legend
 
 - :heavy_check_mark: - actively in development
-- :wrench: - available, but not longer updated/maintained
+- :ballot_box_with_check: - available, but not longer updated/maintained
 - :x: - not available
 - :soon: - in progress
 
