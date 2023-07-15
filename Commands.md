@@ -70,7 +70,7 @@ The command `/wp dim <dim> create region <regionname> Cuboid <Pos1> <Pos2> [<own
 The arguments are explained as follows: 
 * `<dim>`: is the dimension in which you want to create a new region (e.g. `'minecraft:overworld'`)
 * `<regionname>`: the name of the region you want to create. Duplicate region names in the same dimensions are not allowed.
-* `<Pos1> and `<Pos2>`: are BlockPositions (X,Y,Z). They can be auto-filled with tab when you are looking at a block in game.
+* `<Pos1>` and `<Pos2>`: are BlockPositions (X,Y,Z). They can be auto-filled with tab when you are looking at a block in game.
 * `[<owner>]`: the owner argument is optional. It can be used to define an owner of the region.
 
 ### Creating a region with the RegionMarker
