@@ -8,9 +8,13 @@ This mod will be released for Minecraft versions 1.16.5+. If you are living in t
 
 ## Supported Minecraft/Modloader versions
 
-* Forge: 1.16.5, 1.18.2, 1.19.2, 1.19.4, 1.20.x
-* Fabric: 1.19.2, 1.19.4, 1.20.x
-* Mohist/Magma (or other hybrid): Don't ask for it, please - Thanks!
+|        | Forge | Fabric | NeoForge | Hybrid(Magma/Mohist/etc) |
+|--------|-------|--------|----------|--------------------------| 
+| 1.16.5 | yes   | no     | soon     | No                       |
+| 1.18.2 | yes   | :x:    | soon     | Please                   |
+| 1.19.2 | yes   | yes    | soon     | Don't                    |
+| 1.19.4 | yes   | yes    | soon     | ask                      |
+| 1.20.x | yes   | yes    | soon     | for it                   |
 
 # Regions
 
