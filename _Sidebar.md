@@ -4,7 +4,7 @@
    * [Setup permission](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Getting-started#first-startuppermissions)
    * [Dependencies](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Getting-started#dependencies)
 3. [Dimensional Regions](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Dimensional-Regions)
-4. [Local Regions](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Local-Regions)
+4. [Local Regions](Local-Regions)
 5. [Commands](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Commands)
    * [Creating a Local Region](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Commands#creating-a-local-region)
 6. [Flags](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Flags)
