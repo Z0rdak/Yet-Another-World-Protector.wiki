@@ -1,5 +1,5 @@
 # Table of contents
-1. [Yet Another World Protector](Yet Another World Protector)
+1. [Yet Another World Protector](/)
 2. [Getting started](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Getting-started)
    * [Setup permission](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Getting-started#first-startuppermissions)
    * [Dependencies](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Getting-started#dependencies)
