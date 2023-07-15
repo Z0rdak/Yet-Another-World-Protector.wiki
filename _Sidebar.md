@@ -1,5 +1,5 @@
 # Table of contents
-1. [Yet Another World Protector](Yet-Another-World-Protector)
+1. [Yet Another World Protector](Home)
 2. [Getting started](Getting-started)
    * [Setup permission](Getting-started#first-startuppermissions)
    * [Dependencies](Getting-started#dependencies)
