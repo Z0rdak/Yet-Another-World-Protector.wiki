@@ -10,15 +10,15 @@ This mod will be released for Minecraft versions 1.16.5+. If you are living in t
 
 * Forge: 1.16.5, 1.18.2, 1.19.2, 1.19.4, 1.20.x
 * Fabric: 1.19.2, 1.19.4, 1.20.x
-* Mohist (or other hybrid): Don't ask for it, please - Thanks!
+* Mohist/Magma (or other hybrid): Don't ask for it, please - Thanks!
 
 # Regions
 
-In YAWP there are different kinds of regions to protect your server: 
+In YAWP there are two different kinds of regions to protect your server: 
 * [Dimensional Regions](Dimensional-Regions), which cover a whole minecraft dimension   and
 * [Local Regions](Local-Regions), which are defined by marking an area. 
 
-These regions can be provided with [Flags](Flags) to prevent various actions and events.
+You can add [Flags](Flags) to these regions to prevent various actions and events.
 
 ## [Flags](Flags)
 
@@ -45,7 +45,7 @@ Dimensional Regions are a special kind of regions because they have no spatial r
 
 Dimensional Regions can not be created manually. They are in fact automatically generated with each new dimension. The first Dimensional Region for the overworld is created when the server is created. The following Dimensional Regions are created whenever a player travels to a new dimension, thus creating the new dimension with their respective Dimensional Region.
 
-![](https://cdn.modrinth.com/data/py6EMmAJ/images/9f9dd2c8c5d2f82ded6fca9f73ef0dd161dc35d1.png)
+![](img/dim-interactive-cli-info.png)
 
 ## [Local Regions](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Local-Regions)
 
@@ -55,7 +55,7 @@ The area can be defined (and changed) in different geometric shapes. ~E.g. Cuboi
 Furthermore, a region can have child regions and a parent region, which are considered with their corresponding flags. 
 They also have a priority to manage overlapping regions. 
 
-![](https://cdn.modrinth.com/data/py6EMmAJ/images/12e4cd2e56a77247e2e7b8d6212c84ab6b29276b.png)
+![](img/local-interactive-cli-info.png)
 
 ## Development Roadmap
 
