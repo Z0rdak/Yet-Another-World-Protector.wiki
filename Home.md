@@ -39,7 +39,7 @@ If you have trouble with setting up regions, visit the discord for help.
 
 There are more granular features planned for region affiliation in the future - each affiliation with different permissions.
 
-## [Dimensional Regions](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Dimensional-Regions)
+## [Dimensional Regions](Dimensional-Regions)
 
 Dimensional Regions are a special kind of regions because they have no spatial restrictions. Dimensional Regions work like normal regions, but are tied to a dimension. They can have owners, members, flags and can be activated and deactivated.
 
@@ -47,7 +47,7 @@ Dimensional Regions can not be created manually. They are in fact automatically 
 
 ![](img/dim-interactive-cli-info.png)
 
-## [Local Regions](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Local-Regions)
+## [Local Regions](Local-Regions)
 
 With Local Regions you are able to define areas in your world, which you want to protect from certain actions/events which are caused by players, other entities or the environment. You are able to define separate owners and members for owners by assigning vanilla teams and specific players to the region. 
 
@@ -61,17 +61,17 @@ They also have a priority to manage overlapping regions.
 
 There are many more features to come. The mod is in active development. Checkout the roadmap!
 
-The following list is not comprehensive. Visit the project website on [Github](https://github.com/users/Z0rdak/projects/1) to get an up-to-date overview of planned features. It'll try to keep it up to date with my work. 
+The following list is not comprehensive and not in any particular order. Visit the project website on [Github](https://github.com/users/Z0rdak/projects/1) to get an up-to-date overview of planned features. It'll try to keep it up to date with my work. 
 
 Features marked with an Asterix are already partly implemented, but not yet available in the beta:
 
-* Regions with different shapes (Cylinder, Prism, 3DPolygon)*
-* Region templates for easier managing similar regions with different spatial properties
-* More flags
-* Different flag (Conditional, List, ...) types*
+* Different shapes for Local Regions (Sphere, Cylinder, Prism, 3DPolygon,...)*
+* Region Templates (save region setups in templates to apply them to other regions)
 * Region triggers for entering/leaving a region (for displaying messages, executing commands, etc)*
-* Define your own region affiliation for more granular management of regions*
-* More granular permission system (combined with the more granular affiliation features)
-* API to manage regions for other mods
+* More granular permission system with custom affiliations (most likely with LuckyPerms integration)
+* Highlighting Region boundaries (possible with WorldEdit integration)
+* Extensive programming API to manage regions (by other mods for easier modpack integration) 
 * Events for common regions actions (e.g. creating, deleting regions, adding owners, etc)
+* Different flag (Conditional, List, ...) types*
+* More flags (see [Flag Suggestions](https://github.com/Z0rdak/Yet-Another-World-Protector/issues/66))
 * ...
