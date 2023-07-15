@@ -8,13 +8,13 @@ This mod will be released for Minecraft versions 1.16.5+. If you are living in t
 
 ## Supported Minecraft/Modloader versions
 
-|        | Forge | Fabric | NeoForge | Hybrid(Magma/Mohist/etc) |
-|--------|-------|--------|----------|--------------------------| 
-| 1.16.5 | yes   | no     | soon     | No                       |
-| 1.18.2 | yes   | :x:    | soon     | Please                   |
-| 1.19.2 | yes   | yes    | soon     | Don't                    |
-| 1.19.4 | yes   | yes    | soon     | ask                      |
-| 1.20.x | yes   | yes    | soon     | for it                   |
+|        | Forge              | Fabric             | NeoForge | Hybrid(Magma/Mohist/etc) |
+|--------|--------------------|--------------------|----------|--------------------------| 
+| 1.16.5 | :white_check_mark: | :x:                | :soon:   | No :x:                   |
+| 1.18.2 | :white_check_mark: | :x:                | :soon:   | Please :x:               |
+| 1.19.2 | :white_check_mark: | :white_check_mark: | :soon:   | Don't :x:                |
+| 1.19.4 | :white_check_mark: | :white_check_mark: | :soon:   | ask :x:                  |
+| 1.20.x | :white_check_mark: | :white_check_mark: | :soon:   | for it :x:               |
 
 # Regions
 
