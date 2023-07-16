@@ -12,7 +12,7 @@ This mod will be released for Minecraft versions 1.16.5+. If you are living in t
 
 Note: Currently, the mod only runs on dedicated servers.
 
-|        |          Forge          |         Fabric          | NeoForge | Hybrid (Magma/Mohist/etc.) |
+|        |          Forge          |         Fabric          | NeoForged | Hybrid (Magma/Mohist/etc.) |
 |--------|:-----------------------:|:-----------------------:|:--------:|:--------------------------:| 
 | 1.16.5 |   :heavy_check_mark:    |           :x:           |  :soon:  |          No. :x:           |
 | 1.18.2 |   :heavy_check_mark:    | :ballot_box_with_check: |  :soon:  |        Please, :x:         |
