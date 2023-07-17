@@ -31,8 +31,8 @@ Note: Currently, the mod only runs on dedicated servers.
 # Regions
 
 In YAWP there are two different kinds of regions to protect your server: 
-* [Dimensional Regions](Dimensional-Regions), which cover a whole minecraft dimension   and
-* [Local Regions](Local-Regions), which are defined by marking an area. 
+* [Dimensional Regions](Dimensional-Regions.md), which cover a whole minecraft dimension   and
+* [Local Regions](Local-Regions.md), which are defined by marking an area.
 
 You can add [Flags](Flags) to these regions to prevent various actions and events.
 
