@@ -1,5 +1,3 @@
-# Getting started with YAWP
-
 # Installation
 
 YAWP is a server-side mod. You will only need it on your server.  
