@@ -2,17 +2,17 @@
 
 Local Regions a restricted to a defined area. The flags defined in the region only work in this confined area. The various properties of Local Regions are described below.
 
-![local-interactive-cli-info](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/local-interactive-cli-info.png?raw=true)
+![local-interactive-cli-info](img/local-interactive-cli-info.png)
 
 # Flags
 
 Flags can be added and remove like for the Dimensional Regions. The CLI allows easy removal and adding via interactive links.
 
-![local-flags](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/local-flags.png?raw=true)
+![local-flags](img/local-flags.png)
 
 # Spatial Properties
 
-![local-region-spatial](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/local-spatial.png?raw=true)
+![local-region-spatial](img/local-spatial.png)
 
 The Spacial Properties of a region describe the area the region is restricted to, the teleport position, the marked blocks to define the region area and lastly the type of the area.
 
@@ -24,7 +24,7 @@ The teleport position is automatically set when defining a region. This is a def
 
 # Hierarchy
 
-![local-info](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/local-info.png?raw=true)
+![local-info](img/local-info.png)
 
 Local Regions can have parents. Whenever a new Local Region is created without supplying a parent region, the parent is set to the Dimensional Region which the new Local Region is created in. 
 
@@ -41,7 +41,7 @@ The following table show how flags are handled for region hierarchies:
 
 # State
 
-![local-region-state](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/local-state.png?raw=true)
+![local-region-state](img/local-state.png)
 
 The state of a Local Region includes the priority, the enabled state and the alert state. If the enabled state is off, the flags are all deactivated. The alert state enables and disables messages sent to the player to inform them that a specific action is denied by a flag in this region.
 

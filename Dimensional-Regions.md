@@ -4,7 +4,7 @@ Dimensional Regions are a special kind of regions because they have no spatial r
 
 They can have owners, members, flags and can be activated and deactivated. 
 
-![dim-interactive-cli-info](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/dim-interactive-cli-info.png?raw=true)
+![dim-info](img/dim-info.png)
 
 ## Creation
 
@@ -12,7 +12,7 @@ Dimensional Regions can not be created manually. They are in fact automatically 
 
 The following Dimensional Regions are created whenever a player travels to a new dimension, thus creating the new dimension with their respective Dimensional Region.
 
-![dim-regions](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/dim-regions.png?raw=true)
+![dim-regions](img/dim-regions.png)
 
 ## Managing
 

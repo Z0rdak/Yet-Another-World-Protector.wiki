@@ -21,7 +21,7 @@ If you still have questions or problems the wiki can't answer (please try first 
 
 - **Q**: Why is my YAWP CLI looking like this?
 
-![yawp-faq-missing-lang-keys](https://user-images.githubusercontent.com/18328939/224491957-b8f35c15-45c7-4013-9b4c-975220cec429.png)
+![yawp-faq-missing-lang-keys](img/cli-missing-resource-pack.png)
 
 - **A**: You are missing the language keys. Installing the mod on the client side is like using a resource pack. It only provides the language keys like a resource pack. Alternatively visit our discord server where you can find up to date Resource Packs for vanilla clients.
 
