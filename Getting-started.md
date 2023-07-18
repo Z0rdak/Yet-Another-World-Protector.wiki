@@ -2,11 +2,14 @@
 
 # Installation
 
-As YAWP is only a server-side mod, you will only need it on your server. 
+YAWP is a server-side mod. You will only need it on your server.  
+But additionally, you can install it on the client to gain some quality of life features.
 
-But I suggest also putting it into your modpack for the clients because the mod-file contains the resource pack with the language files. You can of course also extract the resource pack files (or use the resource packs provided on the discord)  and provide it automatically by your server when the clients are connecting (via the `server.properties` file).
+Installing YAWP on your client provides you with langauge support (I18n). This is the same as using the resource pack provided in the [YAWP discord server](https://discord.gg/d7hArKCUtm).
 
-Note: Starting with 0.0.2.9-beta2, YAWP provides a default english translation for 1.19.4 and above. 
+You can, of course, also let your server provide it automatically when the clients are connecting (via the `server.properties` file).
+
+**Note**: Starting with YAWP 0.0.2.9-beta2 and Minecraft Version 1.19.4, YAWP provides a default english translation.
 
 # First startup/Permissions
 
@@ -29,8 +32,23 @@ If you are running the Fabric version of YAWP you will need additional dependenc
 
 # Recurring server start
 
-For now, there is nothing to be considered after the first startup. 
+For now, there is nothing to be considered after the first startup.
 
-# Managing dimensional regions
+# Managing your regions
 
-You'll need to have the permission set in the config to manage the dimensional regions, or you have to be the owner of a region. Note that even with the config permission, you'll not be able to bypass the regions flags. This is only possible as a member or owner of a region.
+Hop on in your world and start playing around with the intercative command line interface. It's in reality just a fancy UI for the commands of the mod.
+
+Try starting with the following command and explore/go from there.
+```
+/wp dim minecraft:overworld info
+```
+
+This command shows you the info of the Dimensional Region for the overworld dimension/world. You'll find more info on the interactive CLI [here](Interactive-CLI).
+
+**Note**: Your base command may change based on the config to `/yawp`.
+
+![dim-info](img/dim-info.png)
+
+You'll need to have either, the permission from the config or be the owner of the region to manage it.
+
+Note that even with the config permission, you'll not be able to bypass the regions flags. This is only possible as a member or owner of a region.
