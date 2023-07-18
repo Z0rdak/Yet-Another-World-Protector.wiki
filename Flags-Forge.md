@@ -3,7 +3,7 @@
 | Flag                        | Description                                                                                                                                                                          | Versions |        |        | Availability        | 
 |-----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|--------|--------|---------------------|
 |                             |                                                                                                                                                                                      | 1.16.5   | 1.18.2 | 1.19.2 |
-| break-blocks¹               | prevents players from breaking blocks and some block entities                                                                                                                        | yes      | yes    | yes    | Local And Dimension |
+| break-blocks[¹](Flags-Forge/#notes)               | prevents players from breaking blocks and some block entities                                                                                                                        | yes      | yes    | yes    | Local And Dimension |
 | place-blocks                | prevents players from placing blocks                                                                                                                                                 | yes      | yes    | yes    | Local And Dimension |
 | scoop-fluids                | prevents players from scooping up fluids with buckets                                                                                                                                | yes      | yes    | yes    | Local And Dimension |
 | place-fluids                | prevents players from placing fluids                                                                                                                                                 | yes      | yes    | yes    | Local And Dimension |
@@ -92,6 +92,7 @@
 | wither-destruction          | prevents block destruction by the wither                                                                                                                                             | yes      | yes    | yes    | Local And Dimension |
 | dragon-destruction          | prevents block destruction by the ender dragon                                                                                                                                       | yes      | yes    | yes    | Local And Dimension |
 
+### Notes
 - ¹ Item Frames, Paintings, Leash Knots and Armor Stands are included per default, other Tile Entities need to be added
   to the
   config [`yawp-flags.toml`](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config#flag-config).

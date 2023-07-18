@@ -3,7 +3,7 @@
 | Flag                        | Description                                                                                                                                                                          | Versions |           | Availability        | 
 |-----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|-----------|---------------------|
 |                             |                                                                                                                                                                                      | <1.19.4  | \>=1.19.4 |
-| break-blocks¹               | prevents players from breaking blocks and some block entities                                                                                                                        | yes      | yes       | Local And Dimension |
+| break-blocks[¹](Flags-Fabric#notes)                    | prevents players from breaking blocks and some block entities                                                                                                                        | yes      | yes       | Local And Dimension |
 | place-blocks                | prevents players from placing blocks                                                                                                                                                 | yes      | yes       | Local And Dimension |
 | ignite-explosives           | prevents explosives from being ignited                                                                                                                                               | yes      | yes       | Local And Dimension |
 | tools-secondary             | prevents all type of secondary tool actions (strip wood, till farmland, create paths, ...)                                                                                           | yes      | yes       | Local And Dimension |
@@ -18,7 +18,7 @@
 | fire-tick                   | prevents fire from spreading and destroying blocks                                                                                                                                   | yes      | yes       | Local And Dimension |
 | walker-freeze               | prevents frost walker enchanted boots from freezing water                                                                                                                            | yes      | yes       | Local And Dimension |
 | animal-taming               | prevents players from taming animals                                                                                                                                                 | yes      | yes       | Local And Dimension |
-| animal-breeding²            | prevents players from breeding animals                                                                                                                                               | yes      | yes       | Local And Dimension |
+| animal-breeding[²](Flags-Fabric#notes)               | prevents players from breeding animals                                                                                                                                               | yes      | yes       | Local And Dimension |
 | animal-mounting             | prevents players from mounting animals                                                                                                                                               | yes      | yes       | Local And Dimension |
 | animal-unmounting           | prevents players from unmounting animals                                                                                                                                             | yes      | yes       | Local And Dimension |
 | spawning-all                | prevents spawning of all entities                                                                                                                                                    | yes      | yes       | Local And Dimension |
@@ -89,6 +89,7 @@
 | wither-destruction          | prevents block destruction by the wither                                                                                                                                             | yes      | yes       | Local And Dimension |
 | dragon-destruction          | prevents block destruction by the ender dragon                                                                                                                                       | yes      | yes       | Local And Dimension |
 
+### Notes
 - ¹ Item Frames, Paintings, Leash Knots and Armor Stands are included per default, other Tile Entities need to be added
   to the
   config [`yawp-flags.toml`](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config#flag-config).
