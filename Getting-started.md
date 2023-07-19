@@ -19,7 +19,9 @@ You will want to configure the `yawp-common.toml` file to fit your needs to get 
 
 Alternatively, you can just use the server console to set-up your regions. With the server console, no permission from the config is needed. You can just add your player as owner to the Dimensional Regions. From now on, you are able to manage the Dimensional Regions with their Local Regions in-game with your player.
 
-Note that the `default_flags` set in the `yawp-region-defaults.toml` config file will be automatically applied to the dimensions when you start up your server the next time.
+**Note:** The `default_flags` set in the `yawp-region-defaults.toml` config file will be automatically applied to the dimensions when you start up your server the next time.
+
+**Note:** If you have problems with YAWP in your spawn chunks, consider disabling the vanilla spawn protection.
 
 ## Dependencies
 
