@@ -75,10 +75,10 @@ The arguments are explained as follows:
 
 ### Creating a region with the RegionMarker
 
-1. Use the RegionMarker to mark two Blocks, defining the area of the Region. 
+1. Use the RegionMarker to mark two Blocks, defining the area of the Region.
 2. Use the command `/wp marker create <regionname> [<parent>]` to create a new region.
 
-![](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/regionmarker.png?raw=true)
+<!-- ![](img/yawp-create-region-with-marker.gif) -->
 
 The arguments are explained as follows:
 * `<regionname>`: the name of the region you want to create. Duplicate region names in the same dimensions are not allowed.
@@ -88,7 +88,11 @@ The CLI only lists Local Regions as potential parents which you own yourself. A 
 
 # RegionMarker commands
 
-The RegionMarker are used to mark areas for easy region creation. Right-click two blocks to mark a Cuboid area to create a new region. After you have selected two blocks, the RegionMarker name will have a green start (*) in its item name to indicate that you have marked enough blocks to create a new region. 
+The RegionMarker are used to mark areas for easy region creation. Right-click two blocks to mark a Cuboid area to create a new region.
+
+When you have selected two blocks, the RegionMarker name will have a green star (*) in its item name to indicate that you have marked enough blocks to create a new region.
+
+![](img/regionmarker.png)
 
 Right-clicking more than two times will again mark the first position, clicking again marks the second, the first, and so on...
 

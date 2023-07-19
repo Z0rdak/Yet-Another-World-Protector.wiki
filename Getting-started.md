@@ -50,3 +50,10 @@ This command shows you the info of the Dimensional Region for the overworld dime
 You'll need to have either, the permission from the config or be the owner of the region to manage it.
 
 Note that even with the config permission, you'll not be able to bypass the regions flags. This is only possible as a member or owner of a region.
+
+## Creating your first Local Region
+
+Having Dimensional Regions is fine, but you sure want to create your own regions to protect your spawn, create a pvp arena and so on.
+
+Take a look at the commands to getting started [creating Local Regions](Commands#creating-a-local-region).
+
