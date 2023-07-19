@@ -41,11 +41,11 @@ Try starting with the following command and explore/go from there.
 /wp dim minecraft:overworld info
 ```
 
+![dim-info](img/dim-info.png)
+
 This command shows you the info of the Dimensional Region for the overworld dimension/world. You'll find more info on the interactive CLI [here](Interactive-CLI).
 
 **Note**: Your base command may change based on the config to `/yawp`.
-
-![dim-info](img/dim-info.png)
 
 You'll need to have either, the permission from the config or be the owner of the region to manage it.
 
