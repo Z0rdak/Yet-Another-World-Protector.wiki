@@ -3,6 +3,7 @@
 2. [Getting started](Getting-started)
    * [Setup permission](Getting-started#first-startuppermissions)
    * [Dependencies](Getting-started#dependencies)
+   * [Managing Regions](Getting-started#managing-your-regions)
 3. [Dimensional Regions](Dimensional-Regions)
 4. [Local Regions](Local-Regions)
 5. [Commands](Commands)
