@@ -101,18 +101,3 @@ You can obtain the RegionMarker by using the command `/wp marker give` or by ren
 The command `/wp marker reset` resets the data of the RegionMarker (e.g. marked blocks) if necessary. 
 
 The command `/wp marker create <regionname> <parent>` can be used to create a new region, if the marked area is valid. See above: [Creating a region with the RegionMarker](Commands#creating-a-region-with-the-regionmarker).
-
-# Interactive Dimensional Region info 
-
-You can use the interactive links (indicated by the colored text) to get command suggestions, which are copied automatically in your chat or to run them directly with a single click.
-Just hover over the links and read the hints to know what they are doing.
-
-## Local Region CLI
-
-
-![local-interactive-cli](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/local-interactive-cli-info.png)
-
-## Dimensional Region CLI
-
-![dim-interactive-cli](https://github.com/Z0rdak/Yet-Another-World-Protector/blob/1.16.x/web-resources/dim-interactive-cli-info.png)
-
