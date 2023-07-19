@@ -2,6 +2,8 @@
 
 Since YAWP is a server-side mod, the config for it is found in the directory `/serverconfig` in the minecraft world directory.
 
+![config-location](img/config-location.png)
+
 The configuration is split in different files, covering different topics.
 
 * `yawp-common.toml` - config for command permissions
