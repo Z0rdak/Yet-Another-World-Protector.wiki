@@ -65,7 +65,7 @@ In order to create a region, you will need the appropriate permissions. You must
 
 The command `/wp dim <dim> create region <regionname> Cuboid <Pos1> <Pos2> [<owner>]` allows you to create a region using purely the command line. This command can be executed by either a player in game or from the server console.
 
-![](img/cli-create-local-region.gif)
+![create-region-gif](img/cli-create-local-region.gif)
 
 The arguments are explained as follows: 
 * `<dim>`: is the dimension in which you want to create a new region (e.g. `'minecraft:overworld'`)

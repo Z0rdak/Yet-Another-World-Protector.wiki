@@ -51,5 +51,6 @@ The state of a Local Region includes the priority, the enabled state and the ale
 
 Beside having child regions, you will sometimes have overlapping regions which are not directly related as parent or child. These overlapping regions do need to have different priorities to work properly. 
 
-If a region is overlapping with another region, you'll need to adjust the priority for them to make the flags work properly. The higher the
-number, the higher the regions' priority.
+If a region is overlapping with another region, you'll need to adjust the priority for them to make the flags work properly.
+
+**The higher the number, the higher the regions' priority.**
