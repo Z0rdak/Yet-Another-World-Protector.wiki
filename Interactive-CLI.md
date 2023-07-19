@@ -18,9 +18,11 @@ The Resource Pack for language support (I18n) is currently only available at the
 **Note**: Starting with YAWP 0.0.2.9-beta2 and Minecraft Version 1.19.4, YAWP provides a default english translation.
 
 Without language support:
+
 ![cli-missing-resource-pack](img/cli-missing-resource-pack.png)
 
 With language support:
+
 ![cli-missing-resource-pack](img/cli-local-region-info.png)
 
 ## Pagination
