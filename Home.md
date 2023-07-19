@@ -61,7 +61,7 @@ Dimensional Regions are a special kind of regions because they have no spatial r
 
 Dimensional Regions can not be created manually. They are in fact automatically generated with each new dimension. The first Dimensional Region for the overworld is created when the server is created. The following Dimensional Regions are created whenever a player travels to a new dimension, thus creating the new dimension with their respective Dimensional Region.
 
-![](img/dim-interactive-cli-info.png)
+![](img/cli-dim-region-info-overview.png)
 
 ## [Local Regions](Local-Regions)
 
@@ -71,7 +71,7 @@ The area can be defined (and changed) in different geometric shapes. ~E.g. Cuboi
 Furthermore, a region can have child regions and a parent region, which are considered with their corresponding flags. 
 They also have a priority to manage overlapping regions. 
 
-![](img/local-interactive-cli-info.png)
+![](img/cli-local-region-info-overview.png)
 
 ## Development Roadmap
 

@@ -21,7 +21,7 @@ Without language support:
 ![cli-missing-resource-pack](img/cli-missing-resource-pack.png)
 
 With language support:
-![cli-missing-resource-pack](img/local-info.png)
+![cli-missing-resource-pack](img/cli-local-region-info.png)
 
 ## Pagination
 
@@ -41,15 +41,16 @@ For easier debugging, it is possible to click the orange highlighted text in the
 
 This will copy the raw region info to your clipboard so it can be easily pasted in a file or pasted in a service like [pastebin](https://pastebin.com/).
 
+![cli-undo-action](img/cli-copy-region-data.png)
+
 # Local Region CLI
 
 TBD
 
-![local-interactive-cli](img/local-interactive-cli-info.png)
+![](img/cli-local-region-info-overview.png)
 
 # Dimensional Region CLI
 
 TBD
 
-![dim-interactive-cli](img/dim-interactive-cli-info.png)
-
+![](img/cli-dim-region-info-overview.png)

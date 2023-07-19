@@ -15,7 +15,7 @@ If you still have questions or problems the wiki can't answer (please try first 
 ***
 
 - **Q**: How do I create a Local Region?
-- **A**: [Take a look](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/FAQ#region-related-questions)
+- **A**: [Take a look](FAQ#region-related-questions)
 
 ***
 
@@ -23,7 +23,7 @@ If you still have questions or problems the wiki can't answer (please try first 
 
 ![yawp-faq-missing-lang-keys](img/cli-missing-resource-pack.png)
 
-- **A**: You are missing the language keys. Installing the mod on the client side is like using a resource pack. It only provides the language keys like a resource pack. Alternatively visit our discord server where you can find up to date Resource Packs for vanilla clients.
+- **A**: You are missing the language keys (see [Interactive-CLI](Interactive-CLI#language-support)). Installing the mod on the client side is like using a resource pack. It only provides the language keys like a resource pack. Alternatively visit our discord server where you can find up to date Resource Packs for vanilla clients.
 
 ***
 

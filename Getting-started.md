@@ -41,7 +41,7 @@ Try starting with the following command and explore/go from there.
 /wp dim minecraft:overworld info
 ```
 
-![dim-info](img/dim-info.png)
+![dim-info](img/cli-dim-region-info.png)
 
 This command shows you the info of the Dimensional Region for the overworld dimension/world. You'll find more info on the interactive CLI [here](Interactive-CLI).
 

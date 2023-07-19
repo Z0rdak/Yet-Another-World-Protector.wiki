@@ -4,7 +4,7 @@ Dimensional Regions are a special kind of regions because they have no spatial r
 
 They can have owners, members, flags and can be activated and deactivated. 
 
-![dim-info](img/dim-info.png)
+![dim-info](img/cli-dim-region-info.png)
 
 ## Creation
 
@@ -12,7 +12,7 @@ Dimensional Regions can not be created manually. They are in fact automatically 
 
 The following Dimensional Regions are created whenever a player travels to a new dimension, thus creating the new dimension with their respective Dimensional Region.
 
-![dim-regions](img/dim-regions.png)
+![dim-regions](img/cli-dim-region-info-regions.png)
 
 ## Managing
 
@@ -22,3 +22,7 @@ Members will only bypass flags, like owners do. Note that even with the permissi
 
 To manage Dimensional Regions, just use the `/wp dim <dim>` command. Where `<dim>` relates to the registry name of the dimension. E.g. for the overworld this would be `minecraft:overworld`, for the nether `minecraft:the_nether` and `minecraft:the_end` for the end dimension.
 But any other dimension either added by a mod or a data pack should work the same way.
+
+## Flags
+
+![dim-regions](img/cli-dim-region-info-flags.png)
