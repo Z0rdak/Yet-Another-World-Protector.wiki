@@ -36,6 +36,8 @@ For now, there is nothing to be considered after the first startup.
 
 # Managing your regions
 
+*Before you start you want to be sure to know the difference between [Dimensional](Dimensional-Regions) and [Local Regions](Local-Regions).*
+
 Hop on in your world and start playing around with the intercative command line interface. It's in reality just a fancy UI for the commands of the mod.
 
 Try starting with the following command and explore/go from there.
