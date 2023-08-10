@@ -32,6 +32,11 @@ Local Regions can have parents. Whenever a new Local Region is created without s
 
 Local Regions can also have child regions. The children of a Local Regions need to be contained in the area of the parent region. The region hierarchy also defines the region priorities. Child regions always must have a higher priority than their parent. 
 
+### Flag inheritance
+
+Currently, there is **no** flag inheritance. This will be implemented in a future update.  
+Child regions override the flags of the parent (given the child priority is higher) and need to define their own flags.
+
 The following table show how flags are handled for region hierarchies:
 
 |Parent       | Child           | Result |
