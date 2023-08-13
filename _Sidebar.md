@@ -2,6 +2,7 @@
 1. [Yet Another World Protector](Home)
 2. [Getting started](Getting-started)
    * [Setup permission](Getting-started#first-startuppermissions)
+   * [Step-By-Step](Getting-started#step-by-step-walkthrough)
    * [Dependencies](Getting-started#dependencies)
    * [Managing Regions](Getting-started#managing-your-regions)
 3. [Dimensional Regions](Dimensional-Regions)
