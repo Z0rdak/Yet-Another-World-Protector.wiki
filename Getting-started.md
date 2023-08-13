@@ -23,6 +23,21 @@ Alternatively, you can just use the server console to set-up your regions. With 
 
 **Note:** If you have problems with YAWP in your spawn chunks, consider disabling the vanilla spawn protection.
 
+## Step-by-Step walkthrough
+
+0. Put the mod jar into your mods directory (duh!)
+1. Start the server so the config files are generated
+2. Stop the server (sometimes the config is reloaded while editing, so it's best to stop the server)
+3. Adjust the mod configuration (the files are in `world/serverconfig`) as needed
+   1. `yawp-common.toml` for permissions
+   2. `yawp-flags.toml` for tile entities, which should be covered by the `break-blocks` flag
+   3. `yawp-region-defaults.toml` for default settings for newly created regions, like default flags and priority.
+4. Add the resource pack for language support (**optional, but highly recommended**)
+   1. available from the discord server, pinned in the [#release](https://discord.com/channels/1010986742905585759/1012025673822503003) channel
+   2. or use the mod on the client as well
+5. Start the server again
+6. [Set up your regions](Getting-started#managing-your-regions) - have fun!
+
 ## Dependencies
 
 If you are running the Fabric version of YAWP you will need additional dependencies:
