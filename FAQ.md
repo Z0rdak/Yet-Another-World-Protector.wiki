@@ -14,7 +14,7 @@ If you still have questions or problems the wiki can't answer (please try first 
 
 ***
 
-- **Q**: How do I create a Local Region?
+- **Q**: How do I create/delete a Local Region?
 - **A**: [Take a look](FAQ#region-related-questions)
 
 ***
@@ -64,4 +64,5 @@ If you still have questions or problems the wiki can't answer (please try first 
 # Region related questions
 
 * [How do I create a region?](Commands#creating-a-local-region)
+* [How do I delete a region](Commands#dimensional-regions): `/wp dim <dim> delete <regionname> [-y]`
 * [Can I 'give' a player a region for themselves to manage?](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki#affiliation)
