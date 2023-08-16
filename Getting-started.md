@@ -76,3 +76,10 @@ Having Dimensional Regions is fine, but you sure want to create your own regions
 
 Take a look at the commands to getting started [creating Local Regions](Commands#creating-a-local-region).
 
+## Protecting your regions
+
+After creating your regions, add Flags to it to protect the area from the flag specific actions.
+
+See the flag table for [Forge](Flags-Forge) and [Fabric](Flags-Fabric) for reference.
+
+If you have trouble with the flags not working, please first double-check the marked area and the active state of the region.

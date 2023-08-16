@@ -5,6 +5,7 @@
    * [Step-By-Step](Getting-started#step-by-step-walkthrough)
    * [Dependencies](Getting-started#dependencies)
    * [Managing Regions](Getting-started#managing-your-regions)
+   * [Protecting Regions](Getting-started#protecting-your-regions)
 3. [Dimensional Regions](Dimensional-Regions)
 4. [Local Regions](Local-Regions)
 5. [Commands](Commands)
