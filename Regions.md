@@ -1,9 +1,7 @@
 # Regions
 
-## Common Properties
-
-Regions have the following common properties:
-
+YAWP provides three different types of regions to protect your server. Their common properties are explained in the following sections.
+***
 ## Groups
 
 **Owners** -  have full control over the region. They can manage flags, members, and children. Owners can also manage the state of the region.
@@ -13,7 +11,7 @@ Regions have the following common properties:
 These groups can be individual players or a [team](https://minecraft.fandom.com/wiki/Commands/team) or both.
 
 You will be able to define own groups **in the future**, each with different permissions.
-
+***
 ## Flags
 
 Flags are rules you can add to regions. If the flag is initially defined, it prevents the defined action associated with the flag.
@@ -25,7 +23,7 @@ The picture shows a flag list of a Dimensional Region, but this is equivalent fo
 For more details about flag management, take a look at the [Flags](Flags) page.
 
 ![dim-regions](img/cli-dim-region-info-flags.png)
-
+***
 ## State
 
 ![local-region-state](img/cli-local-region-info-state.png)
@@ -33,7 +31,7 @@ For more details about flag management, take a look at the [Flags](Flags) page.
 The state of a region includes the enabled state and the alert state. If the enabled state is off, the flags are all deactivated. The alert state enables and disables messages sent to the player to inform them that a specific action is denied by a flag in this region.
 
 Local Regions also have a priority to manage overlapping regions. The higher the number, the higher the regions' priority.
-
+***
 ## Hierarchy
 
 ![cli-missing-resource-pack](img/cli-local-region-info-childs.png)

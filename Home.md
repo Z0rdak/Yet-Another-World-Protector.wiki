@@ -31,19 +31,19 @@ Note: Currently, the mod only runs on dedicated servers.
 ***
 # [Regions](Regions)
 
-In YAWP there are three different kinds of regions to protect your server: 
+YAWP provides three different types of regions to protect your server: 
 
-## [*The* Global Region](Global-Region)
+## [*The* Global Region](Regions-Global)
 
 The Global Region is the region which is parent to **all** Dimensional Regions. Most things you are familiar with from Dimensional Regions work the same way with the Global Region.
 
-## [Dimensional Regions](Dimensional-Regions)
+## [Dimensional Regions](Regions-Dim)
 
 Dimensional Regions have no area restrictions. Dimensional Regions work like Local Regions, but are tied to a whole dimension. They can have owners, members, flags and have a state.
 
 Dimensional Regions **can't** be created manually. They are in fact automatically generated with each new dimension. The first Dimensional Region for the overworld is created when the server is created. The following Dimensional Regions are created whenever a player travels to a new dimension, thus creating the new dimension with their respective Dimensional Region.
 
-## [Local Regions](Local-Regions)
+## [Local Regions](Regions-Local)
 
 With Local Regions you are able to define areas in your world, which you want to protect from certain actions/events which are caused by players, other entities or the environment. You are able to define separate owners and members for owners by assigning vanilla teams and specific players to the region.
 
