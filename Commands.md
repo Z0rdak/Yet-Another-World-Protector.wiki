@@ -4,6 +4,10 @@ These pages show all mod commands available to manage your regions. The base com
 
 Usually you would start by display information about the dimension you are standing in (by using `/wp dim <dim> info`) and go from there with the help of the interactive CLI. This way you can mostly avoid using commands manually.
 
+# Global Region
+
+TODO
+
 # Dimensional Regions
 
 The commands to manage the dimensional regions can be used either by players which have the required OP level or have an entry in the [configuration](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config#common-config) or by their owners. Adding a player or a team as the Dimensional Region owner allows full control over managing the region.
@@ -12,13 +16,13 @@ Without permission or being an owner, players are only allowed to use `/wp dim <
 
 * `/wp dim <dim>` - Shows the interactive info about the Dimensional Region for dimension <dim>.
 * `/wp dim <dim> info` - Same as the `/wp dim <dim>` command.
-* `/wp dim <dim> list region|flag|owner|player [<page>]` - List regions, flags, owners and members defined in the region.
+* `/wp dim <dim> list local|flag|owner|player [<page>]` - List regions, flags, owners and members defined in the region.
 `page` indicates the page for the pagination, this is optional and will default to 0 for the first page. Note that pagination is not displayed, if only one page exists.
 * `/wp dim <dim> add|remove flag <flag>` - Manage flags of the Dimensional Region
-* `/wp dim <dim> add|remove player <affiliation> <player>` - Manage Players of the Dimensional Region
-* `/wp dim <dim> add|remove team <affiliation> <team>` - Manage teams of the Dimensional Region
+* `/wp dim <dim> add|remove player <group> <player>` - Manage Players of the Dimensional Region
+* `/wp dim <dim> add|remove team <group> <team>` - Manage teams of the Dimensional Region[yawp-dimensions(3).dat](..%2F..%2F..%2FDownloads%2Fyawp-dimensions%283%29.dat)
 * `/wp dim <dim> enable <true|false>` - Enables/disables the Dimensional Region
-* `/wp dim <dim> create region <regionname> <areaType> <pos1> <pos2> [<owner>]` - Creates a new Local Region in dimension with specified area type and selected area with an optional owner.
+* `/wp dim <dim> create local <regionname> <areaType> <pos1> <pos2> [<owner>]` - Creates a new Local Region in dimension with specified area type and selected area with an optional owner.
 * `/wp dim <dim> delete <regionname> [-y]` will attempt to delete a region. Use -y to confirm the deletion of a region. Regions with children cannot be deleted at this point.
 
 
@@ -28,25 +32,26 @@ Every `<player>` argument works with the usual [entity target selectors](https:/
 
 The commands to manage the Local Regions can be used either by players which have the required OP level or have an entry in the [configuration](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config#common-config) or by their owners. Adding a player or a team as the Local Region owner allows full control over managing the region.
 
-Without permission or being an owner, players are only allowed to use `/wp region <dim> <region> info|list|state|spatial` commands to show information about the Local Region.
+Without permission or being an owner, players are only allowed to use `/wp local <dim> <local> info|list|state|area` commands to show information about the Local Region.
 
-* `/wp region <dim> <region>` - Displays the interactive info ofthe Local Region <region> in dimension <dim>.
-* `/wp region <dim> <region> info` - Same as the `/wp region <dim> <region>` command.
-* `/wp region <dim> <region> state` - Displays the Local Regions state.
-* `/wp region <dim> <region> state alert <true|false>` - Disables/Enables player messages on triggering flags for this Local Regions.
-* `/wp region <dim> <region> state enable <true|false>` - Disables/enables the Local Region.
-* `/wp region <dim> <region> state priority <priority>` - Sets the absolute priority for the Local Region to the specified amount. `<priority>` is an integer.
-* `/wp region <dim> <region> state priority +|- <priority>` - Increments/decrements the priority for the Local Region by the specified amount. `<priority>` is an integer.
-* `/wp region <dim> <region> spatial` - Shows the Local Regions spatial properties like area, teleport position and marked blocks.
-* `/wp region <dim> <region> list flag|owner|member/children [<page>]` - List the Local Regions flags, owners, members or children defined in the region. When listing owners or members, the teams and players can be further listed.  
+* `/wp local <dim> <local>` - Displays the interactive info ofthe Local Region <region> in dimension <dim>.
+* `/wp local <dim> <local> info` - Same as the `/wp local <dim> <local>` command.
+* `/wp local <dim> <local> state` - Displays the Local Regions state.
+* `/wp local <dim> <local> state alert <true|false>` - Disables/Enables player messages on triggering flags for this Local Regions.
+* `/wp local <dim> <local> state enable <true|false>` - Disables/enables the Local Region.
+* `/wp local <dim> <local> state priority <priority>` - Sets the absolute priority for the Local Region to the specified amount. `<priority>` is an integer.
+* `/wp local <dim> <local> state priority +|- <priority>` - Increments/decrements the priority for the Local Region by the specified amount. `<priority>` is an integer.
+* `/wp local <dim> <local> list flag|owner|member/children [<page>]` - List the Local Regions flags, owners, members or children defined in the region. When listing owners or members, the teams and players can be further listed.  
 `page` indicates the page for the pagination, this is optional and will default to 0 for the first page. Note that pagination is not displayed, if only one page exists.
-* `/wp region <dim> <region> area Cuboid <pos1> <pos2>` - Redefines the area of the Local Region as a Cuboid with the specified positions.
-* `/wp region <dim> <region> add|remove flag <flag>` - Add/Remove flags (with default values) of the Local Region.
-* `/wp region <dim> <region> add|remove player <affiliation> <player>` - Add/Remove players of the Local Region with the specified affiliation.
-* `/wp region <dim> <region> add|remove team <affiliation> <team>` - Add/Remove teams of the Local Region with the specified affiliation.
-* `/wp region <dim> <region> add|remove child <child-region>` - Add/Remove child regions of the Local Region.
-* `/wp region <dim> <region> tp <player>` - Teleport the selected player to the previous set position of the Local Region. Leaving the player argument empty will teleport the executing player.
-* `/wp region <dim> <region> tp set <BlockPos>` - Set the teleport position of the Local Region.
+* `/wp local <dim> <local> area` - Shows the Local Regions area properties like area, teleport position and marked blocks.
+* TODO set|expand|...
+* `/wp local <dim> <local> area Cuboid <pos1> <pos2>` - Redefines the area of the Local Region as a Cuboid with the specified positions.
+* `/wp local <dim> <local> add|remove flag <flag>` - Add/Remove flags (with default values) of the Local Region.
+* `/wp local <dim> <local> add|remove player <group> <player>` - Add/Remove players of the Local Region with the specified group.
+* `/wp local <dim> <local> add|remove team <group> <team>` - Add/Remove teams of the Local Region with the specified group.
+* `/wp local <dim> <local> add|remove child <child-region>` - Add/Remove child regions of the Local Region.
+* `/wp local <dim> <local> tp <player>` - Teleport the selected player to the previous set position of the Local Region. Leaving the player argument empty will teleport the executing player.
+* `/wp local <dim> <local> tp set <BlockPos>` - Set the teleport position of the Local Region.
 
 Every `<player>` argument works with the usual [entity target selectors](https://minecraft.fandom.com/wiki/Target_selectors) like `@s`, `@a`, etc. The <team> arguments require an already defined [vanilla minecraft team](https://minecraft.fandom.com/wiki/Commands/team).
 
@@ -63,7 +68,7 @@ In order to create a region, you will need the appropriate permissions. You must
 
 ### Creating a region with the CLI
 
-The command `/wp dim <dim> create region <regionname> Cuboid <Pos1> <Pos2> [<owner>]` allows you to create a region using purely the command line. This command can be executed by either a player in game or from the server console.
+The command `/wp dim <dim> create local <regionname> Cuboid <Pos1> <Pos2> [<owner>]` allows you to create a region using purely the command line. This command can be executed by either a player in game or from the server console.
 
 ![create-region-gif](img/cli-create-local-region.gif)
 
@@ -101,3 +106,6 @@ You can obtain the RegionMarker by using the command `/wp marker give` or by ren
 The command `/wp marker reset` resets the data of the RegionMarker (e.g. marked blocks) if necessary. 
 
 The command `/wp marker create <regionname> <parent>` can be used to create a new region, if the marked area is valid. See above: [Creating a region with the RegionMarker](Commands#creating-a-region-with-the-regionmarker).
+
+# Flag commands
+
