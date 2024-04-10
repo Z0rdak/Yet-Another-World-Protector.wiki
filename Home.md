@@ -28,22 +28,39 @@ Note: Currently, the mod only runs on dedicated servers.
 - :x: - not available
 - :soon: - in progress
 
-# Regions
+***
+# [Regions](Regions)
 
-In YAWP there are two different kinds of regions to protect your server: 
-* [Dimensional Regions](Dimensional-Regions), which cover a whole minecraft dimension   and
-* [Local Regions](Local-Regions), which are defined by marking an area.
+In YAWP there are three different kinds of regions to protect your server: 
+
+## [*The* Global Region](Global-Region)
+
+The Global Region is the region which is parent to **all** Dimensional Regions. Most things you are familiar with from Dimensional Regions work the same way with the Global Region.
+
+## [Dimensional Regions](Dimensional-Regions)
+
+Dimensional Regions have no area restrictions. Dimensional Regions work like Local Regions, but are tied to a whole dimension. They can have owners, members, flags and have a state.
+
+Dimensional Regions **can't** be created manually. They are in fact automatically generated with each new dimension. The first Dimensional Region for the overworld is created when the server is created. The following Dimensional Regions are created whenever a player travels to a new dimension, thus creating the new dimension with their respective Dimensional Region.
+
+## [Local Regions](Local-Regions)
+
+With Local Regions you are able to define areas in your world, which you want to protect from certain actions/events which are caused by players, other entities or the environment. You are able to define separate owners and members for owners by assigning vanilla teams and specific players to the region.
+
+The area of a region is defined by a Cuboid shape (more shapes are planned for the future!). They also have a priority to manage overlapping regions.
 
 You can add [Flags](Flags) to these regions to prevent various actions and events.
 
-## [Flags](Flags)
+***
+# [Flags](Flags)
 
-Flags are basically rules you can add to Dimensional or Local Regions. If the flag is defined, it prevents the defined action associated with the flag. 
-See the [Flags](Flags) page for more details about the different flags. 
+Flags are basically rules you can add to Dimensional or Local Regions. If the flag is initially defined, it prevents the defined action associated with the flag. 
 
-There will be more complex flags in the future, like conditional flags, flags to define a list of allowed blocks/entities/items/... and much more. 
+Take a look at the [Flags](Flags) page for more details about flag management.
 
-## Affiliation
+There will be more flags (and type of flags) in the future. If you have a suggestion for a flag, feel free to add it to the suggestion list on [github](https://github.com/Z0rdak/Yet-Another-World-Protector/issues/66) or share your idea in the **#suggestions** channel on discord.
+***
+# Groups
 
 Regions can have owners and normal members. Owners are allowed to manage the region and bypass the flags, members are only allowed to bypass the flags set in the region. 
 
@@ -53,27 +70,9 @@ This allows you to create regions and assign players as their owners. They can t
 
 If you have trouble with setting up regions, visit the discord for help.
 
-There are more granular features planned for region affiliation in the future - each affiliation with different permissions.
-
-## [Dimensional Regions](Dimensional-Regions)
-
-Dimensional Regions are a special kind of regions because they have no spatial restrictions. Dimensional Regions work like normal regions, but are tied to a dimension. They can have owners, members, flags and can be activated and deactivated.
-
-Dimensional Regions can not be created manually. They are in fact automatically generated with each new dimension. The first Dimensional Region for the overworld is created when the server is created. The following Dimensional Regions are created whenever a player travels to a new dimension, thus creating the new dimension with their respective Dimensional Region.
-
-![](img/cli-dim-region-info-overview.png)
-
-## [Local Regions](Local-Regions)
-
-With Local Regions you are able to define areas in your world, which you want to protect from certain actions/events which are caused by players, other entities or the environment. You are able to define separate owners and members for owners by assigning vanilla teams and specific players to the region. 
-
-The area can be defined (and changed) in different geometric shapes. ~E.g. Cuboid, Sphere and more to come.~ For now limited to Cuboid shape.
-Furthermore, a region can have child regions and a parent region, which are considered with their corresponding flags. 
-They also have a priority to manage overlapping regions. 
-
-![](img/cli-local-region-info-overview.png)
-
-## Development Roadmap
+There are more granular features planned for region groups in the future - each group with different permissions (looking at you LuckPerms integration!).
+***
+# Development Roadmap
 
 There are many more features to come. The mod is in active development. Checkout the roadmap!
 
@@ -86,8 +85,5 @@ Features marked with an Asterix are already partly implemented, but not yet avai
 * Region triggers for entering/leaving a region (for displaying messages, executing commands, etc)*
 * More granular permission system with custom affiliations (most likely with LuckyPerms integration)
 * Highlighting Region boundaries (possible with WorldEdit integration)
-* Extensive programming API to manage regions (by other mods for easier modpack integration) 
-* Events for common regions actions (e.g. creating, deleting regions, adding owners, etc)
-* Different flag (Conditional, List, ...) types*
 * More flags (see [Flag Suggestions](https://github.com/Z0rdak/Yet-Another-World-Protector/issues/66))
 * ...
