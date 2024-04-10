@@ -14,11 +14,11 @@ Note: Currently, the mod only runs on dedicated servers.
 
 |        |          Forge          |         Fabric          | NeoForged | Hybrid (Magma/Mohist/etc.) |
 |--------|:-----------------------:|:-----------------------:|:---------:|:--------------------------:| 
-| 1.16.5 |   :heavy_check_mark:    |           :x:           |  :soon:   |          No. :x:           |
-| 1.18.2 |   :heavy_check_mark:    | :heavy_check_mark:      |  :soon:   |        Please, :x:         |
-| 1.19.2 |   :heavy_check_mark:    |   :heavy_check_mark:    |  :soon:   |         don't :x:          |
-| 1.19.3 | :ballot_box_with_check: | :ballot_box_with_check: |  :soon:   |          ask :x:           |
-| 1.19.4 |   :heavy_check_mark:    |   :heavy_check_mark:    |  :soon:   |          for :x:           |
+| 1.16.5 |   :heavy_check_mark:    |           :x:           |    :x:    |          No! :x:           |
+| 1.18.2 |   :heavy_check_mark:    |   :heavy_check_mark:    |    :x:    |        Please, :x:         |
+| 1.19.2 |   :heavy_check_mark:    |   :heavy_check_mark:    |    :x:    |         don't :x:          |
+| 1.19.3 | :ballot_box_with_check: | :ballot_box_with_check: |    :x:    |          ask :x:           |
+| 1.19.4 |   :heavy_check_mark:    |   :heavy_check_mark:    |    :x:    |          for :x:           |
 | 1.20.x |   :heavy_check_mark:    |   :heavy_check_mark:    |  :soon:   |           it :x:           |
 
 ### Legend
