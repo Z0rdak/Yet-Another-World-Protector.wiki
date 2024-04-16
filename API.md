@@ -14,16 +14,24 @@ The API provides a way to interact with the mod through events. The events are f
 
 This event is fired before a flag is checked. It can be canceled and in the progress can be used to cancel the flag check entirely.
 
+*Forge implementation*
 ```java
 @SubscribeEvent
 public static void onFlagCheck(FlagCheckEvent flagCheck) {
 }
 ```
 
+*Fabric implementation*
+```java
+TBD
+```
+
+
 ### FlagCheckResult 
 
 This event is fired after a flag check. It can be used to manipulate the outcome of the flag check. This event cannot be canceled.
 
+*Forge implementation*
 ```java
 @SubscribeEvent
 public static void onFlagResult(FlagCheckResult result) {
@@ -39,6 +47,7 @@ There is no cohesive/consistent API for region management, yet. There is no vali
 ### Create region event 
 This event is fired when a region is created. It can be used to manipulate the region creation process. It can be canceled to prevent the region from being created.
 
+*Forge implementation*
 ```java
 @SubscribeEvent
 public static void onRegionCreation(RegionEvent.CreateRegionEvent event) {
@@ -49,17 +58,29 @@ public static void onRegionCreation(RegionEvent.CreateRegionEvent event) {
 
 This event is fired when a region is deleted. It can be used to manipulate the region deletion. It can be canceled to prevent the region from being deleted.
 
+*Forge implementation*
 ```java
 @SubscribeEvent
 public static void onRegionDeletion(RegionEvent.RemoveRegionEvent event) {
 }
 ```
 
-### Region update event 
+### Region area update event 
 This event is fired when a region area is updated. It can be used to manipulate the region update process. It can be canceled to prevent the region from being updated.
 
+*Forge implementation*
 ```java
 @SubscribeEvent
-public static void onRegionAreaUpdate(RegionEvent.UpdateRegionEvent event) {
+public static void onRegionAreaUpdate(RegionEvent.UpdateArea event) {
+}
+```
+
+### Region rename event
+This event is fired when a region area is updated. It can be used to manipulate the region update process. It can be canceled to prevent the region from being updated.
+
+*Forge implementation*
+```java
+@SubscribeEvent
+public static void onRegionRename(RegionEvent.RenameRegion event) {
 }
 ```
