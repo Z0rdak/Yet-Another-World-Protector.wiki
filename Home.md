@@ -54,7 +54,7 @@ You can add [Flags](Flags) to these regions to prevent various actions and event
 ***
 # [Flags](Flags)
 
-Flags are basically rules you can add to Dimensional or Local Regions. If the flag is initially defined, it prevents the defined action associated with the flag. 
+Flags are basically rules you can add any region. If the flag is initially defined, it prevents the defined action associated with the flag. 
 
 Take a look at the [Flags](Flags) page for more details about flag management.
 
@@ -78,11 +78,10 @@ There are many more features to come. The mod is in active development. Checkout
 
 The following list is not comprehensive and not in any particular order. Visit the project website on [Github](https://github.com/users/Z0rdak/projects/1) to get an up-to-date overview of planned features. It'll try to keep it up to date with my work. 
 
-Features marked with an Asterix are already partly implemented, but not yet available in the beta:
-
-* Different shapes for Local Regions (Sphere, Cylinder, Prism, 3DPolygon,...)*
+* Granular Flags to allow/deny specific blocks, entities, items, etc.
+* Different shapes for Local Regions (Sphere, Cylinder, Prism, 3DPolygon,...)
 * Region Templates (save region setups in templates to apply them to other regions)
-* Region triggers for entering/leaving a region (for displaying messages, executing commands, etc)*
+* Region triggers for entering/leaving a region (for displaying messages, executing commands, etc)
 * More granular permission system with custom affiliations (most likely with LuckyPerms integration)
 * Highlighting Region boundaries (possible with WorldEdit integration)
 * More flags (see [Flag Suggestions](https://github.com/Z0rdak/Yet-Another-World-Protector/issues/66))
