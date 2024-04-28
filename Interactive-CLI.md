@@ -3,7 +3,19 @@
 You can use the interactive links (indicated by the colored text) to get command suggestions, which are copied automatically in your chat or to run them directly with a single click.
 Just hover over the links and read the hints to know what they are doing.
 
-## Language support
+## Local Region CLI
+
+![](img/cli-region-info-local.png)
+
+## Dimensional Region CLI
+
+![](img/cli-region-info-dim.png)
+
+## Global Region CLI
+
+![](img/cli-region-info-global.png)
+
+# Language support
 
 To make properly use of the interactive CLI, you'll need to have the language support installed.
 
@@ -25,7 +37,7 @@ With language support:
 
 ![cli-missing-resource-pack](img/cli-local-region-info.png)
 
-## Pagination
+# Pagination
 
 To make managing large amounts of flags/members/owners/etc easier, they are listed with pagination.
 
@@ -33,26 +45,14 @@ Use the arrows below the list to navigate the different pages.
 
 ![cli-pagination](img/cli-pagination.png)
 
-## Undo actions
+# Undo actions
 
 ![cli-undo-action](img/cli-undo-action.png)
 
-## Copy raw region info
+# Copy raw region info
 
 For easier debugging, it is possible to click the orange highlighted text in the region info header.
 
 This will copy the raw region info to your clipboard so it can be easily pasted in a file or pasted in a service like [pastebin](https://pastebin.com/).
 
 ![cli-undo-action](img/cli-copy-region-data.png)
-
-# Local Region CLI
-
-TBD
-
-![](img/cli-local-region-info-overview.png)
-
-# Dimensional Region CLI
-
-TBD
-
-![](img/cli-dim-region-info-overview.png)
