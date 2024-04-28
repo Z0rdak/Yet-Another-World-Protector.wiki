@@ -17,11 +17,21 @@ TODO: expand, etc
 
 The Area Properties of a region describe the area the region is restricted to, the teleport position, the marked blocks to define the region area and lastly the type of the area.
 
-The AreaType defines the shape of the region. For now, the available AreaType is restricted to Cuboids. Future updates will bring more AreaTypes like Sphere, Cylinder, Prism and Polygon shapes. 
+The AreaType defines the shape of the region. The currently supported shapes are Cuboids and Spheres. Future updates will bring more AreaTypes like Cylinder, Prism and Polygon shapes. 
 
-Cuboid regions are defined by marking/supplying the diagonal opposite corner blocks.
+### Shape definitions
+
+- Cuboid areas are defined by marking/supplying the diagonal opposite corner blocks.
+- Sphere areas are defined by marking/supplying the center block and the radius of the sphere (the radius can be supplied as a whole number or as a 2nd block position).
 
 The teleport position is automatically set when defining a region. This is a default value, which is the center of the area. It can be overwritten with the command `/wp region <dim> <region> tp set <Block>` and teleport to by using `/wp region <dim> <region> tp set <Player>`.
+
+### Related commands
+
+- [Creating a region](Commands-Dim.md#creating-a-region-with-the-cli)
+- [Expanding the area](Commands-Local.md#area-commands)
+- [Setting the area](Commands-Local.md#area-commands)
+- [Setting the teleport position](Commands-Local.md#area-commands)
 
 ***
 ## Overlapping regions
