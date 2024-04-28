@@ -12,19 +12,22 @@ This mod will be released for Minecraft versions 1.16.5+. If you are living in t
 
 Note: Currently, the mod only runs on dedicated servers.
 
-|        |          Forge          |         Fabric          | NeoForged | Hybrid (Magma/Mohist/etc.) |
-|--------|:-----------------------:|:-----------------------:|:---------:|:--------------------------:| 
-| 1.16.5 |   :heavy_check_mark:    |           :x:           |    :x:    |          No! :x:           |
-| 1.18.2 |   :heavy_check_mark:    |   :heavy_check_mark:    |    :x:    |        Please, :x:         |
-| 1.19.2 |   :heavy_check_mark:    |   :heavy_check_mark:    |    :x:    |         don't :x:          |
-| 1.19.3 | :ballot_box_with_check: | :ballot_box_with_check: |    :x:    |          ask :x:           |
-| 1.19.4 |   :heavy_check_mark:    |   :heavy_check_mark:    |    :x:    |          for :x:           |
-| 1.20.x |   :heavy_check_mark:    |   :heavy_check_mark:    |  :soon:   |           it :x:           |
+| MC-Version |          Forge          | NeoForged |         Fabric          | Hybrid (Magma/Mohist/etc.) |
+|:----------:|:-----------------------:|:---------:|:-----------------------:|:--------------------------:| 
+|   1.16.5   |   :heavy_check_mark:    |    :x:    |           :x:           |          No! :x:           |
+|   1.18.2   |   :heavy_check_mark:    |    :x:    |   :heavy_check_mark:    |        Please, :x:         |
+|   1.19.2   |   :heavy_check_mark:    |    :x:    |   :heavy_check_mark:    |         don't :x:          |
+|   1.19.3   | :ballot_box_with_check: |    :x:    | :ballot_box_with_check: |          ask :x:           |
+|   1.19.4   |   :heavy_check_mark:    |    :x:    | :ballot_box_with_check: |          for :x:           |
+|   1.20.1   |   :heavy_check_mark:    |    :x:    |   :heavy_check_mark:    |          it! :x:           |
+|   1.20.2   |           :x:           |    :x:    | :ballot_box_with_check: |            :x:             |
+|   1.20.6   |           :x:           |  :soon:   |         :soon:          |            :x:             |
+|   1.21.x   |           :x:           |  :soon:   |         :soon:          |            :x:             |
 
 ### Legend
 
 - :heavy_check_mark: - actively in development
-- :ballot_box_with_check: - available, but not longer updated/maintained
+- :ballot_box_with_check: - available, but no longer updated/maintained
 - :x: - not available
 - :soon: - in progress
 
