@@ -31,8 +31,11 @@ In order to create a region, you will need the appropriate permissions. You must
 * `/wp local <dim> <local> state priority +|- <priority>` - Increments/decrements the priority for the Local Region by the specified amount. `<priority>` is an integer.
 
 ### Area commands
-* `/wp local <dim> <local> area expand [Y_MIN] [Y_MAX]` - Expands the area of the Local Region to the specified **Y_MIN** and **Y_MAX** values. Leaving the arguments empty will expand the area to the full world height.
-* `/wp local <dim> <local> area set Cuboid <pos1> <pos2>` - Redefines the area of the Local Region as a Cuboid with the specified positions.
+* `/wp local <dim> <local> area expand Cuboid [Y_MIN] [Y_MAX]` - Expands the area of the Local Region to the specified **Y_MIN** and **Y_MAX** values. Leaving the arguments empty will expand the area to the full world height.
+* `/wp local <dim> <local> area expand Sphere [<expansion>]` - Expands the area of the Local Region by the specified radius (positive or negative). Leaving the argument empty will expand the area by 1 block.  
+* `/wp local <dim> <local> area set Cuboid <pos1> <pos2>` - Sets the area of the Local Region as a Cuboid with the specified positions.
+* `/wp local <dim> <local> area set Sphere <center-pos> <radius-pos>` - Sets the area of the Local Region as a Sphere with the specified center and radius positions.  
+* `/wp local <dim> <local> area set Sphere <center-pos> <radius>` - Sets the area of the Local Region as a Sphere with the specified center position and radius. 
 * `/wp local <dim> <local> area teleport [<player>]` - Teleports the selected player to the teleport position of the Local Region. Leaving the player argument empty will teleport the executing player.
 * `/wp local <dim> <local> area teleport set <pos>` - Sets the teleport position of the Local Region to the specified position.
 
