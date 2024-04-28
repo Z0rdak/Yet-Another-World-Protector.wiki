@@ -65,6 +65,11 @@ Feel free to reach out to me at our [discord](https://discord.gg/d7hArKCUtm) ser
 
 ***
 
+- **Q**: Can I exclude blocks/entities/items from flags?
+- **A**: Not yet! I am working on that feature for the next update! 
+
+***
+
 - **Q**: Will there be a back-port of YAWP for Fabric 1.16.5?
 - **A**: No, sorry. But If you want to contribute by porting the mod back to 1.16.5, you have my full support to do so.
 
