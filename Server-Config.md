@@ -29,18 +29,38 @@ The configuration is split in different files, covering different topics.
 * `allow_info_cmds`- This decides whether all players are allowed to use commands to display information about regions. This includes listing players, flags, state, etc.
 
     * Example: `allow_info_cmds = true`
+  
+* `disable_cmd_for_non_op`- Defines whether mod commands are disabled for non-OP players.
+
+  * Example: `disable_cmd_for_non_op = true`
+
+* `op_bypass_flags`- Defines whether OPs/permitted players are allowed to bypass flags set in regions.
+
+  * Example: `op_bypass_flags = true`
+
+* `hierarchy_ownership`- Defines whether owners of parent regions have implicit ownership rights for child regions as well
+
+  * Example: `hierarchy_ownership = true`
+
+* `allow_region_tp`- Defines whether teleport in and out of a region is allowed by everyone. Mostly useful when using something like Waystones inside of regions.
+
+  * Example: `allow_region_tp = true`
 
 * `wp_root_command` - This controls the default root-command for YAWP. Options are 0 for `/wp` or 1 for `/yawp`. Defaults to 0. You need to restart the server for this configuration to take effect (this is due to the command registration on server startup)!
 
 ## Flag config
 
-* `break_flag_entities` - This is a list of entities (tile-entities to be specific), which can be placed and destroyed like a block, but are not automatically covered by the `break_blocks` flag. These list includes tile-entities like armor stands, paintings, leash knots and item frames by default.
+* `covered_block_entities` - This is a list of block-entities, which can be placed and destroyed like a block, but are not automatically covered by the `break-blocks` and `place-blocks` flags. These list includes tile-entities like armor stands, paintings, leash knots and item frames by default.
 
-    * Example: `break_flag_entities = ["minecraft:armor_stand", "minecraft:painting", "minecraft:item_frame", "minecraft:glow_item_frame", "minecraft:leash_knot"]`
+    * Example: `covered_block_entities = ["minecraft:armor_stand", "minecraft:painting", "minecraft:item_frame", "minecraft:glow_item_frame", "minecraft:leash_knot"]`
 
-* `break_flag_entity_tags` - This is used like the `break_flag_entities` config, but can be provided with tags.
+* `covered_block_entity_tags` - This is used like the `covered_block_entities` config, but can be provided with tags. This is currently disabled.
 
-    * Example: `break_flag_entity_tags = ["botania:floating_flowers", "botania:special_floating_flowers"]`
+    * Example: `covered_block_entity_tags = ["botania:floating_flowers", "botania:special_floating_flowers"]`
+
+* `remove_entities_for_spawning_flags`- #Toggle to remove entities when adding spawning-* flags. Entities with the PersistenceRequired tag will not be removed.
+
+  * Example: `remove_entities_for_spawning_flags = true`
 
 ## Region default config
 
