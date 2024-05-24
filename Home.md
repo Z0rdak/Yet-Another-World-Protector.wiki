@@ -10,19 +10,21 @@ It was inspired by the forge mod [WorldProtector](https://www.curseforge.com/min
 
 This mod will be released for Minecraft versions 1.16.5+. If you are living in the past and are looking for a version for Minecraft 1.12.2 (Forge), try using [WorldDefender](https://www.curseforge.com/minecraft/mc-mods/world-defender).
 
-Note: Currently, the mod only runs on dedicated servers.
+**Note**: The 0.0.4.0-beta1 version is currently only available for Forge 1.16.5. Other versions, marked with :
+heavy_check_mark: and :soon: will follow shortly.
 
-| MC-Version |          Forge          | NeoForged |         Fabric          | Hybrid (Magma/Mohist/etc.) |
-|:----------:|:-----------------------:|:---------:|:-----------------------:|:--------------------------:| 
-|   1.16.5   |   :heavy_check_mark:    |    :x:    |           :x:           |          No! :x:           |
-|   1.18.2   |   :heavy_check_mark:    |    :x:    |   :heavy_check_mark:    |        Please, :x:         |
-|   1.19.2   |   :heavy_check_mark:    |    :x:    |   :heavy_check_mark:    |         don't :x:          |
-|   1.19.3   | :ballot_box_with_check: |    :x:    | :ballot_box_with_check: |          ask :x:           |
-|   1.19.4   |   :heavy_check_mark:    |    :x:    | :ballot_box_with_check: |          for :x:           |
-|   1.20.1   |   :heavy_check_mark:    |    :x:    |   :heavy_check_mark:    |          it! :x:           |
-|   1.20.2   |           :x:           |    :x:    | :ballot_box_with_check: |            :x:             |
-|   1.20.6   |           :x:           |  :soon:   |         :soon:          |            :x:             |
-|   1.21.x   |           :x:           |  :soon:   |         :soon:          |            :x:             |
+| MC-Version |          Forge          |     NeoForged      |         Fabric          | Hybrid (Magma/Mohist/etc.) |
+|:----------:|:-----------------------:|:------------------:|:-----------------------:|:--------------------------:| 
+|   1.16.5   |   :heavy_check_mark:    |        :x:         |           :x:           |          No! :x:           |
+|   1.18.2   |   :heavy_check_mark:    |        :x:         | :ballot_box_with_check: |        Please, :x:         |
+|   1.19.2   |   :heavy_check_mark:    |        :x:         | :ballot_box_with_check: |         don't :x:          |
+|   1.19.3   | :ballot_box_with_check: |        :x:         | :ballot_box_with_check: |          ask :x:           |
+|   1.19.4   | :ballot_box_with_check: |        :x:         | :ballot_box_with_check: |          for :x:           |
+|   1.20.1   |   :heavy_check_mark:    |        :x:         |   :heavy_check_mark:    |          it! :x:           |
+|   1.20.2   | :ballot_box_with_check: |        :x:         | :ballot_box_with_check: |         Thank :x:          |
+|   1.20.4   |           :x:           | :heavy_check_mark: |   :heavy_check_mark:    |          you :x:           |
+|   1.20.6   |           :x:           |       :soon:       |         :soon:          |          very :x:          |
+|   1.21.x   |           :x:           |       :soon:       |         :soon:          |         much! :x:          |
 
 ### Legend
 
