@@ -53,16 +53,18 @@ For now, there is nothing to be considered after the first startup.
 
 *Before you start you want to be sure to know the difference between [Dimensional](Regions-Dim) and [Local Regions](Regions-Local).*
 
-Hop on in your world and start playing around with the intercative command line interface. It's in reality just a fancy UI for the commands of the mod.
+Hop on in your world and start playing around with the interactive command line interface (CLI). It's in reality just a
+fancy UI for the commands of the mod.
 
 Try starting with the following command and explore/go from there.
 ```
-/wp dim minecraft:overworld info
+/wp global info
 ```
 
-![dim-info](img/cli-dim-region-info.png)
+![dim-info](img/cli-region-info-global.png)
 
-This command shows you the info of the Dimensional Region for the overworld dimension/world. You'll find more info on the interactive CLI [here](Interactive-CLI).
+This command shows you the info of the Global Region for your server. You'll find more info on the interactive
+CLI [here](Interactive-CLI).
 
 **Note**: Your base command may change based on the config to `/yawp`.
 
