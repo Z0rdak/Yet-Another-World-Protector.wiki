@@ -17,7 +17,7 @@ heavy_check_mark: and :soon: will follow shortly.
 |:----------:|:-----------------------:|:------------------:|:-----------------------:|:--------------------------:| 
 |   1.16.5   |   :heavy_check_mark:    |        :x:         |           :x:           |          No! :x:           |
 |   1.18.2   |   :heavy_check_mark:    |        :x:         | :ballot_box_with_check: |        Please, :x:         |
-|   1.19.2   |   :heavy_check_mark:    |        :x:         | :ballot_box_with_check: |         don't :x:          |
+|   1.19.2   | :ballot_box_with_check: |        :x:         | :ballot_box_with_check: |         don't :x:          |
 |   1.19.3   | :ballot_box_with_check: |        :x:         | :ballot_box_with_check: |          ask :x:           |
 |   1.19.4   | :ballot_box_with_check: |        :x:         | :ballot_box_with_check: |          for :x:           |
 |   1.20.1   |   :heavy_check_mark:    |        :x:         |   :heavy_check_mark:    |          it! :x:           |
