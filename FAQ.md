@@ -1,7 +1,7 @@
 # Frequently Asked  Questions
 
 - **Q**: How do I use this mod? Where do I start?
-- **A**: Take a look at the [Getting Started](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Getting-started) page of the wiki.
+- **A**: Take a look at the [Getting Started](Getting-started) page of the wiki.
 
 If you still have questions or problems the wiki can't answer (please try first - I've created it for a reason), don't hesitate to visit our [discord](https://discord.gg/d7hArKCUtm) server to ask for help.
 
@@ -46,7 +46,8 @@ Installing the mod on the client side includes the language keys as a resource p
 ***
 
 - **Q**: Why aren't all commands with ``/wp <command>`` working and/or prompting errors?
-- **A**: JourneyMap also uses the ``/wp`` command. If you have only `/wp create|delete` (or similar commands) for selection, try adjusting the [config](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config#common-config) to use `/yawp` as an alternative. 
+- **A**: JourneyMap also uses the ``/wp`` command. If you have only `/wp create|delete` (or similar commands) for
+  selection, try adjusting the [config](Server-Config#common-config) to use `/yawp` as an alternative.
 
 **Note**: Try `/reload` to force this configuration to take effect. If this does not work, you ~may~ need to restart the server for this configuration to take effect! 
 
@@ -75,6 +76,6 @@ Feel free to reach out to me at our [discord](https://discord.gg/d7hArKCUtm) ser
 
 # Region related questions
 
-* [How do I create a region?](Commands#creating-a-local-region)
-* [How do I delete a region](Commands#dimensional-regions): `/wp dim <dim> delete <regionname> [-y]`
-* [Can I 'give' a player a region for themselves to manage?](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki#affiliation)
+* [How do I create a region?](Commands-Dim#creating-a-region-with-the-cli)
+* [How do I delete a region](Commands-Dim#dimensional-regions): `/wp dim <dim> delete <regionname> [-y]`
+* [Can I 'give' a player a region for themselves to manage?](Regions#groups)

@@ -1,6 +1,8 @@
 # Dimensional Regions
 
-The commands to manage the dimensional regions can be used either by players which have the required OP level or have an entry in the [configuration](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config#common-config) or by their owners. Adding a player or a team as the Dimensional Region owner allows full control over managing the region.
+The commands to manage the dimensional regions can be used either by players which have the required OP level or have an
+entry in the [configuration](Server-Config#common-config) or by their owners. Adding a player or a team as the
+Dimensional Region owner allows full control over managing the region.
 
 Without permission or being an owner, players are only allowed to use `/wp dim <dim> info|list` to show Dimensional Region info's.
 
@@ -12,7 +14,9 @@ Without permission or being an owner, players are only allowed to use `/wp dim <
 * `/wp dim <dim> add|remove player <group> <player>` - Manage Players of the Dimensional Region
 * `/wp dim <dim> add|remove team <group> <team>` - Manage teams of the Dimensional Region
 * `/wp dim <dim> enable <true|false>` - Enables/disables the Dimensional Region
-* `/wp dim <dim> create local <regionname> <areaType> ... [<owner>]` - Creates a new Local Region in dimension with specified area type and selected area with an optional owner - see [Creating a region with the CLI](Commands-Dim.md#creating-a-region-with-the-cli)
+* `/wp dim <dim> create local <regionname> <areaType> ... [<owner>]` - Creates a new Local Region in dimension with
+  specified area type and selected area with an optional owner -
+  see [Creating a region with the CLI](Commands-Dim#creating-a-region-with-the-cli)
 * `/wp dim <dim> delete <regionname> [-y]` will attempt to delete a region. Use -y to confirm the deletion of a region. Regions with children cannot be deleted at this point.
 
 Every `<player>` argument works with the usual [entity target selectors](https://minecraft.fandom.com/wiki/Target_selectors) like `@s`, `@a`, etc. The <team> arguments require an already defined [vanilla minecraft team](https://minecraft.fandom.com/wiki/Commands/team).

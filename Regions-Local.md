@@ -28,10 +28,10 @@ The teleport position is automatically set when defining a region. This is a def
 
 ### Related commands
 
-- [Creating a region](Commands-Dim.md#creating-a-region-with-the-cli)
-- [Expanding the area](Commands-Local.md#area-commands)
-- [Setting the area](Commands-Local.md#area-commands)
-- [Setting the teleport position](Commands-Local.md#area-commands)
+- [Creating a region](Commands-Dim#creating-a-region-with-the-cli)
+- [Expanding the area](Commands-Local#area-commands)
+- [Setting the area](Commands-Local#area-commands)
+- [Setting the teleport position](Commands-Local#area-commands)
 
 ***
 ## Overlapping regions

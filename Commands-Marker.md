@@ -28,7 +28,8 @@ You can obtain the RegionMarker by using the command `/wp marker give` or by ren
 
 The command `/wp marker reset` resets the data of the RegionMarker (e.g. marked blocks) if necessary. 
 
-The command `/wp marker create <regionname> <parent>` can be used to create a new region, if the marked area is valid. See above: [Creating a region with the RegionMarker](Commands#creating-a-region-with-the-regionmarker).
+The command `/wp marker create <regionname> <parent>` can be used to create a new region, if the marked area is valid.
+See above: [Creating a region with the RegionMarker](Commands-Marker#creating-a-region-with-the-regionmarker).
 
 ***
 

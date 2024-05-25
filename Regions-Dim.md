@@ -16,7 +16,8 @@ The following Dimensional Regions are created whenever a player travels to a new
 
 ## Managing
 
-Dimensional Regions can be managed only by their owners, or by players which have the required [permission](Server-Config.md#common-config).
+Dimensional Regions can be managed only by their owners, or by players which have the
+required [permission](Server-Config#common-config).
 
 Members will only bypass flags, like owners do. Note that even with the permission from the config, you won't be able to bypass flags when you are not a member or an owner of a region.
 

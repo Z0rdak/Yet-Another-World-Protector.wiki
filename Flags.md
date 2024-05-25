@@ -12,7 +12,8 @@ Additionally, it is possible to override the flag state for child regions by set
 
 # Flag overview
 
-Currently, there are **80+ flags** available. See the [Flag command](Commands-Flags.md) for how to manage flags for regions.
+Currently, there are **80+ flags** available. See the [Flag command](Commands-Flags) for how to manage flags for
+regions.
 
 Due to implementation details, the available flags differ slightly between versions. The goal is to achieve consistent behavior of the flags between Forge and Fabric. 
 

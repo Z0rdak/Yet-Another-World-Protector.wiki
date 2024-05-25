@@ -1,6 +1,8 @@
 # Local Regions
 
-The commands to manage the Local Regions can be used either by players which have the required OP level or have an entry in the [configuration](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config#common-config) or by their owners. Adding a player or a team as the Local Region owner allows full control over managing the region.
+The commands to manage the Local Regions can be used either by players which have the required OP level or have an entry
+in the [configuration](Server-Config#common-config) or by their owners. Adding a player or a team as the Local Region
+owner allows full control over managing the region.
 
 Without permission or being an owner, players are only allowed to use `/wp local <dim> <local> info|list|state|area` commands to show information about the Local Region.
 ***
@@ -8,8 +10,9 @@ Without permission or being an owner, players are only allowed to use `/wp local
 
 There are two ways of creating a region:
 
-1. Using the CLI (see [Dim-Commands](Commands-Dim.md#creating-a-region-with-the-cli))
-2. Using the RegionMarker in combination with the CLI (see [Commands-Marker](Commands-Marker.md#creating-a-region-with-the-regionmarker))
+1. Using the CLI (see [Dim-Commands](Commands-Dim#creating-a-region-with-the-cli))
+2. Using the RegionMarker in combination with the CLI (
+   see [Commands-Marker](Commands-Marker#creating-a-region-with-the-regionmarker))
 
 In order to create a region, you will need the appropriate permissions. You must either be an owner of the Dimensional Region you are currently in, or the owner of a Local Region where you would want to add a child region.
 ***
