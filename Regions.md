@@ -4,7 +4,9 @@ YAWP provides three different types of regions to protect your server. Their com
 ***
 ## Groups
 
-**Owners** -  have full control over the region. They can manage flags, members, and children. Owners can also manage the state of the region.
+**Owners** - have full control over the region. They can manage flags, members, and children. Owners can also manage the
+state of the region. Since 0.0.4.0-beta1, there is also a config option to enable hierarchical ownership for child
+regions (see: [Config](Server-Config#common-config)).
 
 **Members** - Members can bypass flags set in the region. They can't manage the region itself.
 
