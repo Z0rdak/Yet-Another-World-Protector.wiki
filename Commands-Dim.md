@@ -23,11 +23,12 @@ Every `<player>` argument works with the usual [entity target selectors](https:/
 
 # Creating a region with the CLI
 
-The command `/wp dim <dim> create local <regionname> <area-type> <Pos1> <Pos2> [<owner>]` allows you to create a region using purely the command line. This command can be executed by either a player in game or from the server console.
+The command `/wp dim <dim> create local <regionname> <area-type> <Pos1> <Pos2> [<parent>]` allows you to create a region
+using purely the command line. This command can be executed by either a player in game or from the server console.
 
-- Cuboid: `/wp dim <dim> create local <regionname> Cuboid <pos1> <pos2>`
-- Sphere: `/wp dim <dim> create local <regionname> Sphere <center-pos> <radius-pos>`
-- Sphere: `/wp dim <dim> create local <regionname> Sphere <center-pos> <radius>`
+- Cuboid: `/wp dim <dim> create local <regionname> Cuboid <pos1> <pos2> [<parent>]`
+- Sphere: `/wp dim <dim> create local <regionname> Sphere <center-pos> <radius-pos> [<parent>]`
+- Sphere: `/wp dim <dim> create local <regionname> Sphere <center-pos> <radius> [<parent>]`
 
 ![create-region-gif](img/cli-create-local-region.gif)
 
