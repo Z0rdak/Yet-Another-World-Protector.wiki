@@ -14,7 +14,7 @@ The following Dimensional Regions are created whenever a player travels to a new
 
 ![dim-regions](img/cli-dim-region-info-regions.png)
 
-## Managing
+## Managing & [Commands](Commands-Dim)
 
 Dimensional Regions can be managed only by their owners, or by players which have the
 required [permission](Server-Config#common-config).

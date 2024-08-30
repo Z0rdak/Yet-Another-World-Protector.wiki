@@ -14,8 +14,8 @@ Without permission or being an owner, players are only allowed to use `/wp dim <
 * `/wp dim <dim> add|remove player <group> <player>` - Manage Players of the Dimensional Region
 * `/wp dim <dim> add|remove team <group> <team>` - Manage teams of the Dimensional Region
 * `/wp dim <dim> enable <true|false>` - Enables/disables the Dimensional Region
-* `/wp dim <dim> create local <regionname> <areaType> ... [<owner>]` - Creates a new Local Region in dimension with
-  specified area type and selected area with an optional owner -
+* `/wp dim <dim> create local <regionname> <areaType> ... [<parent>]` - Creates a new Local Region in dimension with
+  specified area type and selected area with an optional parent region -
   see [Creating a region with the CLI](Commands-Dim#creating-a-region-with-the-cli)
 * `/wp dim <dim> delete <regionname> [-y]` will attempt to delete a region. Use -y to confirm the deletion of a region. Regions with children cannot be deleted at this point.
 
@@ -38,4 +38,4 @@ The arguments are explained as follows:
 * `<area-type>`: the type of the area you want to create. Currently, only Cuboid and Sphere are supported.
 * `<Pos1>`, `<Pos2>, <center-pos> and <radius-pos> `: are BlockPositions (X,Y,Z). They can be auto-filled with tab when you are looking at a block in game.
 * `<radius>`: is the radius of the sphere. This needs to be a non-negative integer ( 0, 1, 2, 3, ...).
-* `[<owner>]`: the owner argument is optional. It can be used to define an owner of the region.
+* `[<parent>]`: the parent argument is optional. It can be used to define set the parent region directly on creating a new region. Leaving parent empty will result in the Dimensional Region being used as parent region.

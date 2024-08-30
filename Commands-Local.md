@@ -51,8 +51,13 @@ In order to create a region, you will need the appropriate permissions. You must
 * `/wp local <dim> <local> copy state to-dim <target-dim>` - Copies the state of the Local Region to the Dimensional Region of the target dimension.
 
 ### Add | Remove | Modify commands
+
+**Note**: Most of the modification commands are also available for Dimensional Regions as well as the Global Region
+
 * `/wp local <dim> <local> rename <name>` - Renames the Local Region to the specified name.
-* `/wp local <dim> <local> add|remove flag <flag>` - Add/Remove flags (with default values) of the Local Region.
+* `/wp local <dim> <local> add|remove flag <flag>` - Add/Remove a flag (with default values) of the Local Region.
+* `/wp local <dim> <local> add|remove flags <flag-0> ... <flag-n>` - Add/Remove flags (with default values) of the Local Region (list of flags separated by space).
+* `/wp local <dim> <local> add all-flags` - Adds all flags (with default values) to the Local Region.
 * `/wp local <dim> <local> add|remove player <group> <player>` - Add/Remove players of the Local Region with the specified group.
 * `/wp local <dim> <local> add|remove team <group> <team>` - Add/Remove teams of the Local Region with the specified group.
 * `/wp local <dim> <local> add|remove child <child-region>` - Add/Remove child regions of the Local Region.

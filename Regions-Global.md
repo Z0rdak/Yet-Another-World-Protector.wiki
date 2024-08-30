@@ -14,7 +14,7 @@ They can have owners, members, flags, have a state, etc. Additionally, the CLI f
 
 You don't. The Global Region is always there, by default active but not configured. 
 
-## Managing
+## Managing [Commands](Commands-Global)
 
 The Global Region, as the other regions, can be managed only by their owners, or by players which have the
 required [permission](Server-Config#common-config).

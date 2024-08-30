@@ -26,7 +26,7 @@ The AreaType defines the shape of the region. The currently supported shapes are
 
 The teleport position is automatically set when defining a region. This is a default value, which is the center of the area. It can be overwritten with the command `/wp region <dim> <region> tp set <Block>` and teleport to by using `/wp region <dim> <region> tp set <Player>`.
 
-### Related commands
+### Related [Commands](Commands-Local)
 
 - [Creating a region](Commands-Dim#creating-a-region-with-the-cli)
 - [Expanding the area](Commands-Local#area-commands)
