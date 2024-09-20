@@ -28,7 +28,7 @@ Installing the mod on the client side includes the language keys as a resource p
 ***
 
 - **Q**: The config is not created/Where can I find the config?
-- **A**: It is a server-side config. Take a look in your `<world>/serverconfig/` directory.
+- **A**: It is a server-side config. Take a look in your `<world>/serverconfig/` directory. Note that when using fabric this location might also be `<world>/config/`
 
 ***
 
