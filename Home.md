@@ -4,7 +4,7 @@ Yet Another World Protector, or YAWP for short, is a server-side mod, for Fabric
 
 It was inspired by the forge mod [WorldProtector](https://www.curseforge.com/minecraft/mc-mods/worldprotector) and the [WorldGuard](https://dev.bukkit.org/projects/worldguard) plugin.
 
-***The mod is currently in its beta state, with many features not yet implemented but to come. These features will, beside others, include most of the things you know from WorldProtector and WorldGuard.***
+***The mod is currently in its beta state and active development - with many features not yet implemented, but to come. These features will, beside others, include most of the things you know from WorldProtector and WorldGuard.***
 
 ## Supported Minecraft/Modloader versions
 
