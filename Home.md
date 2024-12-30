@@ -11,9 +11,11 @@ It was inspired by the forge mod [WorldProtector](https://www.curseforge.com/min
 This is available for Minecraft versions 1.16.5+. If you are living in the past and are looking for a version for Minecraft 1.12.2 (Forge), try using [WorldDefender](https://www.curseforge.com/minecraft/mc-mods/world-defender).
 
 **Note**:
-- Version **0.0.4.0-beta2** is **currently** only available for **Forge** 1.16.5, 1.18.2, 1.20.1 and 1.20.4.
-- Version **0.0.4.0-beta2** for **Fabric** 1.20.1 and 1.21.x will follow **soon**!
-- The Wiki is up-to-date with version 0.0.4.0-beta2, so you are using fabric and have trouble using the mod visit the discord server and ask for help - thanks!
+- Version **0.0.4.1-x** is **currently** only available for
+    - **Fabric** 1.21.1
+    - **(Neo-)Forge** 1.16.5, 1.18.2, 1.20.1 and 1.20.4
+- Version **0.0.4.1-x** for **Fabric** and 1.21.x will follow **soon**!
+- The Wiki is up-to-date with version 0.0.4.1-x, so you are using fabric 1.21.x and have trouble using the mod visit the discord server and ask for help - thanks!
 
 | MC-Version |          Forge          |     NeoForged      |           Fabric           | Hybrid (Magma/Mohist/etc.) |
 |:----------:|:-----------------------:|:------------------:|:--------------------------:|:--------------------------:| 
