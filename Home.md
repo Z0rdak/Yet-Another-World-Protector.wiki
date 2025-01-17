@@ -23,7 +23,7 @@ This is available for Minecraft versions 1.16.5+. If you are living in the past 
 |   1.19.4   |      :ballot_box_with_check:       |        :x:         |  :ballot_box_with_check:   |          for :x:           |
 |   1.20.1   |         :heavy_check_mark:         |        :x:         |     :heavy_check_mark:     |          it! :x:           |
 |   1.20.2   |      :ballot_box_with_check:       |        :x:         |  :ballot_box_with_check:   |         Thank :x:          |
-|   1.20.4   |                :x:                 | :heavy_check_mark: |     :heavy_check_mark:     |          you :x:           |
+|   1.20.4   |                :x:                 | :ballot_box_with_check:    |    :ballot_box_with_check:        |          you :x:           |
 |   1.21.1   |         :heavy_check_mark:         | :heavy_check_mark: |     :heavy_check_mark:     |       very much! :x:       |
 |   1.21.4   |         :heavy_check_mark:         | :heavy_check_mark: |     :heavy_check_mark:     |           =) :x:           |
 
