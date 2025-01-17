@@ -19,20 +19,23 @@ You will want to configure the `yawp-common.toml` file to fit your needs to get 
 
 Alternatively, you can just use the server console to set-up your regions. With the server console, no permission from the config is needed. You can just add your player as owner to the Dimensional Regions. From now on, you are able to manage the Dimensional Regions with their Local Regions in-game with your player.
 
-**Note:** The `default_flags` set in the `yawp-region-defaults.toml` config file will be automatically applied to the dimensions when you start up your server the next time.
+## **Notes:** 
 
-**Note:** If you have problems with YAWP in your spawn chunks, consider disabling the vanilla spawn protection.
+- The `default_flags` set in the `yawp-region-defaults.toml` config file will be automatically applied to the dimensions when you start up your server the next time.
+
+- If you have problems with YAWP in your spawn chunks, consider disabling the vanilla spawn protection.
 
 ## Step-by-Step walkthrough
 
 0. Put the mod jar into your mods directory (duh!)
 1. Start the server so the config files are generated
 2. Stop the server (sometimes the config is reloaded while editing, so it's best to stop the server)
-3. Adjust the mod configuration (the files are in `world/serverconfig`) as needed
+3. Adjust the mod configuration as needed. The config files are in the `/serverconfig` or `/config` directory (depending on your version)
    1. `yawp-common.toml` for permissions
    2. `yawp-flags.toml` for tile entities, which should be covered by the `break-blocks` flag
    3. `yawp-region-defaults.toml` for default settings for newly created regions, like default flags and priority.
-4. Add the resource pack for language support (**optional, but highly recommended**)
+   4. `yawp-logging.toml` for logging settings regarding flag actions
+4. Add the resource pack for language support ( **optional, but highly recommended** - not needed for versions YAWP 0.0.2.9-beta2 and MC 1.19.4and  above)
    1. available from the discord server, pinned in the [#release](https://discord.com/channels/1010986742905585759/1012025673822503003) channel
    2. or use the mod on the client as well
 5. Start the server again
@@ -40,10 +43,8 @@ Alternatively, you can just use the server console to set-up your regions. With 
 
 ## Dependencies
 
-If you are running the Fabric version of YAWP you will need additional dependencies:
-
-* https://www.curseforge.com/minecraft/mc-mods/forge-config-api-port-fabric
-* https://www.curseforge.com/minecraft/mc-mods/fabric-api
+- [Forge Config API Port](https://www.curseforge.com/minecraft/mc-mods/forge-config-api-port-fabric) YAWP uses FCAP for its configuration. You might need this dependency depending on your used version.
+- [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) (Fabric only)
 
 # Recurring server start
 
@@ -82,6 +83,6 @@ Take a look at the commands to getting started [creating Local Regions](Commands
 
 After creating your regions, add Flags to it to protect the area from the flag specific actions.
 
-See the flag table for [Forge](Flags-Forge) and [Fabric](Flags-Fabric) for reference.
+Take a look at the [Flag list](Flag-List) as reference.
 
 If you have trouble with the flags not working, please first double-check the marked area and the active state of the region.
