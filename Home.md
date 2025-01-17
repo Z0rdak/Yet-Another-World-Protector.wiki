@@ -14,18 +14,18 @@ This is available for Minecraft versions 1.16.5+. If you are living in the past 
 - The latest YAWP version (**0.5.0-beta1**) is available for the versions marked with :heavy_check_mark:
 - The Wiki is up-to-date with the latest version. So if you are using an earlier version, things might be different. If you have questions visit the discord server and ask for help - thanks!
 
-| MC-Version |               Forge                |     NeoForged      |           Fabric           | Hybrid (Magma/Mohist/etc.) |
-|:----------:|:----------------------------------:|:------------------:|:--------------------------:|:--------------------------:| 
-|   1.16.5   | :heavy_check_mark: (0.0.4.1-beta5) |        :x:         |            :x:             |          No! :x:           |
-|   1.18.2   |      :ballot_box_with_check:       |        :x:         |  :ballot_box_with_check:   |        Please, :x:         |
-|   1.19.2   |      :ballot_box_with_check:       |        :x:         |  :ballot_box_with_check:   |         don't :x:          |
-|   1.19.3   |      :ballot_box_with_check:       |        :x:         |  :ballot_box_with_check:   |          ask :x:           |
-|   1.19.4   |      :ballot_box_with_check:       |        :x:         |  :ballot_box_with_check:   |          for :x:           |
-|   1.20.1   |         :heavy_check_mark:         |        :x:         |     :heavy_check_mark:     |          it! :x:           |
-|   1.20.2   |      :ballot_box_with_check:       |        :x:         |  :ballot_box_with_check:   |         Thank :x:          |
-|   1.20.4   |                :x:                 | :ballot_box_with_check:    |    :ballot_box_with_check:        |          you :x:           |
-|   1.21.1   |         :heavy_check_mark:         | :heavy_check_mark: |     :heavy_check_mark:     |       very much! :x:       |
-|   1.21.4   |         :heavy_check_mark:         | :heavy_check_mark: |     :heavy_check_mark:     |           =) :x:           |
+| MC-Version |               Forge                |        NeoForged        |         Fabric          | Hybrid (Magma/Mohist/etc.) |
+|:----------:|:----------------------------------:|:-----------------------:|:-----------------------:|:--------------------------:| 
+|   1.16.5   | :heavy_check_mark: (0.0.4.1-beta5) |           :x:           |           :x:           |          No! :x:           |
+|   1.18.2   |      :ballot_box_with_check:       |           :x:           | :ballot_box_with_check: |        Please, :x:         |
+|   1.19.2   |      :ballot_box_with_check:       |           :x:           | :ballot_box_with_check: |         don't :x:          |
+|   1.19.3   |      :ballot_box_with_check:       |           :x:           | :ballot_box_with_check: |          ask :x:           |
+|   1.19.4   |      :ballot_box_with_check:       |           :x:           | :ballot_box_with_check: |          for :x:           |
+|   1.20.1   |         :heavy_check_mark:         |           :x:           |   :heavy_check_mark:    |          it! :x:           |
+|   1.20.2   |      :ballot_box_with_check:       |           :x:           | :ballot_box_with_check: |         Thank :x:          |
+|   1.20.4   |                :x:                 | :ballot_box_with_check: | :ballot_box_with_check: |          you :x:           |
+|   1.21.1   |         :heavy_check_mark:         |   :heavy_check_mark:    |   :heavy_check_mark:    |          very :x:          |
+|   1.21.4   |         :heavy_check_mark:         |   :heavy_check_mark:    |   :heavy_check_mark:    |         much! :x:          |
 
 
 ### Legend
