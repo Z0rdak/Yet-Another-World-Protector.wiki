@@ -11,23 +11,22 @@ It was inspired by the forge mod [WorldProtector](https://www.curseforge.com/min
 This is available for Minecraft versions 1.16.5+. If you are living in the past and are looking for a version for Minecraft 1.12.2 (Forge), try using [WorldDefender](https://www.curseforge.com/minecraft/mc-mods/world-defender).
 
 **Note**:
-- Version **0.0.4.1-x** is **currently** only available for
-    - **Fabric** 1.21.1
-    - **(Neo-)Forge** 1.16.5, 1.18.2, 1.20.1 and 1.20.4
-- Version **0.0.4.1-x** for **Fabric** and 1.21.x will follow **soon**!
-- The Wiki is up-to-date with version 0.0.4.1-x, so you are using fabric 1.21.x and have trouble using the mod visit the discord server and ask for help - thanks!
+- The latest YAWP version (**0.5.0-beta1**) is available for the versions marked with :heavy_check_mark:
+- The Wiki is up-to-date with the latest version. So if you are using an earlier version, things might be different. If you have questions visit the discord server and ask for help - thanks!
 
-| MC-Version |          Forge          |     NeoForged      |           Fabric           | Hybrid (Magma/Mohist/etc.) |
-|:----------:|:-----------------------:|:------------------:|:--------------------------:|:--------------------------:| 
-|   1.16.5   |   :heavy_check_mark:    |        :x:         |            :x:             |          No! :x:           |
-|   1.18.2   |   :heavy_check_mark:    |        :x:         |  :ballot_box_with_check:   |        Please, :x:         |
-|   1.19.2   | :ballot_box_with_check: |        :x:         |  :ballot_box_with_check:   |         don't :x:          |
-|   1.19.3   | :ballot_box_with_check: |        :x:         |  :ballot_box_with_check:   |          ask :x:           |
-|   1.19.4   | :ballot_box_with_check: |        :x:         |  :ballot_box_with_check:   |          for :x:           |
-|   1.20.1   |   :heavy_check_mark:    |        :x:         |     :heavy_check_mark:     |          it! :x:           |
-|   1.20.2   | :ballot_box_with_check: |        :x:         |  :ballot_box_with_check:   |         Thank :x:          |
-|   1.20.4   |           :x:           | :heavy_check_mark: |     :heavy_check_mark:     |          you :x:           |
-|   1.21.x   |           :x:           |       :soon:       | :heavy_check_mark: (alpha) |       very much! :x:       |
+| MC-Version |               Forge                |     NeoForged      |           Fabric           | Hybrid (Magma/Mohist/etc.) |
+|:----------:|:----------------------------------:|:------------------:|:--------------------------:|:--------------------------:| 
+|   1.16.5   | :heavy_check_mark: (0.0.4.1-beta5) |        :x:         |            :x:             |          No! :x:           |
+|   1.18.2   |      :ballot_box_with_check:       |        :x:         |  :ballot_box_with_check:   |        Please, :x:         |
+|   1.19.2   |      :ballot_box_with_check:       |        :x:         |  :ballot_box_with_check:   |         don't :x:          |
+|   1.19.3   |      :ballot_box_with_check:       |        :x:         |  :ballot_box_with_check:   |          ask :x:           |
+|   1.19.4   |      :ballot_box_with_check:       |        :x:         |  :ballot_box_with_check:   |          for :x:           |
+|   1.20.1   |         :heavy_check_mark:         |        :x:         |     :heavy_check_mark:     |          it! :x:           |
+|   1.20.2   |      :ballot_box_with_check:       |        :x:         |  :ballot_box_with_check:   |         Thank :x:          |
+|   1.20.4   |                :x:                 | :heavy_check_mark: |     :heavy_check_mark:     |          you :x:           |
+|   1.21.1   |         :heavy_check_mark:         | :heavy_check_mark: |     :heavy_check_mark:     |       very much! :x:       |
+|   1.21.4   |         :heavy_check_mark:         | :heavy_check_mark: |     :heavy_check_mark:     |           =) :x:           |
+
 
 ### Legend
 
