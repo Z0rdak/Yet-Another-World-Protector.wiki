@@ -4,6 +4,8 @@ The YAWP API is a way to interact with the mod and its features. It is designed 
 
 The API is still in development and will be expanded over time. If you have any suggestions or ideas for the API, feel free to open an issue on [GitHub](https://github.com/Z0rdak/Yet-Another-World-Protector/issues) or share your idea in the **#suggestions** channel on [Discord](https://discord.com/invite/d7hArKCUtm).
 
+**Note: An example project using the YAWP API will be released soon.**
+
 # Events
 
 The API provides a way to interact with the mod through events. The events are fired at different stages of the region management cycle and flag checks. They can be used to manipulate the outcome of the checks or to cancel them entirely.
@@ -20,12 +22,6 @@ This event is fired before a flag is checked. It can be canceled and in the prog
 public static void onFlagCheck(FlagCheckEvent flagCheck) {
 }
 ```
-
-*Fabric implementation*
-```java
-TBD
-```
-
 
 ### FlagCheckResult 
 
