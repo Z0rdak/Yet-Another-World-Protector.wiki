@@ -89,11 +89,16 @@
 | wither-destruction                  | prevents block destruction by the wither                                                                                                 |                                    |
 | dragon-destruction                  | prevents block destruction by the ender dragon                                                                                           |                                    |
 | no-sign-edit                        | prevents players from editing signs                                                                                                      |                                    |
-| snow-melt                           | prevents melting of snow blocks                                                                                                          |                                    |
+| snow-melting                        | prevents melting of snow blocks                                                                                                          |                                    |
 | snow-fall                           | prevents the creation of snow layer blocks                                                                                               |                                    |
 | fluid-flow                          | prevents the flowing of all fluids                                                                                                       |                                    |
 | water-flow                          | prevents the flowing of water                                                                                                            |                                    |
 | lava-flow                           | prevents the flowing of laval                                                                                                            |                                    |
+| keep-xp                             | prevents players from losing xp when dying                                                                                               |                                    |
+| keep-inv                            | prevents players from losing their inventory when dying                                                                                  |                                    |
+| no-item-despawn                     | prevents items from despawning                                                                                                           |                                    |
+| no-hunger                           | prevents players from getting hungry                                                                                                     |                                    |
+
 
 ### Notes
 - ¹ Item Frames, Paintings, Leash Knots and Armor Stands are included per default, other Tile Entities need to be added

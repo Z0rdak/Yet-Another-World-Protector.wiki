@@ -24,7 +24,7 @@ The AreaType defines the shape of the region. The currently supported shapes are
 - Cuboid areas are defined by marking/supplying the diagonal opposite corner blocks.
 - Sphere areas are defined by marking/supplying the center block and the radius of the sphere (the radius can be supplied as a whole number or as a 2nd block position).
 
-The teleport position is automatically set when defining a region. This is a default value, which is the center of the area. It can be overwritten with the command `/wp region <dim> <region> tp set <Block>` and teleport to by using `/wp region <dim> <region> tp set <Player>`.
+The teleport position is automatically set when defining a region. This is a default value, which is the center of the area. It can be overwritten with the command `/yawp region <dim> <region> tp set <Block>` and teleport to by using `/yawp region <dim> <region> tp set <Player>`.
 
 ### Related [Commands](Commands-Local)
 

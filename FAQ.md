@@ -38,10 +38,7 @@ Installing the mod on the client side includes the language keys as a resource p
 ***
 
 - **Q**: Why can't I use the commands provided by YAWP?
-- **A**: Make sure you:
-    * have the required OP level or your UUID set in the configuration.
-    * ~~running the mod on a dedicated server (single player world will not work)~~ Since 0.0.4.0-beta1, YAWP can be used in single player worlds as well
-    * ~~you are adjusting your config if you are using Journey Map (see below)~~ Since 0.0.2.8-beta1, YAWP detects whether Journey Map is loaded alongside it and sets the base command to `/yawp`.
+- **A**: Make sure you have the required OP level or your UUID set in the configuration.
 
 ***
 
@@ -73,5 +70,5 @@ Feel free to reach out to me at our [discord](https://discord.gg/d7hArKCUtm) ser
 # Region related questions
 
 * [How do I create a region?](Commands-Dim#creating-a-region-with-the-cli)
-* [How do I delete a region](Commands-Dim#dimensional-regions): `/wp dim <dim> delete <regionname> [-y]`
+* [How do I delete a region](Commands-Dim#dimensional-regions): `/yawp dim <dim> delete <regionname> [-y]`
 * [Can I 'give' a player a region for themselves to manage?](Regions#groups)

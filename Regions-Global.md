@@ -21,4 +21,4 @@ required [permission](Server-Config#common-config).
 
 Members will only bypass flags, like owners do. Note that even with the permission from the config, you won't be able to bypass flags when you are not a member or an owner of a region.
 
-To manage the Global Region, just use the `/wp global [info]` command. This will show you the interactive info of the Global Region.
+To manage the Global Region, just use the `/yawp global [info]` command. This will show you the interactive info of the Global Region.

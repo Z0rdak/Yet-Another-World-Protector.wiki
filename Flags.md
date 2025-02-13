@@ -55,7 +55,7 @@ The following table show how flags are handled for region hierarchies. Note that
 # Region flag management
 
 Flags are added and removed by using the `add flag` and `remove flag` command for the respecting region type.
-The new `/wp flag <region-type> ...` command allows you to further manage and customize the flags.
+The new `/yawp flag <region-type> ...` command allows you to further manage and customize the flags.
 
 ***
 

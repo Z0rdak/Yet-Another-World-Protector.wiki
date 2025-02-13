@@ -46,8 +46,6 @@ The configuration is split in different files, covering different topics.
 
   * Example: `allow_region_tp = true`
 
-* `wp_root_command` - This controls the default root-command for YAWP. Options are 0 for `/wp` or 1 for `/yawp`. Defaults to 0. You need to restart the server for this configuration to take effect (this is due to the command registration on server startup)!
-
 ## Flag config
 
 * `covered_block_entities` - This is a list of block-entities, which can be placed and destroyed like a block, but are not automatically covered by the `break-blocks` and `place-blocks` flags. These list includes tile-entities like armor stands, paintings, leash knots and item frames by default.
