@@ -45,15 +45,11 @@ Installing the mod on the client side includes the language keys as a resource p
 
 ***
 
-- **Q**: Why aren't all commands with ``/wp <command>`` working and/or prompting errors?
-- **A**: JourneyMap also uses the ``/wp`` command. If you have only `/wp create|delete` (or similar commands) for
-  selection, try adjusting the [config](Server-Config#common-config) to use `/yawp` as an alternative.
-
-**Note**: Try `/reload` to force this configuration to take effect. If this does not work, you ~may~ need to restart the server for this configuration to take effect! 
-
 ***
 - **Q**: My configuration seems to reset itself? WHY?!?!? 
-- **A**: Make sure you save the file properly **and** close it. The configuration should be reloaded automatically. 
+- **A**: Make sure you save the file properly **and** close it. The configuration should be reloaded automatically.
+
+Note: You can also disable the region config in the configuration for the ForgeConfigApiMod.
 
 
 **Note**: If you have trouble getting the configuration to take effect, try using `/reload`. If the config values still reset, you may want to try to shut down the server, change the configuration and restart the server afterward. If the configuration keeps resetting, this may because it is formatted incorrectly. 
