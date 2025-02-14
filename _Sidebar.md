@@ -6,6 +6,7 @@
    * [Dependencies](Getting-started#dependencies)
    * [Managing Regions](Getting-started#managing-your-regions)
    * [Protecting Regions](Getting-started#protecting-your-regions)
+   * [API](API)
 3. [Regions](Regions)
    * [Dimensional Regions](Regions-Dim)
    * [Local Regions](Regions-Local)
