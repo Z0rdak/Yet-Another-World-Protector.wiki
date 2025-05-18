@@ -4,7 +4,7 @@ Dimensional Regions are a special kind of regions because they have no spatial r
 
 They can have owners, members, flags and can be activated and deactivated. 
 
-![dim-info](img/cli-dim-region-info.png)
+![dim-info](../img/cli-dim-region-info.png)
 
 ## Creation
 
@@ -12,12 +12,12 @@ Dimensional Regions **can't** be created manually. They are in fact automaticall
 
 The following Dimensional Regions are created whenever a player travels to a new dimension, thus creating the new dimension with their respective Dimensional Region.
 
-![dim-regions](img/cli-dim-region-info-regions.png)
+![dim-regions](../img/cli-dim-region-info-regions.png)
 
-## Managing & [Commands](Commands-Dim)
+## Managing & [Commands](../commands/Dimensional)
 
 Dimensional Regions can be managed only by their owners, or by players which have the
-required [permission](Server-Config#common-config).
+required [permission](../config/Permission).
 
 Members will only bypass flags, like owners do. Note that even with the permission from the config, you won't be able to bypass flags when you are not a member or an owner of a region.
 

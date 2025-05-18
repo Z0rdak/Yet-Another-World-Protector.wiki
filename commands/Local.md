@@ -1,7 +1,7 @@
 # Local Regions
 
 The commands to manage the Local Regions can be used either by players which have the required OP level or have an entry
-in the [configuration](Server-Config#common-config) or by their owners. Adding a player or a team as the Local Region
+in the [configuration](config/config/Permission) or by their owners. Adding a player or a team as the Local Region
 owner allows full control over managing the region.
 
 Without permission or being an owner, players are only allowed to use `/yawp local <dim> <local> info|list|state|area` commands to show information about the Local Region.
@@ -10,26 +10,29 @@ Without permission or being an owner, players are only allowed to use `/yawp loc
 
 There are two ways of creating a region:
 
-1. Using the CLI (see [Dim-Commands](Commands-Dim#creating-a-region-with-the-cli))
+1. Using the CLI (see [Dim-Commands](Dimensional#creating-a-region-with-the-cli))
 2. Using the RegionMarker in combination with the CLI (
-   see [Commands-Marker](Commands-Marker#creating-a-region-with-the-regionmarker))
+   see [Commands-Marker](Marker#creating-a-region-with-the-regionmarker))
 
 In order to create a region, you will need the appropriate permissions. You must either be an owner of the Dimensional Region you are currently in, or the owner of a Local Region where you would want to add a child region.
+
+
+## Deleting a Local Region
+
+There are two ways to delete a Local Region:
+
+- `/yawp local <dim> <local> delete [-y]` will attempt to delete a region. Use -y to confirm the deletion of a region. Regions with children cannot be deleted at this point.
+- `/yawp dim <dim> delete <local> [-y]` will attempt to delete a region. Use -y to confirm the deletion of a region. Regions with children cannot be deleted at this point.
+
 ***
+
 ## Info commands
 
-* `/yawp local <dim> <local>` - Displays the interactive info ofthe Local Region <region> in dimension <dim>.
-* `/yawp local <dim> <local> info` - Same as the `/yawp local <dim> <local>` command.
-* `/yawp local <dim> <local> state` - Displays the Local Regions state.
 * `/yawp local <dim> <local> area` - Shows the Local Regions area properties like area, teleport position and marked blocks.
-* `/yawp local <dim> <local> list flag|owner|member/children [<page>]` - List the Local Regions flags, owners, members or children defined in the region. When listing owners or members, the teams and players can be further listed.  
-  `page` indicates the page for the pagination, this is optional and will default to 0 for the first page. Note that pagination is not displayed, if only one page exists.
 ***
 ## Management commands
 
 ### State commands
-* `/yawp local <dim> <local> state alert <true|false>` - Disables/Enables player messages on triggering flags for this Local Regions.
-* `/yawp local <dim> <local> state enable <true|false>` - Disables/enables the Local Region.
 * `/yawp local <dim> <local> state priority <priority>` - Sets the absolute priority for the Local Region to the specified amount. `<priority>` is an integer.
 * `/yawp local <dim> <local> state priority +|- <priority>` - Increments/decrements the priority for the Local Region by the specified amount. `<priority>` is an integer.
 
@@ -50,21 +53,9 @@ In order to create a region, you will need the appropriate permissions. You must
 * `/yawp local <dim> <local> copy state to-local <target-dim> <target-region>` - Copies the state of the Local Region to the target Local Region in the target dimension.
 * `/yawp local <dim> <local> copy state to-dim <target-dim>` - Copies the state of the Local Region to the Dimensional Region of the target dimension.
 
-### Add | Remove | Modify commands
-
-**Note**: Most of the modification commands are also available for Dimensional Regions as well as the Global Region
+### Region renaming
 
 * `/yawp local <dim> <local> rename <name>` - Renames the Local Region to the specified name.
-* `/yawp local <dim> <local> add|remove flag <flag>` - Add/Remove a flag (with default values) of the Local Region.
-* `/yawp local <dim> <local> add|remove flags <flag-0> ... <flag-n>` - Add/Remove flags (with default values) of the Local Region (list of flags separated by space).
-* `/yawp local <dim> <local> add all-flags` - Adds all flags (with default values) to the Local Region.
-* `/yawp local <dim> <local> add|remove player <group> <player>` - Add/Remove players of the Local Region with the specified group.
-* `/yawp local <dim> <local> add|remove team <group> <team>` - Add/Remove teams of the Local Region with the specified group.
-* `/yawp local <dim> <local> add|remove child <child-region>` - Add/Remove child regions of the Local Region.
-* `/yawp local <dim> <local> clear flags ...` - Clears all flags of the Local Region.
-* `/yawp local <dim> <local> clear players|teams [<group>]` - Clears all players or teams of the Local Region. If a group is specified, only the players or teams of the specified group are cleared.
-* `/yawp local <dim> <local> clear group <group>` - Clears all players and teams of the specified group.
-
 
 Every `<player>` argument works with the usual [entity target selectors](https://minecraft.fandom.com/wiki/Target_selectors) like `@s`, `@a`, etc. The <team> arguments require an already defined [vanilla minecraft team](https://minecraft.fandom.com/wiki/Commands/team).
 

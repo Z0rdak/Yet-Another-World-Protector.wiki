@@ -17,10 +17,10 @@ repositories {
 // Note: The cursemaven site explains how to select a specific file: https://www.cursemaven.com/
 // The format is "curse.maven:yawp-663276:<fileId>"
 dependencies {    
-    //Fabric==========    
+    //Fabric    
     modImplementation "curse.maven:yawp-663276:6176022"
     
-    //Forge==========
+    //Forge
     implementation fg.deobf("curse.maven:yawp-663276:6117986")
     
     //NeoForge

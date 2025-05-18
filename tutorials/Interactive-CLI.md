@@ -5,15 +5,15 @@ Just hover over the links and read the hints to know what they are doing.
 
 ## Local Region CLI
 
-![](img/cli-region-info-local.png)
+![](../img/cli-region-info-local.png)
 
 ## Dimensional Region CLI
 
-![](img/cli-region-info-dim.png)
+![](../img/cli-region-info-dim.png)
 
 ## Global Region CLI
 
-![](img/cli-region-info-global.png)
+![](../img/cli-region-info-global.png)
 
 # Language support
 
@@ -31,11 +31,11 @@ The Resource Pack for language support (I18n) is currently only available at the
 
 Without language support:
 
-![cli-missing-resource-pack](img/cli-missing-resource-pack.png)
+![cli-missing-resource-pack](../img/cli-missing-resource-pack.png)
 
 With language support:
 
-![cli-missing-resource-pack](img/cli-local-region-info.png)
+![cli-missing-resource-pack](../img/cli-local-region-info.png)
 
 # Pagination
 
@@ -43,11 +43,11 @@ To make managing large amounts of flags/members/owners/etc easier, they are list
 
 Use the arrows below the list to navigate the different pages.
 
-![cli-pagination](img/cli-pagination.png)
+![cli-pagination](../img/cli-pagination.png)
 
 # Undo actions
 
-![cli-undo-action](img/cli-undo-action.png)
+![cli-undo-action](../img/cli-undo-action.png)
 
 # Copy raw region info
 
@@ -55,4 +55,4 @@ For easier debugging, it is possible to click the orange highlighted text in the
 
 This will copy the raw region info to your clipboard so it can be easily pasted in a file or pasted in a service like [pastebin](https://pastebin.com/).
 
-![cli-undo-action](img/cli-copy-region-data.png)
+![cli-undo-action](../img/cli-copy-region-data.png)

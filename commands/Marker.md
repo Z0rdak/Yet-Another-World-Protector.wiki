@@ -8,11 +8,11 @@ When marking blocks, the RegionMarker name will change and indicate a valid area
  
 ### RegionMarker without marked blocks
 
-![](img/marker-name-tooltip.png)
+![](../img/marker-name-tooltip.png)
 
 ### RegionMarker with marked blocks
 
-![](img/marker-name-tooltip-marked.png)
+![](../img/marker-name-tooltip-marked.png)
 
 ## List of commands
 
@@ -20,7 +20,7 @@ When marking blocks, the RegionMarker name will change and indicate a valid area
 * `/yawp marker reset` - Resets the data of the RegionMarker.
 * `/yawp marker create <regionname> [<parent>]` - Creates a new region with the marked area and an optional parent region.
 
-![](img/marker-item-tooltip.png)
+![](../img/marker-item-tooltip.png)
 
 Right-clicking more than two times will again mark the first position, clicking again marks the second, the first, and so on...
 
@@ -29,18 +29,18 @@ You can obtain the RegionMarker by using the command `/yawp marker give` or by r
 The command `/yawp marker reset` resets the data of the RegionMarker (e.g. marked blocks) if necessary. 
 
 The command `/yawp marker create <regionname> [<parent>]` can be used to create a new region, if the marked area is valid.
-See above: [Creating a region with the RegionMarker](Commands-Marker#creating-a-region-with-the-regionmarker).
+See above: [Creating a region with the RegionMarker](Marker#creating-a-region-with-the-regionmarker).
 
 ***
 
 # Creating a region with the RegionMarker
 
-![](img/cli-create-local-region.gif)
+![](../img/cli-create-local-region.gif)
 
 1. Use the RegionMarker to mark two Blocks, defining the area of the Region.
 2. Use the command `/yawp marker create <regionname> [<parent>]` to create a new region. Alternatively click the link in the message that appears after marking the area.
 
-![](img/marker-marking-output.png)
+![](../img/marker-marking-output.png)
 
 The arguments are explained as follows:
 * `<regionname>`: the name of the region you want to create. Duplicate region names in the same dimensions are not allowed.

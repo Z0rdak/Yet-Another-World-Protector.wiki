@@ -8,16 +8,16 @@ The Global Region is the region which is parent to **all** Dimensional Regions. 
 
 They can have owners, members, flags, have a state, etc. Additionally, the CLI for the Global Region allows you to manage your Dimensional Regions as well.
 
-![global-dim-regions](img/cli-region-info-global.png)
+![global-dim-regions](../img/cli-region-info-global.png)
 
 ## Creation
 
 You don't. The Global Region is always there, by default active but not configured. 
 
-## Managing [Commands](Commands-Global)
+## Managing [Commands](../commands/Global)
 
 The Global Region, as the other regions, can be managed only by their owners, or by players which have the
-required [permission](Server-Config#common-config).
+required [permission](../config/Permission).
 
 Members will only bypass flags, like owners do. Note that even with the permission from the config, you won't be able to bypass flags when you are not a member or an owner of a region.
 

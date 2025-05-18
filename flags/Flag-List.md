@@ -103,5 +103,5 @@
 ### Notes
 - ¹ Item Frames, Paintings, Leash Knots and Armor Stands are included per default, other Tile Entities need to be added
   to the
-  config [`yawp-flags.toml`](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config#flag-config).
+  config [`yawp-flags.toml`](../config/Flag).
 - ² Currently this flag does not cover breeding of Foxes when using Fabric

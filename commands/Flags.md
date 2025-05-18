@@ -4,12 +4,15 @@ The flag command allows you advanced management of the flags of the regions. As 
 
 * `/yawp flag local <dim> <local>` - Lists all flags of the region
 * `/yawp flag local <dim> <local> <flag> state <Allowed|Denied|Disabled>` - set the state for a flag
+  * `/yawp flag local <dim> <local> <flag> state Allowed` - allow action for a flag
+  * `/yawp flag local <dim> <local> <flag> state Denied` - deny action for a flag
+  * `/yawp flag local <dim> <local> <flag> state Disabled` - disable flag for flag checks
 * `/yawp flag local <dim> <local> <flag> override <true|false>` - sets the flag to override the same flag in child
   regions
 * `/yawp flag local <dim> <local> <flag> msg set <msg>` - set a new message for the flag. Check the wiki for a
   description of possible placeholders for messages.
-* `/yawp flag local <dim> <local> <flag> msg clear` ...
-* `/yawp flag local <dim> <local> <flag> msg mute` ...
+* `/yawp flag local <dim> <local> <flag> msg clear` - ...
+* `/yawp flag local <dim> <local> <flag> msg mute` - ...
 
 The same commands of course work for Dimensional and the Global Regions:
 * `/yawp flag dim ...` to manage flag properties for a Dimensional Region
@@ -18,7 +21,7 @@ The same commands of course work for Dimensional and the Global Regions:
 # Advanced flag management
 
 ## Flag list
-![flag-list](img/cli-region-info-flags.png)
+![flag-list](../img/cli-region-info-flags.png)
 
 ## Advanced flag management
-![flag-info](img/cli-flag-info.png)
+![flag-info](../img/cli-flag-info.png)

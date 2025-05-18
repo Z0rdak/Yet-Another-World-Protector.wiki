@@ -12,9 +12,9 @@ Additionally, it is possible to override the flag state for child regions by set
 
 # Flag overview
 
-Currently, there are **80+ flags** available. 
+Currently, there are **90+ flags** available. 
 
-Take a look here on how to [add](Commands-Local#add--remove--modify-commands) and [manage](Commands-Flags) flags for your regions.
+Take a look here on how to [add](../commands/Commands#flag-commands) and [manage](../commands/Flags) flags for your regions.
 
 Due to implementation details, the available flags differ slightly between versions. The goal is to achieve consistent behavior of the flags between Forge and Fabric.  
 
@@ -84,6 +84,6 @@ There are also suggestion flag messages defined for the CLI in the resource pack
 
 When managing the flags of regions you will most likely use the flag list command. This command will show you an interactive list of all flags of the region. You can then click on the flag name to get more information about the flag and to change the flag state.
 
-![flag-list](img/cli-region-info-flags.png)
+![flag-list](../img/cli-region-info-flags.png)
 
 

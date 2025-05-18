@@ -11,11 +11,11 @@ You can, of course, also let your server provide it automatically when the clien
 
 # First startup/Permissions
 
-When first starting your server with YAWP installed, it will create three config files in `<worldname>/serverconfig`. To have a better understanding what the config files do refer to the [config page](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config).
+When first starting your server with YAWP installed, it will create three config files in `<worldname>/serverconfig`. To have a better understanding what the config files do refer to the [config page](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/config/Overview).
 
 You will want to configure the `yawp-common.toml` file to fit your needs to get started using YAWP. E.g. Configuring who is able to use the YAWP commands by setting up the OP level or adding players with their UUID.
 
-**Specifically: Give yourself OP and adjust the `command_op_level` accordingly (your OP level >= `command_op_level`) OR add your UUID to `players_with_permission` config list. This allows you to manage ANY region. See: [CLI Permission Config](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/Server-Config#common-config)**
+**Specifically: Give yourself OP and adjust the `command_op_level` accordingly (your OP level >= `command_op_level`) OR add your UUID to `players_with_permission` config list. This allows you to manage ANY region. See: [CLI Permission Config](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/config/config/Permission)**
 
 Alternatively, you can just use the server console to set-up your regions. With the server console, no permission from the config is needed. You can just add your player as owner to the Dimensional Regions. From now on, you are able to manage the Dimensional Regions with their Local Regions in-game with your player.
 
@@ -52,7 +52,7 @@ For now, there is nothing to be considered after the first startup.
 
 # Managing your regions
 
-*Before you start you want to be sure to know the difference between [Dimensional](Regions-Dim) and [Local Regions](Regions-Local).*
+*Before you start you want to be sure to know the difference between [Dimensional](regions/Dimensional) and [Local Regions](regions/Local).*
 
 Hop on in your world and start playing around with the interactive command line interface (CLI). It's in reality just a
 fancy UI for the commands of the mod.
@@ -62,7 +62,7 @@ Try starting with the following command and explore/go from there.
 /wp global info
 ```
 
-![dim-info](img/cli-region-info-global.png)
+![dim-info](../img/cli-region-info-global.png)
 
 This command shows you the info of the Global Region for your server. You'll find more info on the interactive
 CLI [here](Interactive-CLI).
@@ -77,12 +77,12 @@ Note that even with the config permission, you'll not be able to bypass the regi
 
 Having Dimensional Regions is fine, but you sure want to create your own regions to protect your spawn, create a pvp arena and so on.
 
-Take a look at the commands to getting started [creating Local Regions](Commands#creating-a-local-region).
+Take a look at the commands to getting started [creating Local Regions](../commands/Local#creating-a-local-region).
 
 ## Protecting your regions
 
 After creating your regions, add Flags to it to protect the area from the flag specific actions.
 
-Take a look at the [Flag list](Flag-List) as reference.
+Take a look at the [Flag list](../flags/Flag-List) as reference.
 
 If you have trouble with the flags not working, please first double-check the marked area and the active state of the region.
