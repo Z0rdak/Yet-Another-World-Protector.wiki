@@ -11,8 +11,8 @@ The flag command allows you advanced management of the flags of the regions. As 
   regions
 * `/yawp flag local <dim> <local> <flag> msg set <msg>` - set a new message for the flag. Check the wiki for a
   description of possible placeholders for messages.
-* `/yawp flag local <dim> <local> <flag> msg clear` - ...
-* `/yawp flag local <dim> <local> <flag> msg mute` - ...
+* `/yawp flag local <dim> <local> <flag> msg clear` - Resets the flag msg to default
+* `/yawp flag local <dim> <local> <flag> msg mute` - Disables the flag alert (message) when triggering the flag
 
 The same commands of course work for Dimensional and the Global Regions:
 * `/yawp flag dim ...` to manage flag properties for a Dimensional Region

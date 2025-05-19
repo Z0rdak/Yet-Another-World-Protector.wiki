@@ -11,8 +11,6 @@ The flags defined in the region only work in this confined area. The properties 
 ***
 ## Area Properties
 
-TODO: expand, etc
-
 ![local-region-area](../img/cli-local-region-info-spatial.png)
 
 The Area Properties of a region describe the area the region is restricted to, the teleport position, the marked blocks to define the region area and lastly the type of the area.
@@ -22,7 +20,7 @@ The AreaType defines the shape of the region. The currently supported shapes are
 ### Shape definitions
 
 - Cuboid areas are defined by marking/supplying the diagonal opposite corner blocks.
-- Sphere areas are defined by marking/supplying the center block and the radius of the sphere (the radius can be supplied as a whole number or as a 2nd block position).
+- Sphere areas are defined by marking/supplying the center block and the radius of the sphere.
 
 The teleport position is automatically set when defining a region. This is a default value, which is the center of the area. It can be overwritten with the command `/yawp region <dim> <region> tp set <Block>` and teleport to by using `/yawp region <dim> <region> tp set <Player>`.
 
