@@ -65,7 +65,7 @@ Try starting with the following command and explore/go from there.
 ![dim-info](img/cli-region-info-global.png)
 
 This command shows you the info of the Global Region for your server. You'll find more info on the interactive
-CLI [here](Interactive_CLI).
+CLI [here](Interactive-CLI).
 
 **Note**: Your base command may change based on the config to `/yawp`.
 

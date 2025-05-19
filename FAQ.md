@@ -21,7 +21,7 @@ If you still have questions or problems the wiki can't answer (please try first 
 
 ![yawp-faq-missing-lang-keys](img/cli-missing-resource-pack.png)
 
-- **A**: You are missing the language keys (see [Interactive-CLI](Interactive_CLI#language-support)). 
+- **A**: You are missing the language keys (see [Interactive-CLI](Interactive-CLI#language-support)). 
 
 Installing the mod on the client side includes the language keys as a resource pack. Alternatively, visit our [discord](https://discord.gg/d7hArKCUtm) server where you can find up to date resource packs for vanilla clients or your server.
 

@@ -14,7 +14,7 @@ Refer to the pages below for more information on the commands available for each
 
 ## Tired of typing commands?
 
-Check out the [Interactive CLI](Interactive_CLI).
+Check out the [Interactive CLI](Interactive-CLI).
 
 # Common region commands
 
