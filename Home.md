@@ -35,15 +35,15 @@ It was inspired by the forge mod [WorldProtector](https://www.curseforge.com/min
 - The Wiki is up-to-date with the latest version. If you are using an earlier version, things might be different. If you have questions visit the discord server and ask for help - thanks!
 
 ***
-# [Commands](commands/Commands)
+# [Commands](Commands)
 
-You can find all commands [here](commands/Commands).
+You can find all commands [here](Commands).
 
-But why bother with typing commands when you instead can use the [Interactive CLI](tutorials/Interactive-CLI.md) for almost anything.
+But why bother with typing commands when you instead can use the [Interactive CLI](Interactive-CLI.md) for almost anything.
 
 ## Commands Fact List
 
-- Permissions to use YAWP commands can be changed in the `yawp-common.toml` [config](config/Permission-Config).
+- Permissions to use YAWP commands can be changed in the `yawp-common.toml` [config](Permission-Config).
 - Owners of a region can always execute commands considering their region. 
 - All players can _see_ the YAWP commands, but the permission to use the commands are checked at execution.
 - The config setting `disable_cmd_for_non_op` disables the usage of the YAWP commands for non OPs.
@@ -60,7 +60,7 @@ There are three different types of regions to protect your server:
 - [***The* Global Region**](regions/Global-Region): The Global Region affects the whole server. It is the parent region to **all** Dimensional Regions. More details [**here**](regions/Global-Region). 
 
 ## Region Fact List
-- [**Flags**](flags/Flags.md) can be added to regions to prevent various actions and events.
+- [**Flags**](Flags.md) can be added to regions to prevent various actions and events.
 - Regions can have groups to manage permissions. There are currently two default groups : **owners**, **members**.
 - You are able to assign vanilla teams and/or specific players to a group.  
 - Regions can be de/-activated. The same is true for their flag alerts. 
@@ -68,11 +68,11 @@ There are three different types of regions to protect your server:
 - Dimensional Regions **can't** be created manually. They are in fact automatically generated with each new dimension.
 
 ***
-# [Flags](flags/Flags.md)
+# [Flags](Flags.md)
 
-Flags are rules you can add to any region. If the flag is initially added, it prevents the associated action (see [Flag list](flags/Flag_List)). 
+Flags are rules you can add to any region. If the flag is initially added, it prevents the associated action (see [Flag list](Flag_List)). 
 
-Take a look at the [Flags](flags/Flags) page for more details about flag management.
+Take a look at the [Flags](Flags) page for more details about flag management.
 
 There will be more flags (and type of flags) in the future. If you have a suggestion for a flag, feel free to add it to the suggestion list on [github](https://github.com/Z0rdak/Yet-Another-World-Protector/issues/66) or share your idea in the **#suggestions** channel on discord.
 

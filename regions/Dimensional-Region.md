@@ -14,10 +14,10 @@ The following Dimensional Regions are created whenever a player travels to a new
 
 ![dim-regions](img/cli-dim-region-info-regions.png)
 
-## Managing & [Commands](commands/Dimensional-Region-Commands)
+## Managing & [Commands](Dimensional-Region-Commands)
 
 Dimensional Regions can be managed only by their owners, or by players which have the
-required [permission](config/Permission-Config).
+required [permission](Permission-Config).
 
 Members will only bypass flags, like owners do. Note that even with the permission from the config, you won't be able to bypass flags when you are not a member or an owner of a region.
 

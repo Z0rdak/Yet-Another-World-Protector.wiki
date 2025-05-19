@@ -14,10 +14,10 @@ They can have owners, members, flags, have a state, etc. Additionally, the CLI f
 
 You don't. The Global Region is always there, by default active but not configured. 
 
-## Managing [Commands](commands/Global-Region-Commands)
+## Managing [Commands](Global-Region-Commands)
 
 The Global Region, as the other regions, can be managed only by their owners, or by players which have the
-required [permission](config/Permission-Config).
+required [permission](Permission-Config).
 
 Members will only bypass flags, like owners do. Note that even with the permission from the config, you won't be able to bypass flags when you are not a member or an owner of a region.
 

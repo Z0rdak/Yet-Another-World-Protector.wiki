@@ -1,7 +1,7 @@
 # Frequently Asked  Questions
 
 - **Q**: How do I use this mod? Where do I start?
-- **A**: Take a look at the [Getting Started](tutorials/Getting-started) page of the wiki.
+- **A**: Take a look at the [Getting Started](Getting-started) page of the wiki.
 
 If you still have questions or problems the wiki can't answer (please try first - I've created it for a reason), don't hesitate to visit our [discord](https://discord.gg/d7hArKCUtm) server to ask for help.
 
@@ -21,14 +21,14 @@ If you still have questions or problems the wiki can't answer (please try first 
 
 ![yawp-faq-missing-lang-keys](img/cli-missing-resource-pack.png)
 
-- **A**: You are missing the language keys (see [Interactive-CLI](tutorials/Interactive_CLI#language-support)). 
+- **A**: You are missing the language keys (see [Interactive-CLI](Interactive_CLI#language-support)). 
 
 Installing the mod on the client side includes the language keys as a resource pack. Alternatively, visit our [discord](https://discord.gg/d7hArKCUtm) server where you can find up to date resource packs for vanilla clients or your server.
 
 ***
 
 - **Q**: The config is not created/Where can I find the config?
-- **A**: It is a server-side config. Take a look in your `<world>/serverconfig/` directory. Note that when using fabric this location might also be `<world>/config/`
+- **A**: It is a server-side config. Take a look in your `<world>/server` directory. Note that when using fabric this location might also be `<world>/`
 
 ***
 
@@ -69,6 +69,6 @@ Feel free to reach out to me at our [discord](https://discord.gg/d7hArKCUtm) ser
 
 # Region related questions
 
-* [How do I create a region?](commands/Local-Region-Commands#creating-a-local-region)
-* [How do I delete a region](commands/Local-Region-Commands#deleting-a-local-region): `/yawp dim <dim> delete <regionname> [-y]`
+* [How do I create a region?](Local-Region-Commands#creating-a-local-region)
+* [How do I delete a region](Local-Region-Commands#deleting-a-local-region): `/yawp dim <dim> delete <regionname> [-y]`
 * [Can I 'give' a player a region for themselves to manage?](regions/Regions#groups)

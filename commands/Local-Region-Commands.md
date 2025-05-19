@@ -1,7 +1,7 @@
 # Local Regions
 
 The commands to manage the Local Regions can be used either by players which have the required OP level or have an entry
-in the [configuration](config/config/Permission) or by their owners. Adding a player or a team as the Local Region
+in the [configuration](Permission) or by their owners. Adding a player or a team as the Local Region
 owner allows full control over managing the region.
 
 Without permission or being an owner, players are only allowed to use `/yawp local <dim> <local> info|list|state|area` commands to show information about the Local Region.

@@ -6,7 +6,7 @@ YAWP provides three different types of regions to protect your server. Their com
 
 **Owners** - have full control over the region. They can manage flags, members, and children. Owners can also manage the
 state of the region. Since 0.0.4.0-beta1, there is also a config option to enable hierarchical ownership for child
-regions (see: [Config](config/config/Permission)).
+regions (see: [Config](Permission-Config)).
 
 **Members** - Members can bypass flags set in the region. They can't manage the region itself.
 
@@ -22,7 +22,7 @@ Flags can be added and removed like for the Dimensional Regions. The CLI allows 
 
 The picture shows a flag list of a Dimensional Region, but this is equivalent for Local Regions or the Global Region
 
-For more details about flag management, take a look at the [Flags](flags/Flags) page.
+For more details about flag management, take a look at the [Flags](Flags) page.
 
 ![dim-regions](img/cli-dim-region-info-flags.png)
 ***

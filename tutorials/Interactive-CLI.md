@@ -39,7 +39,7 @@ With language support:
 
 # Pagination
 
-To make managing large amounts of flags/members/owners/etc easier, they are listed with pagination.
+To make managing large amounts of members/owners/etc easier, they are listed with pagination.
 
 Use the arrows below the list to navigate the different pages.
 

@@ -24,12 +24,12 @@ The AreaType defines the shape of the region. The currently supported shapes are
 
 The teleport position is automatically set when defining a region. This is a default value, which is the center of the area. It can be overwritten with the command `/yawp region <dim> <region> tp set <Block>` and teleport to by using `/yawp region <dim> <region> tp set <Player>`.
 
-### Related [Commands](commands/Local-Region-Commands)
+### Related [Commands](Local-Region-Commands)
 
-- [Creating a region](commands/Dimensional-Region-Commands#creating-a-region-with-the-cli)
-- [Expanding the area](commands/Local-Region-Commands#area-commands)
-- [Setting the area](commands/Local-Region-Commands#area-commands)
-- [Setting the teleport position](commands/Local-Region-Commands#area-commands)
+- [Creating a region](Dimensional-Region-Commands#creating-a-region-with-the-cli)
+- [Expanding the area](Local-Region-Commands#area-commands)
+- [Setting the area](Local-Region-Commands#area-commands)
+- [Setting the teleport position](Local-Region-Commands#area-commands)
 
 ***
 ## Overlapping regions
