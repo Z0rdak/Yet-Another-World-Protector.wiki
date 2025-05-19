@@ -10,28 +10,28 @@ It was inspired by the forge mod [WorldProtector](https://www.curseforge.com/min
 
 | MC-Version |               Forge                |        NeoForged        |         Fabric          | Hybrid (Magma/Mohist/etc.) |
 |:----------:|:----------------------------------:|:-----------------------:|:-----------------------:|:--------------------------:| 
-|   1.16.5   | :heavy_check_mark: (0.0.4.1-beta5) |           :x:           |           :x:           |          No! :x:           |
-|   1.18.2   |      :ballot_box_with_check:       |           :x:           | :ballot_box_with_check: |        Please, :x:         |
-|   1.19.2   |      :ballot_box_with_check:       |           :x:           | :ballot_box_with_check: |         don't :x:          |
-|   1.19.3   |      :ballot_box_with_check:       |           :x:           | :ballot_box_with_check: |          ask :x:           |
-|   1.19.4   |      :ballot_box_with_check:       |           :x:           | :ballot_box_with_check: |          for :x:           |
-|   1.20.1   |         :heavy_check_mark:         |           :x:           |   :heavy_check_mark:    |          it! :x:           |
-|   1.20.2   |      :ballot_box_with_check:       |           :x:           | :ballot_box_with_check: |         Thank :x:          |
-|   1.20.4   |                :x:                 | :ballot_box_with_check: | :ballot_box_with_check: |          you :x:           |
-|   1.21.1   |         :heavy_check_mark:         |   :heavy_check_mark:    |   :heavy_check_mark:    |          very :x:          |
-|   1.21.4   |         :heavy_check_mark:         |   :heavy_check_mark:    |   :heavy_check_mark:    |         much! :x:          |
-|   1.21.5   |         :heavy_check_mark:         |   :heavy_check_mark:    |   :heavy_check_mark:    |            :x:             |
+|   1.16.5   | :ballot_box_with_check: (0.0.4.1-beta5) |           :x:           |           :x:           |          No! :x:           |
+|   1.18.2   |      :heavy_check_mark:       |           :x:           | :heavy_check_mark: |        Please, :x:         |
+|   1.19.2   |      :heavy_check_mark:       |           :x:           | :heavy_check_mark: |         don't :x:          |
+|   1.19.3   |      :heavy_check_mark:       |           :x:           | :heavy_check_mark: |          ask :x:           |
+|   1.19.4   |      :heavy_check_mark:       |           :x:           | :heavy_check_mark: |          for :x:           |
+|   1.20.1   |         :ballot_box_with_check:         |           :x:           |   :ballot_box_with_check:    |          it! :x:           |
+|   1.20.2   |      :heavy_check_mark:       |           :x:           | :heavy_check_mark: |         Thank :x:          |
+|   1.20.4   |                :x:                 | :heavy_check_mark: | :heavy_check_mark: |          you :x:           |
+|   1.21.1   |         :ballot_box_with_check:         |   :ballot_box_with_check:    |   :ballot_box_with_check:    |          very :x:          |
+|   1.21.4   |         :ballot_box_with_check:         |   :ballot_box_with_check:    |   :ballot_box_with_check:    |         much! :x:          |
+|   1.21.5   |         :ballot_box_with_check:         |   :ballot_box_with_check:    |   :ballot_box_with_check:    |            :x:             |
 
 ### Legend
 
-- :heavy_check_mark: - actively in development
-- :ballot_box_with_check: - available, but no longer updated/maintained
+- :ballot_box_with_check: - actively in development
+- :heavy_check_mark: - available, but no longer updated/maintained
 - :x: - not available
 - :soon: - in progress
 
 ### Notes
 
-- The latest YAWP version can always be found at the main branch of the repository. It is available for the versions marked with :heavy_check_mark:
+- The latest YAWP version can always be found at the main branch of the repository. It is available for the versions marked with :ballot_box_with_check:
 - The Wiki is up-to-date with the latest version. If you are using an earlier version, things might be different. If you have questions visit the discord server and ask for help - thanks!
 
 ***
