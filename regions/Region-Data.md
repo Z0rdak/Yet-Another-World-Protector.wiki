@@ -24,7 +24,7 @@ Pre Minecraft version 1.21.5 the region data is saved in one single file named `
 
 ### Post 1.21.5
 
-With 1.21.5 the way the region data is stored changed quite a bit. The region da is saved across multiple file, all stored in directory called `yawp` (see [screenshot](data-storage-1.21.5.png) below).
+With 1.21.5 the way the region data is stored changed quite a bit. The region da is saved across multiple file, all stored in directory called `yawp` (see [screenshot](../img/data-storage-1.21.5.png) below).
 
 - `dimensions.dat` : Stores a list of dimensions/levels managed by YAWP.
 - `global.dat` : Stores the region data for the [Global Region](Global-Region)
@@ -40,7 +40,7 @@ For the overworld and nether this would be
 
 These files should match the list of the dimensions/levels in the `dimensions.dat` file.
 
-![](data-storage-1.21.5.png)
+![](img/data-storage-1.21.5.png)
 
 
 
