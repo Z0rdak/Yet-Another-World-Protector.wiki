@@ -1,7 +1,7 @@
 # Frequently Asked  Questions
 
 - **Q**: How do I use this mod? Where do I start?
-- **A**: Take a look at the [Getting Started](tutorials/Getting_started) page of the wiki.
+- **A**: Take a look at the [Getting Started](tutorials/Getting-started) page of the wiki.
 
 If you still have questions or problems the wiki can't answer (please try first - I've created it for a reason), don't hesitate to visit our [discord](https://discord.gg/d7hArKCUtm) server to ask for help.
 

@@ -39,7 +39,7 @@ It was inspired by the forge mod [WorldProtector](https://www.curseforge.com/min
 
 You can find all commands [here](commands/Commands).
 
-But why bother with typing commands when you instead can use the [Interactive CLI](tutorials/Interactive_CLI) for almost anything.
+But why bother with typing commands when you instead can use the [Interactive CLI](Interactive-CLI) for almost anything.
 
 ## Commands Fact List
 

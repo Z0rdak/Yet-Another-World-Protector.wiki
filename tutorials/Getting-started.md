@@ -39,7 +39,7 @@ Alternatively, you can just use the server console to set-up your regions. With 
    1. available from the discord server, pinned in the [#release](https://discord.com/channels/1010986742905585759/1012025673822503003) channel
    2. or use the mod on the client as well
 5. Start the server again
-6. [Set up your regions](Getting_started#managing-your-regions) - have fun!
+6. [Set up your regions](Getting-started#managing-your-regions) - have fun!
 
 ## Dependencies
 
