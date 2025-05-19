@@ -8,19 +8,19 @@ It was inspired by the forge mod [WorldProtector](https://www.curseforge.com/min
 
 ## Supported versions
 
-| MC-Version |               Forge                |        NeoForged        |         Fabric          | Hybrid (Magma/Mohist/etc.) |
-|:----------:|:----------------------------------:|:-----------------------:|:-----------------------:|:--------------------------:| 
+| MC-Version |                  Forge                  |        NeoForged        |         Fabric          | Hybrid (Magma/Mohist/etc.) |
+|:----------:|:---------------------------------------:|:-----------------------:|:-----------------------:|:--------------------------:| 
 |   1.16.5   | :ballot_box_with_check: (0.0.4.1-beta5) |           :x:           |           :x:           |          No! :x:           |
-|   1.18.2   |      :heavy_check_mark:       |           :x:           | :heavy_check_mark: |        Please, :x:         |
-|   1.19.2   |      :heavy_check_mark:       |           :x:           | :heavy_check_mark: |         don't :x:          |
-|   1.19.3   |      :heavy_check_mark:       |           :x:           | :heavy_check_mark: |          ask :x:           |
-|   1.19.4   |      :heavy_check_mark:       |           :x:           | :heavy_check_mark: |          for :x:           |
-|   1.20.1   |         :ballot_box_with_check:         |           :x:           |   :ballot_box_with_check:    |          it! :x:           |
-|   1.20.2   |      :heavy_check_mark:       |           :x:           | :heavy_check_mark: |         Thank :x:          |
-|   1.20.4   |                :x:                 | :heavy_check_mark: | :heavy_check_mark: |          you :x:           |
-|   1.21.1   |         :ballot_box_with_check:         |   :ballot_box_with_check:    |   :ballot_box_with_check:    |          very :x:          |
-|   1.21.4   |         :ballot_box_with_check:         |   :ballot_box_with_check:    |   :ballot_box_with_check:    |         much! :x:          |
-|   1.21.5   |         :ballot_box_with_check:         |   :ballot_box_with_check:    |   :ballot_box_with_check:    |            :x:             |
+|   1.18.2   |           :heavy_check_mark:            |           :x:           |   :heavy_check_mark:    |        Please, :x:         |
+|   1.19.2   |           :heavy_check_mark:            |           :x:           |   :heavy_check_mark:    |         don't :x:          |
+|   1.19.3   |           :heavy_check_mark:            |           :x:           |   :heavy_check_mark:    |          ask :x:           |
+|   1.19.4   |           :heavy_check_mark:            |           :x:           |   :heavy_check_mark:    |          for :x:           |
+|   1.20.1   |         :ballot_box_with_check:         |           :x:           | :ballot_box_with_check: |          it! :x:           |
+|   1.20.2   |           :heavy_check_mark:            |           :x:           |   :heavy_check_mark:    |         Thank :x:          |
+|   1.20.4   |                   :x:                   |   :heavy_check_mark:    |   :heavy_check_mark:    |          you :x:           |
+|   1.21.1   |         :ballot_box_with_check:         | :ballot_box_with_check: | :ballot_box_with_check: |          very :x:          |
+|   1.21.4   |         :ballot_box_with_check:         | :ballot_box_with_check: | :ballot_box_with_check: |         much! :x:          |
+|   1.21.5   |         :ballot_box_with_check:         | :ballot_box_with_check: | :ballot_box_with_check: |            :x:             |
 
 ### Legend
 
