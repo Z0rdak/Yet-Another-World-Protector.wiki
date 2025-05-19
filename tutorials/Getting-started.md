@@ -11,7 +11,7 @@ You can, of course, also let your server provide it automatically when the clien
 
 # First startup/Permissions
 
-When first starting your server with YAWP installed, it will create three config files in `<worldname>/serverconfig`. To have a better understanding what the config files do refer to the [config page](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/config/Overview).
+When first starting your server with YAWP installed, it will create three config files in `<worldname>/serverconfig`. To have a better understanding what the config files do refer to the [config page](https://github.com/Z0rdak/Yet-Another-World-Protector/wiki/config/Config-Overview).
 
 You will want to configure the `yawp-common.toml` file to fit your needs to get started using YAWP. E.g. Configuring who is able to use the YAWP commands by setting up the OP level or adding players with their UUID.
 
@@ -62,7 +62,7 @@ Try starting with the following command and explore/go from there.
 /wp global info
 ```
 
-![dim-info](../img/cli-region-info-global.png)
+![dim-info](img/cli-region-info-global.png)
 
 This command shows you the info of the Global Region for your server. You'll find more info on the interactive
 CLI [here](Interactive_CLI).
@@ -77,12 +77,12 @@ Note that even with the config permission, you'll not be able to bypass the regi
 
 Having Dimensional Regions is fine, but you sure want to create your own regions to protect your spawn, create a pvp arena and so on.
 
-Take a look at the commands to getting started [creating Local Regions](../commands/Local#creating-a-local-region).
+Take a look at the commands to getting started [creating Local Regions](commands/Local-Region-Commands#creating-a-local-region).
 
 ## Protecting your regions
 
 After creating your regions, add Flags to it to protect the area from the flag specific actions.
 
-Take a look at the [Flag list](../flags/Flag_List) as reference.
+Take a look at the [Flag list](flags/Flag_List) as reference.
 
 If you have trouble with the flags not working, please first double-check the marked area and the active state of the region.

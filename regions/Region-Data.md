@@ -27,7 +27,7 @@ Pre Minecraft version 1.21.5 the region data is saved in one single file named `
 With 1.21.5 the way the region data is stored changed quite a bit. The region da is saved across multiple file, all stored in directory called `yawp` (see [screenshot](data-storage-1.21.5.png) below).
 
 - `dimensions.dat` : Stores a list of dimensions/levels managed by YAWP.
-- `global.dat` : Stores the region data for the [Global Region](Global)
+- `global.dat` : Stores the region data for the [Global Region](Global-Region)
 
 Additionally, there is one file, for every dimension/level managed by YAWP. Those are named like the dimension/level itself. 
 

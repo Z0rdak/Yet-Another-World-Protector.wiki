@@ -22,13 +22,13 @@ Flags can be added and removed like for the Dimensional Regions. The CLI allows 
 
 The picture shows a flag list of a Dimensional Region, but this is equivalent for Local Regions or the Global Region
 
-For more details about flag management, take a look at the [Flags](../flags/Flags) page.
+For more details about flag management, take a look at the [Flags](flags/Flags) page.
 
-![dim-regions](../img/cli-dim-region-info-flags.png)
+![dim-regions](img/cli-dim-region-info-flags.png)
 ***
 ## State
 
-![local-region-state](../img/cli-local-region-info-state.png)
+![local-region-state](img/cli-local-region-info-state.png)
 
 The state of a region includes the enabled state and the alert state. If the enabled state is off, the flags are all deactivated. The alert state enables and disables messages sent to the player to inform them that a specific action is denied by a flag in this region.
 
@@ -36,7 +36,7 @@ Local Regions also have a priority to manage overlapping regions. The higher the
 ***
 ## Hierarchy
 
-![cli-missing-resource-pack](../img/cli-local-region-info-childs.png)
+![cli-missing-resource-pack](img/cli-local-region-info-childs.png)
 
 Local Regions can have a parent. Whenever a new Local Region is created without supplying a parent region, the parent is set to the Dimensional Region which the new Local Region is created in.
 
@@ -47,4 +47,4 @@ Dimensional Regions always have the Global Region as a parent, and thus the Glob
 
 ## How is the region data stored?
 
-Take a look [here](Data)
+Take a look [here](Region-Data)

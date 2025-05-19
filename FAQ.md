@@ -69,6 +69,6 @@ Feel free to reach out to me at our [discord](https://discord.gg/d7hArKCUtm) ser
 
 # Region related questions
 
-* [How do I create a region?](commands/Local#creating-a-local-region)
-* [How do I delete a region](commands/Local#deleting-a-local-region): `/yawp dim <dim> delete <regionname> [-y]`
+* [How do I create a region?](commands/Local-Region-Commands#creating-a-local-region)
+* [How do I delete a region](commands/Local-Region-Commands#deleting-a-local-region): `/yawp dim <dim> delete <regionname> [-y]`
 * [Can I 'give' a player a region for themselves to manage?](regions/Regions#groups)

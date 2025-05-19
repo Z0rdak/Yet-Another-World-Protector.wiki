@@ -6,12 +6,12 @@ The area of a region is defined by a Cuboid shape (more shapes are planned for t
 
 The flags defined in the region only work in this confined area. The properties of Local Regions, which distinct them from the other region types are described below.
 
-![](../img/cli-local-region-info-overview.png)
+![](img/cli-local-region-info-overview.png)
 
 ***
 ## Area Properties
 
-![local-region-area](../img/cli-local-region-info-spatial.png)
+![local-region-area](img/cli-local-region-info-spatial.png)
 
 The Area Properties of a region describe the area the region is restricted to, the teleport position, the marked blocks to define the region area and lastly the type of the area.
 
@@ -24,12 +24,12 @@ The AreaType defines the shape of the region. The currently supported shapes are
 
 The teleport position is automatically set when defining a region. This is a default value, which is the center of the area. It can be overwritten with the command `/yawp region <dim> <region> tp set <Block>` and teleport to by using `/yawp region <dim> <region> tp set <Player>`.
 
-### Related [Commands](../commands/Local)
+### Related [Commands](commands/Local-Region-Commands)
 
-- [Creating a region](../commands/Dimensional#creating-a-region-with-the-cli)
-- [Expanding the area](../commands/Local#area-commands)
-- [Setting the area](../commands/Local#area-commands)
-- [Setting the teleport position](../commands/Local#area-commands)
+- [Creating a region](commands/Dimensional-Region-Commands#creating-a-region-with-the-cli)
+- [Expanding the area](commands/Local-Region-Commands#area-commands)
+- [Setting the area](commands/Local-Region-Commands#area-commands)
+- [Setting the teleport position](commands/Local-Region-Commands#area-commands)
 
 ***
 ## Overlapping regions

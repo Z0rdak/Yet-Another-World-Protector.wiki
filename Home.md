@@ -39,11 +39,11 @@ It was inspired by the forge mod [WorldProtector](https://www.curseforge.com/min
 
 You can find all commands [here](commands/Commands).
 
-But why bother with typing commands when you instead can use the [Interactive CLI](Interactive-CLI) for almost anything.
+But why bother with typing commands when you instead can use the [Interactive CLI](tutorials/Interactive-CLI.md) for almost anything.
 
 ## Commands Fact List
 
-- Permissions to use YAWP commands can be changed in the `yawp-common.toml` [config](config/Permission).
+- Permissions to use YAWP commands can be changed in the `yawp-common.toml` [config](config/Permission-Config).
 - Owners of a region can always execute commands considering their region. 
 - All players can _see_ the YAWP commands, but the permission to use the commands are checked at execution.
 - The config setting `disable_cmd_for_non_op` disables the usage of the YAWP commands for non OPs.
@@ -55,9 +55,9 @@ But why bother with typing commands when you instead can use the [Interactive CL
 
 There are three different types of regions to protect your server:
 
-- [**Local Regions**](regions/Local): Also known as **Claims** or **Plots** are area restricted zones in your world. The area of a region can be defined using a Cuboid or Sphere (more shapes are planned for the future!). More details [**here**](regions/Dimensional). 
-- [**Dimensional Regions**](regions/Dimensional): Dimensional Regions have no area restrictions. They work like Local Regions, but are tied to a whole dimension. More details [**here**](regions/Dimensional). 
-- [***The* Global Region**](regions/Global): The Global Region affects the whole server. It is the parent region to **all** Dimensional Regions. More details [**here**](regions/Global). 
+- [**Local Regions**](regions/Local-Region): Also known as **Claims** or **Plots** are area restricted zones in your world. The area of a region can be defined using a Cuboid or Sphere (more shapes are planned for the future!). More details [**here**](regions/Dimensional-Region). 
+- [**Dimensional Regions**](regions/Dimensional-Region): Dimensional Regions have no area restrictions. They work like Local Regions, but are tied to a whole dimension. More details [**here**](regions/Dimensional-Region). 
+- [***The* Global Region**](regions/Global-Region): The Global Region affects the whole server. It is the parent region to **all** Dimensional Regions. More details [**here**](regions/Global-Region). 
 
 ## Region Fact List
 - [**Flags**](flags/Flags.md) can be added to regions to prevent various actions and events.

@@ -21,7 +21,7 @@ The same commands of course work for Dimensional and the Global Regions:
 # Advanced flag management
 
 ## Flag list
-![flag-list](../img/cli-region-info-flags.png)
+![flag-list](img/cli-region-info-flags.png)
 
 ## Advanced flag management
-![flag-info](../img/cli-flag-info.png)
+![flag-info](img/cli-flag-info.png)

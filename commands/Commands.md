@@ -14,7 +14,7 @@ Refer to the pages below for more information on the commands available for each
 
 ## Tired of typing commands?
 
-Check out the [Interactive CLI](../tutorials/Interactive_CLI).
+Check out the [Interactive CLI](tutorials/Interactive_CLI).
 
 # Common region commands
 
@@ -57,21 +57,21 @@ The listed commands here are usable for all types of regions (Local, Dimensional
 ___
 # Region specific commands
 
-* ## [Global Region commands](Global)
+* ## [Global Region commands](Global-Region-Commands)
 
-* ## [Dimensional Region commands](Dimensional)
+* ## [Dimensional Region commands](Dimensional-Region-Commands)
 
-* ## [Local Region commands](Local)
+* ## [Local Region commands](Local-Region-Commands)
 
 ___
-# [Flag commands](Flags)
+# [Flag commands](Flag-Commands)
 
-The [flag command](Flags) provides advanced management of region flags. It can be used to manage flags for all types of regions.
+The [flag command](Flag-Commands) provides advanced management of region flags. It can be used to manage flags for all types of regions.
 
 As with most commands, you don't have to type them manually. You can use the interactive CLI to navigate the flag list and change the flag settings.
 
 ___
 
-# [RegionMarker commands](Marker)
+# [RegionMarker commands](Marker-Commands)
 
 Note: RegionMarker will soon be replaced by the WorldEdit Toolset to mark and create regions.

@@ -7,7 +7,7 @@ Where `<dim>` is the ResourceLocation of the dimension/level.
 * All commands from [Commands](Commands) apply.
 * `/yawp dim <dim> create local <regionname> <areaType> ... [<parent>]` - Creates a new Local Region in dimension with
   specified area type and selected area with an optional parent region -
-  see [Creating a region with the CLI](Dimensional#creating-a-region-with-the-cli)
+  see [Creating a region with the CLI](Dimensional-Region-Commands#creating-a-region-with-the-cli)
 * `/yawp dim <dim> delete <regionname> [-y]` will attempt to delete a region. Use -y to confirm the deletion of a region. Regions with children cannot be deleted at this point.
 
 ## Creating a region with the CLI
@@ -20,7 +20,7 @@ using purely the command line. This command can be executed by either a player i
 
 A sphere with a radius of 0 is only the center block. The diameter is `radius * 2 + 1` ( with +1 being the center block). So only odd diameters are possible.
 
-![create-region-gif](../img/cli-create-local-region.gif)
+![create-region-gif](img/cli-create-local-region.gif)
 
 ### The arguments are explained as follows
 * `<dim>`: is the dimension in which you want to create a new region (e.g. `'minecraft:overworld'`)
