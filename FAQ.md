@@ -1,7 +1,7 @@
 # Frequently Asked  Questions
 
 - **Q**: How do I use this mod? Where do I start?
-- **A**: Take a look at the [Getting Started](tutorials/Getting-started.md) page of the wiki.
+- **A**: Take a look at the [Getting Started](tutorials/Getting_started) page of the wiki.
 
 If you still have questions or problems the wiki can't answer (please try first - I've created it for a reason), don't hesitate to visit our [discord](https://discord.gg/d7hArKCUtm) server to ask for help.
 
@@ -21,7 +21,7 @@ If you still have questions or problems the wiki can't answer (please try first 
 
 ![yawp-faq-missing-lang-keys](img/cli-missing-resource-pack.png)
 
-- **A**: You are missing the language keys (see [Interactive-CLI](tutorials/Interactive-CLI#language-support)). 
+- **A**: You are missing the language keys (see [Interactive-CLI](tutorials/Interactive_CLI#language-support)). 
 
 Installing the mod on the client side includes the language keys as a resource pack. Alternatively, visit our [discord](https://discord.gg/d7hArKCUtm) server where you can find up to date resource packs for vanilla clients or your server.
 

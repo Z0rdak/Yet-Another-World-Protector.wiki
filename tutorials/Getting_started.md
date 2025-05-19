@@ -39,7 +39,7 @@ Alternatively, you can just use the server console to set-up your regions. With 
    1. available from the discord server, pinned in the [#release](https://discord.com/channels/1010986742905585759/1012025673822503003) channel
    2. or use the mod on the client as well
 5. Start the server again
-6. [Set up your regions](Getting-started#managing-your-regions) - have fun!
+6. [Set up your regions](Getting_started#managing-your-regions) - have fun!
 
 ## Dependencies
 
@@ -65,7 +65,7 @@ Try starting with the following command and explore/go from there.
 ![dim-info](../img/cli-region-info-global.png)
 
 This command shows you the info of the Global Region for your server. You'll find more info on the interactive
-CLI [here](Interactive-CLI).
+CLI [here](Interactive_CLI).
 
 **Note**: Your base command may change based on the config to `/yawp`.
 
@@ -83,6 +83,6 @@ Take a look at the commands to getting started [creating Local Regions](../comma
 
 After creating your regions, add Flags to it to protect the area from the flag specific actions.
 
-Take a look at the [Flag list](../flags/Flag-List) as reference.
+Take a look at the [Flag list](../flags/Flag_List) as reference.
 
 If you have trouble with the flags not working, please first double-check the marked area and the active state of the region.

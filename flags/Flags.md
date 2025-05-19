@@ -18,7 +18,7 @@ Take a look here on how to [add](../commands/Commands#flag-commands) and [manage
 
 Due to implementation details, the available flags differ slightly between versions. The goal is to achieve consistent behavior of the flags between Forge and Fabric.  
 
-Please refer to the **[Flag list](Flag-List)** regarding any note on the flags.
+Please refer to the **[Flag list](Flag_List)** regarding any note on the flags.
 
 ***
 

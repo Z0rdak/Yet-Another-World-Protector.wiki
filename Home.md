@@ -39,7 +39,7 @@ It was inspired by the forge mod [WorldProtector](https://www.curseforge.com/min
 
 You can find all commands [here](commands/Commands).
 
-But why bother with typing commands when you instead can use the [Interactive CLI](tutorials/Interactive-CLI) for almost anything.
+But why bother with typing commands when you instead can use the [Interactive CLI](tutorials/Interactive_CLI) for almost anything.
 
 ## Commands Fact List
 
@@ -70,7 +70,7 @@ There are three different types of regions to protect your server:
 ***
 # [Flags](flags/Flags.md)
 
-Flags are rules you can add to any region. If the flag is initially added, it prevents the associated action (see [Flag list](flags/Flag-List)). 
+Flags are rules you can add to any region. If the flag is initially added, it prevents the associated action (see [Flag list](flags/Flag_List)). 
 
 Take a look at the [Flags](flags/Flags) page for more details about flag management.
 
