@@ -41,6 +41,15 @@ You can find all commands [here](commands/Commands).
 
 But why bother with typing commands when you instead can use the [Interactive CLI](tutorials/Interactive-CLI) for almost anything.
 
+## Commands Fact List
+
+- Permissions to use YAWP commands can be changed in the `yawp-common.toml` [config](config/Permission).
+- Owners of a region can always execute commands considering their region. 
+- All players can _see_ the YAWP commands, but the permission to use the commands are checked at execution.
+- The config setting `disable_cmd_for_non_op` disables the usage of the YAWP commands for non OPs.
+- The config setting `op_bypass_flags` allows OPs and players with UUID entry to bypass flags.
+- The config setting `hierarchy_ownership` allows owners to have permissions for child regions as well.
+
 ***
 # [Regions](regions/Regions.md)
 
@@ -53,9 +62,7 @@ There are three different types of regions to protect your server:
 ## Region Fact List
 - [**Flags**](flags/Flags.md) can be added to regions to prevent various actions and events.
 - Regions can have groups to manage permissions. There are currently two default groups : **owners**, **members**.
-- You are able to assign vanilla teams and/or specific players to a group. 
-- Owners and members bypass flags. 
-- Owners are allowed to manage their region. 
+- You are able to assign vanilla teams and/or specific players to a group.  
 - Regions can be de/-activated. The same is true for their flag alerts. 
 - Local Regions have a priority to manage overlapping regions and region hierarchy. More info about **region hierarchy** [here](regions/Regions).
 - Dimensional Regions **can't** be created manually. They are in fact automatically generated with each new dimension.
@@ -104,7 +111,13 @@ There are more granular features planned for region groups in the future - each 
 
 ## Groups Fact List
 
-WIP
+- Regions can have groups to manage permissions. There are currently two default groups : **owners**, **members**.
+- You are able to assign vanilla teams and/or specific players to a group.
+- Owners and members bypass flags.
+- Owners are allowed to manage their region (use commands)
+- The config setting `hierarchy_ownership` allows owners and members to have permissions for child regions as well.
+- Groups will be customizable in the future - stay tuned!
+
 ***
 
 # Development Roadmap
