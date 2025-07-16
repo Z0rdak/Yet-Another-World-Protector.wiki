@@ -21,6 +21,7 @@ It was inspired by the forge mod [WorldProtector](https://www.curseforge.com/min
 |   1.21.1   |         :ballot_box_with_check:         | :ballot_box_with_check: | :ballot_box_with_check: |          very :x:          |
 |   1.21.4   |         :ballot_box_with_check:         | :ballot_box_with_check: | :ballot_box_with_check: |         much! :x:          |
 |   1.21.5   |         :ballot_box_with_check:         | :ballot_box_with_check: | :ballot_box_with_check: |            :x:             |
+|   1.21.6   |                   :x:                   | :ballot_box_with_check: | :ballot_box_with_check: |            :x:             |
 |   1.21.7   |                   :x:                   | :ballot_box_with_check: | :ballot_box_with_check: |            :x:             |
 
 ### Legend
