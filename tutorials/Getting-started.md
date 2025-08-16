@@ -25,7 +25,6 @@ Alternatively, you can just use the server console to set-up your regions. With 
 
 ## Step-by-Step walkthrough
 
--1. Put the mod jar into your mods directory (duh!)
 0. Disable the [vanilla spawn protection](https://minecraft.wiki/w/Spawn_protection)
 1. Start the server so the config files are generated
 2. Stop the server (sometimes the config is reloaded while editing, so it's best to stop the server)
