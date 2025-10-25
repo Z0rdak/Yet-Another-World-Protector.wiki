@@ -65,15 +65,15 @@ Flags have their own dedicated flag message which is shown when the flag is trig
   all flags for the region).
 
 Use the following placeholders (starting with 0.6.1-beta1) in flag messages to refer to specific region info:
-    * `%1$s` - flag name
-    * `%2$s` - position of the flag action ( \[X=x, Y=y, Z=z\] )
-    * `%3$s` - region name involved in the flag check
-    * `%4$s` - dimension name
-    * `%5$s` - player name involved, if applicable
-    * `%6$s` - team name involved, if applicable
-    * `%7$s` - the group name involved, if applicable
-    * `%8$s` - entity name involved, if applicable
-    * `%9$s` - block name involved, if applicable
+* `%1$s` - flag name
+* `%2$s` - position of the flag action ( \[X=x, Y=y, Z=z\] )
+* `%3$s` - region name involved in the flag check
+* `%4$s` - dimension name
+* `%5$s` - player name involved, if applicable
+* `%6$s` - team name involved, if applicable
+* `%7$s` - the group name involved, if applicable
+* `%8$s` - entity name involved, if applicable
+* `%9$s` - block name involved, if applicable
 
 Flag messages also can be formatted by using the minecraft default string formatting.
 * For example `&c %5$s &r tried to break a block in &9 %3$s &r!` will result in a red player name and a blue region name.
