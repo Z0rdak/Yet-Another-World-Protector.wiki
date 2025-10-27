@@ -18,13 +18,13 @@ When running YAWP on the client (LAN mode) it is located in `<your-world-name>/d
 
 When running YAWP on a dedicated server, it's located in `world/data/`.
 
-### Pre 1.21.5
+### Legacy
 
-Pre Minecraft version 1.21.5 the region data is saved in one single file named `yawp-dimensions.dat`.
+Older YAWP versions save the region data in one single file named `yawp-dimensions.dat` in the data directory of the world.
 
-### Post 1.21.5
+### Post 1.21.5 or MC > 1.20.1 and YAWP >= 0.6.1-beta1
 
-With 1.21.5 the way the region data is stored changed quite a bit. The region da is saved across multiple file, all stored in directory called `yawp` (see [screenshot](../img/data-storage-1.21.5.png) below).
+The region data is saved across multiple file, all stored in directory called `yawp` (see [screenshot](../img/data-storage-1.21.5.png) below).
 
 - `dimensions.dat` : Stores a list of dimensions/levels managed by YAWP.
 - `global.dat` : Stores the region data for the [Global Region](Global-Region)
