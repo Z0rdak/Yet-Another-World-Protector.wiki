@@ -5,6 +5,7 @@ Flags are the core of the region protection system. They define which actions ar
 - **Denied**, to deny the corresponding action,
 - **Disabled**, to disable the specific flag for flag checks.
 
+There are some flags marked as **beneficial** which are activated by setting them to **Allowed**. This includes for example the `keep-inv` and `no-hunger` flags. Reference the **[Flag list](Flag_List)** for more information.
 Flags can be set for all kind of regions. The flags are inherited by child regions from their parents.
 Additionally, it is possible to override the flag state for child regions by setting the **override** property of the flag of the parent region accordingly.
 
